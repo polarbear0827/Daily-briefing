@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <base href="/Daily-briefing/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="依可核對來源整理的繁體中文科技與時事新聞。">
+  <title>人工智慧工具與產業部署更新，聚焦模型風險、平台競爭與系統可靠性 · 科技早晚報與時事焦點</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/styles.css?v=october-original">
+</head>
+<body>
+  <div id="app"></div>
+  <noscript><main><h1>人工智慧工具與產業部署更新，聚焦模型風險、平台競爭與系統可靠性</h1><p>2026-12-01 科技晚報</p><article><h2>Anthropic稱Claude找到格密碼新攻擊方法，尚不構成實務威脅</h2><p>Anthropic表示，尚未公開的Claude模型發現一種針對結構化格密碼的攻擊方法，並公布四篇相關研究論文。不過，這項成果並不代表現行網路加密已遭破解：方法需要目前尚不存在的大型量子電腦，而且只有在極大的金鑰參數下，才具備理論上的速度優勢。
+
+格密碼是後量子加密的重要研究方向，美國標準機構NIST的ML-KEM與ML-DSA兩項標準，都採用高度結構化的格設計。Anthropic稱，新演算法能以比過去認知更快的方式，解決其中一項存在14年的基礎數學問題；但理論上的進展，與能否攻擊實際使用的金鑰，仍有明顯距離。
+
+Anthropic與獨立的Cryptography Incident Review Group（CIRG）指出，在現實使用的金鑰大小下，新方法比已知攻擊方式慢得多，甚至慢於暴力猜測。Anthropic也表示，曾嘗試將這項方法轉化為實際威脅，但未成功。因此，研究結果目前不會直接影響網路銀行或通訊服務的安全。
+
+CIRG仍建議持續轉向新的後量子標準，而非因這項發現延後部署。對於較長期的防禦，該組織與Anthropic建議結合多種數學方法的混合設計，並讓系統保有快速替換加密方法的彈性，以因應演算法後續可能出現的改進。</p><aside>編輯觀察：這項研究的重要性在於重新檢視加密設計的長期假設，而非證明現有系統已失守。評估人工智慧密碼學成果時，必須區分理論速度改善、所需硬體與實際金鑰規模。</aside><p><a href="https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/">The Decoder</a></p><ul></ul></article><article><h2>Apple修訂對OpenAI訴狀，指控至少481項營業秘密遭竊</h2><p>Apple在與OpenAI的訴訟中提出修訂訴狀，主張已確認至少481項營業秘密透過遭挖角的員工外流，並請求法院將新資訊納入案件。這項動作發生在OpenAI提出反訴之後，雙方爭議同時涉及機密資料、人才流動與硬體競爭。
+
+Apple新增的多項指控涉及轉任OpenAI硬體長的前主管Tang Tan。Apple稱，他將數萬份機密檔案及工作電子郵件帳號，從公司配發的MacBook移至個人電腦，並試圖透過遮掩文件機密標記，掩飾相關移轉。
+
+依Apple訴狀說法，遭保留的資料包括未來產品概念模型簡報、跨產品世代的零組件與材料成本、定價及策略方向，以及員工薪資與評等彙整。Apple並稱，隨著證據審查持續進行，預期還會發現其他違規情事；這仍是公司的訴訟主張。
+
+OpenAI先前的反訴則指控Apple竊取營業秘密、脅迫及威脅供應商，並利用內部政策限制、懲罰尋求轉職的員工。兩家公司原曾同意將ChatGPT整合至iPhone、iPad與Mac軟體；OpenAI其後收購前Apple設計師Jony Ive的工作室，並宣布投入自有裝置競爭。雙方對營業秘密與員工流動的指控，目前均不能視為法院認定。</p><aside>編輯觀察：合作夥伴轉向硬體競爭後，人才攜帶的經驗與受保護的機密資料如何區分，成為這起爭議的核心。判讀案件仍須將雙方指控與司法認定分開。</aside><p><a href="https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/">Engadget</a></p><ul></ul></article><article><h2>Aries Global獲5億美元不稀釋股權融資，擴大AI軟體併購布局</h2><p>英國新創Aries Global取得General Catalyst旗下Customer Value Fund（CVF）提供的5億美元成長融資，採不稀釋股權的安排。這家公司以收購既有軟體業者、導入人工智慧改善產品與獲利為策略，並計畫長期持有所收購的企業。
+
+這筆資金的交換條件是收入分成，而非單純無償提供資本。CVF通常出資支應企業的銷售與行銷費用，再分享新客戶帶來的收入；此次則將類似模式用於Aries的收購，由基金提供併購資金，換取被收購業務所產生的部分收入。
+
+Aries至今已收購超過10家公司，包括成立26年的法國資安與存取管理軟體公司IS Decisions。共同創辦人Michael Mitterlehner表示，公司收購的企業對企業科技業者，主要服務公共部門、金融服務與醫療客戶；過往收購標的的年度經常性收入約為1,500萬至2,000萬美元。
+
+Mitterlehner稱，Aries正洽談收購一家年度經常性收入達2億5,000萬美元的公司，但交易尚未完成。他也表示，Aries的做法是派工程師進駐旗下企業，把人工智慧整合進產品，藉此加速營收成長，而非以刪減成本作為改善現金流的主要手段。這是公司的營運策略說明，並不等於已證實的成長成果。</p><aside>編輯觀察：這筆融資顯示，人工智慧商業化不只透過新產品募資，也可結合既有軟體公司的收購與改造。不稀釋股權仍有收入分成的代價，後續應觀察產品成長能否支撐這項資金安排。</aside><p><a href="https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/">TechCrunch</a></p><ul></ul></article><article><h2>Eight Sleep韌體更新使部分舊款設備失效，過保仍免費維修或更換</h2><p>Eight Sleep確認，軟體更新造成部分舊款Pod智慧床墊套設備無法運作，受影響設備已停止回應，無法再透過另一次遠端更新修復。公司表示，將提供免費維修或更換，即使設備已過保固也適用。
+
+問題涉及部分Pod 3與Pod 4的Hub，也就是設備的中央控制單元。Eight Sleep向TechCrunch表示，已針對相關Hub部署調整，以減少後續問題，並主動聯絡受影響使用者；聯絡對象也包括設備仍正常運作的人，希望在睡眠受到干擾前安排維修或更換。這與已停止回應、無法遠端修復的設備，是不同的處置情況。
+
+使用者對設備沒有反應的抱怨可追溯至10月底，11月也有人回報Pod發熱及運作異常。部分使用者另反映，更換品依所在地不同，可能需要等待多天才能送達。這些個別回報顯示實際使用受到影響，但不能據此推算整體故障規模。
+
+這並非Eight Sleep首次面臨連網服務中斷問題。先前AWS故障曾造成Pod溫度變化、喚醒使用者，公司隨後加入可在雲端基礎設施無法使用時維持運作的模式；這次則是設備本身停止回應，使補救措施必須進一步依靠維修或更換。</p><aside>編輯觀察：連網設備的可靠性不只取決於雲端是否可用，也取決於更新失敗後能否復原；免費更換之外，等待期間的功能中斷同樣是售後處置的重要考驗。</aside><p><a href="https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/">TechCrunch</a></p><ul></ul></article><article><h2>NVIDIA推出Model Risk Bench，整合模型風險評估與緩解流程</h2><p>NVIDIA推出Model Risk Bench，將模型風險定義、評估與針對性後訓練整合為一套工具，供開發者與企業辨識弱點、評估緩解措施，再檢查調整後的模型行為。依公司說明，這套工具建立在與Microsoft共同進行的風險管理及評估工作，以及其他合作夥伴的貢獻之上。
+
+NVIDIA與Microsoft制定的共同風險分類及評估指引，涵蓋資安、資料保護、內容、人與人工智慧互動，以及偏見等面向。工具設計不只著重模型是否出現有害回應，也包含透過後訓練調整模型，再重新評估改善效果的流程。
+
+另一項相關進展是Artificial Analysis的安全指標。NVIDIA表示，Artificial Analysis另行採用部分風險分類與評估方法，以一致測試比較開放權重及專有模型，初期聚焦資安與內容相關危害，並提供公開結果及供模型開發者參考的非公開評估報告。測試同時納入有害與正當請求，目的在檢查加強防護後，是否仍保留模型的有用行為。
+
+合作項目也延伸至不同風險場景。依NVIDIA公布的內容，ALICE提供七套源自真實對抗案例的開放評估資料集，Hugging Face提供評估人工智慧陪伴行為的INTIMA基準，Fleet AI則納入惡意工具呼叫、逾越授權及沙盒逃逸等評估。這些項目構成不同的檢測與改善途徑，不能直接視為模型已通過一致的安全認證。</p><aside>編輯觀察：企業選擇模型時，需要區分風險分類、測試結果與緩解成效；共同方法有助於比較，但不能取代部署情境下的重新評估。</aside><p><a href="https://blogs.nvidia.com/blog/open-model-risk-management-framework/">NVIDIA</a></p><ul></ul></article><article><h2>NVIDIA發布Aerial Sense開源工具組，讓5G訊號兼作物件感測</h2><p>NVIDIA發布Aerial Sense開源工具組，讓開發者探索從5G及未來6G訊號擷取資訊，用於物件偵測、追蹤與定位，不必另外使用專用雷達硬體。工具組包含軟體、開發工具、資料集及範例應用，供開發者建立與評估感測服務。
+
+依NVIDIA說明，Aerial Sense採用的人工智慧技術包括協助偵測、追蹤移動目標的Neural MTI。公司估計，相較於結合感測與通訊、但未採加速運算的方法，偵測準確度最高可達1.4倍。這是公司提出的效能估計，並非獨立測試結果。
+
+相關試點正在探索如何讓感測與通訊共用基礎設施。NVIDIA表示，Booz Allen在10個政府場域試行共用的人工智慧無線接取網路，其中包括三場安全演習，測試在同一平台上運行5G、感測與加速處理。這項進展仍屬試點，不能視為已全面商用。
+
+開發生態系也涵蓋應用、硬體與驗證工具。依公司公布內容，DeepSig正為OCUDU Initiative開發即時感測應用；Unikie開發干擾偵測應用；WNC提供支援天線層級感測的無線硬體，讓開發者能處理原始無線訊號取樣。VIAVI則提供通道模擬、裝置與流量負載，以及城市規模網路模擬等測試方式，用來驗證以Aerial Sense建立的設計。</p><aside>編輯觀察：這套工具將無線網路的開發範圍延伸至環境感測；後續觀察重點，是感測能力能否在持續承載通訊流量時維持表現，而不只是單項偵測數字。</aside><p><a href="https://blogs.nvidia.com/blog/wireless-networks-physical-ai/">NVIDIA</a></p><ul></ul></article><article><h2>NVIDIA擴充本機AI開發：DGX Spark支援八機叢集、RTX Spark試行Linux</h2><p>NVIDIA更新本機人工智慧開發環境，涵蓋OpenShell代理執行環境、最多八台DGX Spark組成的叢集，以及RTX Spark筆電的實驗性Linux支援。這次更新同時處理模型在本機執行所需的運算資源、作業系統相容性與代理權限管理。
+
+針對能讀取檔案、執行工具及撰寫程式的代理，NVIDIA表示，OpenShell透過沙箱與使用者定義的安全政策設定行動邊界。例如，開發者可讓程式代理在指定程式碼儲存庫內編輯與測試，同時限制它存取系統其他部分。這是公司提出的權限控管設計，不代表本機代理因此沒有越權或資料外洩風險。
+
+應用整合方面，Perplexity的Portable Computer將在Windows應用程式中提供OpenShell測試版。ServiceNow的Arc桌面代理則以OpenShell為基礎建置，並採用NeMo Switchyard模型路由，讓查詢可先交由較小模型處理，需要時再轉向較大模型。
+
+硬體擴充方面，NVIDIA Sync應用程式已更新，支援最多八台DGX Spark組成叢集，以整合記憶體資源執行大型模型。依公司說明，最多四台系統可透過ConnectX-7線材直接互連；八台配置則需要網路交換器。NVIDIA也提供Muse Spark Open等模型的本機推論配置。
+
+RTX Spark筆電則新增Ubuntu與Omarchy的實驗性支援，開放使用者回饋。NVIDIA提醒，相容性會隨裝置及工作負載而異；Omarchy目前支援ASUS與Dell系統，其他製造商的支援仍待後續推出。開發者在安裝前，仍須確認裝置相容性並完成必要的韌體更新。</p><aside>編輯觀察：本機部署不只取決於模型能否載入，也涉及互連設備、作業系統相容性與代理可存取的資源；此次更新應分別檢視這些條件，不能把本機執行直接等同安全保證。</aside><p><a href="https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/">NVIDIA</a></p><ul></ul></article><article><h2>NVIDIA公布IGX Thor晶片認證，Agility與Boston Dynamics推進安全整合</h2><p>NVIDIA公布機器人平台的安全與部署進展，表示IGX Thor系統單晶片已取得TÜV Rheinland的IEC 61508符合性認證。此次公布的認證對象是晶片，不能據此推定採用該晶片的整台機器人，或其所有作業情境，都已獲得相同安全認證。
+
+依NVIDIA介紹，Halos結合IGX Thor工業級邊緣人工智慧平台、安全軟體，以及用於第三方認證的系統檢查，協助開發者建立、驗證與部署機器人。公司同時公布多家業者的整合進度，但各項工作所處階段並不相同。
+
+Agility正把Halos與IGX Thor整合進Digit 5的人員偵測安全系統，以擴大製造與物流場域部署。該公司也使用Isaac Lab與Isaac Sim，在模擬環境訓練及驗證Digit人形機器人的行為，支援Schaeffler南卡羅來納州工廠、GXO位於喬治亞州的SPANX設施等物料搬運應用。
+
+Boston Dynamics則已將Halos整合進機器人，用於支援與人員及其他自主機器共同運作的倉儲作業。NVIDIA另介紹SafeWorld使用Isaac Sim與Isaac Lab進行機器人測試及公開評測，並將其安全防護機制與OpenShell整合，以在模擬中評估風險、控制人工智慧代理的檔案與網路存取。</p><aside>編輯觀察：元件認證、模擬驗證與現場部署是不同層次的證據；判讀機器人安全進展時，關鍵是認證及測試涵蓋哪些對象，而非只看是否採用同一平台。</aside><p><a href="https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/">NVIDIA</a></p><ul></ul></article><article><h2>NVIDIA與ARPA-H合作，提供醫療機器人模擬與訓練工具</h2><p>NVIDIA宣布與ARPA-H合作，支援其自主介入與機器人計畫，讓研究團隊使用Isaac for Healthcare，在實體試驗前訓練及測試醫療機器人。這項合作聚焦機器人開發流程，目標是協助研發能將專科介入處置帶到病患身邊的機器人解決方案。
+
+依NVIDIA公布的內容，提供的技術包括Newton物理引擎與Isaac Lab框架，透過GPU加速的物理模擬，讓開發者以強化學習大規模訓練、評估機器人的控制策略。團隊可先在模擬環境中進行訓練與測試，再銜接實體試驗。
+
+NVIDIA以中風照護說明專科處置的可近性問題：部分病患距離具備血栓移除能力的醫院仍遠，促使研究團隊探索機器人介入的可能性。不過，這次公布的具體進展是研發工具與計畫支援，並非醫療機器人已完成臨床驗證，不能據此推論治療效果或實際部署成效。</p><aside>編輯觀察：這項合作的重點是實體試驗前的開發能力，而非已證實的醫療成果。評估後續進展時，應區分模擬訓練、實體測試與臨床成效。</aside><p><a href="https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/">NVIDIA</a></p><ul></ul></article><article><h2>NVIDIA公布製造業應用案例，涵蓋材料模擬、數位分身與品質控制</h2><p>NVIDIA公布與製造業及工業軟體夥伴的合作進展，應用從材料研發延伸到工廠規劃與品質控制。合作業者包括Cadence、Roboflow、Rockwell Automation、Siemens與Synopsys，方向是將專業AI代理、物理模擬及加速運算導入工程與生產流程。
+
+在材料研發端，Applied Materials使用NVIDIA CUDA-X函式庫，加速其物理材料模擬平台Ginestra。NVIDIA表示，相關計算速度最高可達僅使用CPU模擬的10倍，協助工程師在進行成本高昂的實體試驗前，先評估材料。這是公司公布的案例效能數字，不能直接視為所有材料或工作負載的通用結果。
+
+工廠規劃方面，Wistron以NVIDIA Omniverse函式庫建立數位分身，驗證美國德州Fort Worth組裝線的配置與作業程序。NVIDIA並稱，其品質控制工作流程結合PhysicsNeMo框架與Cadence模擬，將相關研究作業從15小時縮短至數秒。
+
+工業軟體合作也涵蓋設備部署前的驗證。Rockwell正將Omniverse函式庫整合至Emulate3D，協助製造商先模擬、測試設備與生產流程，再導入工廠。這些案例分別對應材料、產線與設備層級，實際效益仍須依各自的工作流程判讀。</p><aside>編輯觀察：製造業導入AI的評估單位應是具體流程，而不只是模型能力。材料計算加速與品質控制工時縮短屬於不同指標，不宜合併解讀為整座工廠的效率提升幅度。</aside><p><a href="https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/">NVIDIA</a></p><ul></ul></article><article><h2>Romanoff將65台虛擬機器移至Hyper-V，報價近三倍促成轉換</h2><p>Romanoff Renovations在使用vSphere超過15年後，於2026年與基礎設施代管業者Summit合作，將混合雲基礎設施轉向Microsoft Hyper-V，共遷移65台虛擬機器。該公司資訊科技資深經理Curtis Hanible向Ars Technica表示，促成轉換的原因，是收到一份接近原有支出三倍的報價。
+
+轉換平台的挑戰不只在技術選型。Hanible指出，團隊必須整理資料、確認遷移前置安排，並確保後端移轉不影響業務連線。Summit協助規劃所需時間、退回原環境的備案、作業手冊與新的標準作業程序；Romanoff花了六週完成遷移準備。
+
+實際切換則比團隊原先設想的時間短。Hanible說，原以為兩套系統需要並行數週，最後在週五晚間開始切換，週末完成作業，週一早上已可正常運作。不過，Romanoff並未全面停用VMware，異地備份與災難復原環境仍使用vCenter及vSphere。
+
+Hanible表示，轉換後整體成本降低近四成，涉及基礎設施、託管、訂閱與授權費用。他將Hyper-V的擴充性、彈性、可靠性及價格列為選擇因素；這些成效與選型判斷屬於該公司的個案經驗，並非不同企業遷移後都能取得的保證。</p><aside>編輯觀察：這個案例顯示，企業評估虛擬化平台替代方案時，除授權價格，也必須計入準備時間、營運連續性與備援安排；保留部分原平台，更說明遷移不必然是一次全面替換。</aside><p><a href="https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/">Ars Technica</a></p><ul></ul></article><article><h2>Allstate系統中斷進入第二週，網站登入恢復、內部服務仍傳異常</h2><p>美國保險公司Allstate自11月23日開始的系統中斷，截至11月30日已進入第二週，部分服務恢復，但尚未全面排除異常。TechCrunch當天確認，面向消費者的網站已可登入；網站則仍顯示服務中斷警示。
+
+這次故障影響網站、應用程式與內部系統，一度使客戶無法登入、查看保單文件、提出理賠申請或取得其他協助，業務人員使用的內部軟體與電子郵件也受影響。部分員工在Reddit回報，取得報價及辦理保單承保仍不穩定，有人表示只能透過Chrome存取Outlook郵件，也有人稱E-agent系統截至30日仍完全無法使用。這些員工回報與網站登入恢復，是不同層次的服務狀態，不能視為所有系統均已復原。
+
+Allstate表示，客戶仍可透過電話或當地業務人員聯繫公司，不會因這次問題被收取滯納金或失去保障。截至報導刊出，公司尚未公開說明中斷原因；目前不能將事件認定為駭客攻擊或資料外洩。</p><p><a href="https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/">TechCrunch</a></p><ul></ul></article><article><h2>Apple以續航爭取Safari用戶，宣稱影片串流比Chrome最多多五小時</h2><p>Apple推出新的Safari宣傳活動，以Mac的電池續航作為吸引用戶從Chrome轉換瀏覽器的主軸。公司宣稱，在其測試條件下，使用Safari串流影片，單次充電的播放時間最多可比Chrome增加五小時；這是Apple的測試主張，並非所有Mac與使用情境都能獲得相同增幅。
+
+Apple表示，測試於2026年8月進行，使用搭載Apple M5晶片的15吋MacBook Air，配備16GB統一記憶體、512GB SSD，並執行尚未正式發布的macOS Golden Gate。這些硬體與軟體條件，是理解續航數字的重要前提，不能直接套用到不同機型或其他工作負載。
+
+Engadget指出，過往獨立測試並非都支持Chrome較耗電的說法；開發者Matt Birchler於2024年進行的一項實驗，就曾在受測MacBook上得到Chrome耗電較少的結果。實際續航也受背景應用程式、螢幕與鍵盤亮度，以及作業系統狀態影響。對使用者而言，換瀏覽器是否有幫助，仍須連同電池健康度與日常用途判斷，不能只看宣傳中的最大差距。</p><p><a href="https://www.engadget.com/2328320/add-hours-macbook-battery-life-safari-switch/">Engadget</a></p><ul></ul></article><article><h2>Googlebook版Chrome M157調整直向分頁，滑鼠移入即可展開</h2><p>Googlebook上的Chrome M157已於11月16日推出，直向分頁列新增滑鼠移入自動展開、移開自動收合的操作。這項功能預設開啟，使用者查看分頁標題或整理群組時，不必再先點擊分頁列或展開按鈕，完成後也不必再次按鈕收合。
+
+分頁列現在也能調整寬度，但必須先關閉自動展開功能。使用者可在分頁列或展開、收合按鈕上按滑鼠右鍵，取消勾選滑鼠停留時自動展開分頁的選項；若要恢復自動展開，再以相同步驟開啟即可。
+
+M157也調整了「另存新檔」流程：從右鍵或三點選單選擇另存時，會開啟系統檔案選擇器，讓使用者修改檔名與儲存位置，不再需要先啟用實驗性旗標。這些變動聚焦日常操作；另有仍在Chrome Beta測試的功能，不能與穩定版已提供的更新混為一談。</p><p><a href="https://www.engadget.com/2328307/useful-googlebook-chrome-257-features-should-know-about/">Engadget</a></p><ul></ul></article></main></noscript>
+  <div id="reader-overlay" class="reader-overlay"></div>
+  <script>window.EDITORIAL_REQUESTED_DATE="2026-12-01";window.EDITORIAL_REQUESTED_EDITION="evening";</script>
+  <script src="assets/app.js?v=92f7bd2f98e0"></script>
+  <script defer src="assets/software-updates.js?v=f6f40640924b"></script>
+
+  <!-- Analytics：GoatCounter（免費、隱私友善、無 cookie）
+       後台流量：https://daily-briefing.goatcounter.com
+       文章點開會另送事件（path = article/<id>）→ 看得到「哪幾則最多人讀」。 -->
+  <script data-goatcounter="https://daily-briefing.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
