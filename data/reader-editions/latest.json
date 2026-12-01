@@ -1,78 +1,91 @@
 {
   "schema_version": 2,
-  "issue_number": "2026-11-30-evening",
-  "issue_label_zh": "2026-11-30 科技晚報",
-  "date": "2026-11-30",
-  "edition": "evening",
-  "edition_label_zh": "科技晚報",
-  "date_display_zh": "2026年11月30日·星期一·科技晚報",
+  "issue_number": "2026-12-01-morning",
+  "issue_label_zh": "2026-12-01 科技早報",
+  "date": "2026-12-01",
+  "edition": "morning",
+  "edition_label_zh": "科技早報",
+  "date_display_zh": "2026年12月1日·星期二·科技早報",
   "weather_locations": [],
   "tagline_zh": "由 AI 為你策展，掌握科技與時事",
   "categories": [
+    {
+      "id": "ai-ml",
+      "name_zh": "一手模型消息"
+    },
+    {
+      "id": "robotics",
+      "name_zh": "機器人／具身智慧"
+    },
+    {
+      "id": "tech-product",
+      "name_zh": "產品發布／平台戰爭"
+    },
     {
       "id": "vc-business",
       "name_zh": "產業深度／商業應用"
     },
     {
+      "id": "security",
+      "name_zh": "技術風險"
+    },
+    {
+      "id": "dev",
+      "name_zh": "社群熱度／開發者"
+    },
+    {
+      "id": "ai-tools",
+      "name_zh": "人工智慧工具"
+    },
+    {
       "id": "taiwan",
       "name_zh": "中文科技"
+    },
+    {
+      "id": "science",
+      "name_zh": "人工智慧研究趨勢"
     }
   ],
   "articles": [
     {
-      "id": "2026-11-30-evening:event-02",
-      "original_id": "event-02",
-      "category": "vc-business",
+      "id": "2026-12-01-morning:event-01",
+      "original_id": "event-01",
+      "category": "ai-ml",
       "is_headline": true,
-      "title_zh": "歐洲資料中心擴張遇阻　用電、土地與許可爭議促跨國抗議",
-      "lede_zh": "AI熱潮推動歐洲資料中心擴張，也讓用電、用水與土地利用爭議升高。歐洲多地公民團體與倡議者11月發起跨國串連示威，要求暫停新建案；部分開發計畫則已因規劃許可、環境評估或法律爭議受阻。\n\n愛爾蘭的壓力反映在用電結構上：報導所引官方數據顯示，資料中心去年占全國用電量23%，高於2015年的5%。納斯居民正抵制兩項大型開發計畫，其中一項已取得規劃許可，但面臨訴訟；另一項為微軟規劃的開發案，土地已劃設為資料中心專區，尚未正式提出申請。居民對施工噪音、污染與健康的疑慮，是反對理由，不能直接視為已證實的損害。\n\n芬蘭同時呈現投資擴張與監管阻力。依芬蘭產業聯盟統計，當地約有160個處於不同規劃階段的資料中心項目，其中31個正在興建。Google今年9月宣布在芬蘭投資130億歐元；不過，芬蘭有關單位近期發現兩處預定地存在非法砍伐森林、缺少強制性環境影響評估等問題，已下令暫停施工。\n\n開發許可也成為其他市場的關卡。Google於11月28日宣布，因地方政府裁定缺乏適當規劃許可，已暫停在比利時沙勒羅瓦附近興建資料中心；希臘部分開發案則面臨法院訴訟。這些個案的程序與原因不同，不能一概視為全面禁止資料中心。\n\n地方反對聲浪與歐盟擴張目標形成拉鋸。歐盟仍希望在未來7年內將資料中心容量提高3倍，並已提議制定相關設施的環境效率評級。如何協調建設需求、資源使用與地方規劃，正成為AI基礎設施投資必須面對的課題。",
+      "title_zh": "Anthropic延後下一代模型預訓練至少六週，逾百名技術人員轉投入安全",
+      "lede_zh": "Anthropic執行長Dario Amodei表示，公司已將下一代模型的預訓練從11月延至1月，至少推遲六週，以改善模型權重保護與對齊品質，並調動逾百名技術人員投入安全工作。他強調，這是提高安全標準的預防性決定，並非回應特定安全事件；若1月時改善仍不足，暫停時間可能延長。\n\n人力調整涉及原本負責預訓練、強化學習與推論等工作的團隊，轉投入對齊、資安、監控及防護措施。Amodei說明的工作還包括修補內部漏洞、為敏感模型設置高度隔離的運算叢集、清理訓練資料與強化學習環境，以及以內部開發的軟體取代外部相依元件。\n\n調整不只影響預訓練。Amodei表示，由於內部防濫用措施尚未達到更強模型的要求，公司也延後數項發布，並限制一款新模型在內部的全面使用，以擴充監控。不過，小規模內部研究仍持續進行；他也指出，多數措施目前屬於實驗，而非永久承諾。\n\n另一項實驗是新前沿模型訓練完成後，等待14天才用於提升後續模型能力的研究，安全與對齊工作則不受此限。這比Amodei主張立法要求的60至90天短。他另倡議強制風險評估、政府或第三方測試，以及讓外部評估人員取得接近員工層級的存取權限。\n\n這些等待期是否足夠，仍有不同看法。人工智慧安全非營利組織CivAI研究主管Andrew Yoon向TechCrunch表示，無論14天的公司承諾或60至90天的立法提案都太快，認為仍可能讓產業接近危險界線。公司已採取的安排、實驗性承諾與尚待立法的提案，因而須分開看待。",
       "bullets_zh": [],
       "source": {
-        "name": "中央社國際",
-        "url": "https://www.cna.com.tw/news/aopl/202611300106.aspx",
-        "published_at": "2026-11-30T13:58:59+08:00",
-        "reading_time_min": 2
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "資料中心投資不只取決於資金與運算需求，電力供應、土地規劃及許可程序也可能限制建設進度。各地案例顯示，地方協調與法規遵循應納入投資評估，而不能把所有阻力簡化為居民反對科技。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "來源為中央社國際已取得的報導節錄，非全文；其中官方統計、團體說法與各地處置依報導交代，未另取得原始統計表、環評文件或許可裁定。"
-    },
-    {
-      "id": "2026-11-30-evening:event-03",
-      "original_id": "event-03",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "亞洲科技股反彈　SK海力士漲逾11%、聯發科上揚8.6%",
-      "lede_zh": "亞洲科技股11月30日買氣回升，韓國SK海力士上漲逾11%，日本鎧俠漲逾12%，台灣聯發科上揚8.6%。韓國股市整體上漲6.2%，在當天亞洲主要市場中表現突出。\n\nAI類股經過上週震盪後，本週開場反彈。美股在感恩節休市日前後的強勁走勢，也為亞洲市場提供支撐；東京股市當天收高2.3%，台北股市亦上漲。不過，這些市場與個股的漲幅不同，不能將整體指數變化全部歸因於AI題材。\n\n市場接下來關注黃仁勳自12月1日起在美國國會出席的連串聽證。韓股另有金融集團可能增加護盤基金承諾金額的消息，顯示當天行情同時受到科技股買氣與當地市場因素影響。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社財經",
-        "url": "https://www.cna.com.tw/news/afe/202611300234.aspx",
-        "published_at": "2026-11-30T17:52:38+08:00",
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+        "published_at": "2026-11-30T15:59:45+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這波行情呈現科技股買氣回升，但單日價格變動不足以證明AI企業的基本面或獲利前景已改善，也不宜據此判定先前的市場疑慮已經消退。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "來源為中央社財經已取得的報導節錄，非全文；漲幅與市場背景依該報導整理，未另取得交易所行情或資金流向資料。"
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [
+        {
+          "source_name": "The Decoder",
+          "source_title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+          "source_url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"
+        }
+      ],
+      "source_evidence_note_zh": "已取得TechCrunch AI與The Decoder兩篇報導正文；未取得Amodei原始文章。公司措施、延後原因與安全效果的說明均依報導保留歸屬，未經獨立驗證。"
     },
     {
-      "id": "2026-11-30-evening:event-04",
-      "original_id": "event-04",
-      "category": "vc-business",
+      "id": "2026-12-01-morning:event-09",
+      "original_id": "event-09",
+      "category": "robotics",
       "is_headline": false,
-      "title_zh": "合庫看AI投資：獲利與現金流成焦點，須留意客戶集中風險",
-      "lede_zh": "AI投資能否轉化為實際獲利，以及現金流是否足以支撐資本支出，成為合庫關注的產業焦點。合庫金11月30日舉行第3季法說會，首席經濟學家徐千婷對全球AI產業中長期發展仍持正面看法，但認為市場將更關注何時開始賺錢、投資報酬率與資金支應能力。\n\n需求面上，徐千婷指出，AI應用持續擴展、算力需求續增，仍為基礎建設投資提供支撐。合庫證券主管則認為，AI投資熱潮進入修正，市場會更嚴格檢視成長能否轉換為實際獲利，投資判斷也將更重視企業基本面、評價合理性與風險控管，而非單純追逐題材。\n\n產業集中度也是合庫提出的觀察重點。徐千婷認為，全球AI產業對單一企業及核心領導人的依賴程度偏高，構成值得注意的風險；她並以近期輝達（NVIDIA）風波為例，表示其經營不確定性已降低，但市場信心仍在逐步修復。\n\n對台灣而言，徐千婷預期，AI需求仍將是明年出口、民間投資與經濟成長的動能，但也提醒須留意客戶集中度偏高、資本支出放緩，以及訂單可能遞延等風險。這些是合庫對後續產業走勢的判斷，並非相關風險已經實現。",
+      "title_zh": "中國擴大機器人出口管制，整合關節與相關軟體納入許可要求",
+      "lede_zh": "中國宣布擴大機器人及相關硬體、軟體技術的出口管制，預定2026年12月29日生效。中國商務部在11月30日聲明中以國家安全為由，將部分機器人與零組件列入兩用項目管理，出口企業須向政府申請許可。\n\n管制範圍涉及符合特定條件的足式與輪式機器人。報導列出的規格包括不含電池重量超過65公斤，以及無線電或衛星通訊、極端冷熱環境運作等能力，也涉及速度、航程、跳躍與攀爬表現。硬體項目另涵蓋用於驅動機器手臂與腿部的特定「整合關節」。\n\n軟體同樣納入管理，包括為足式機器人設計的作業系統、模擬軟體、資料蒐集與AI模型訓練系統，以及手臂與關節控制、感測器整合、定位和導航軟體。這使出口許可要求不只涉及整機，也延伸至部分零組件與開發系統。\n\nArs Technica分析，新規可能增加外國客戶取得中國機器人供應鏈產品的難度；其中，Tesla正使用多項中國製零組件開發Optimus人形機器人，其他美國業者與大學研究實驗室也仰賴相關供應鏈。不過，目前公布的是管制與許可安排，尚不能據此認定美國廠商已遭斷供，個別產品能否出口仍須視適用條件與許可結果而定。",
       "bullets_zh": [],
       "source": {
-        "name": "中央社財經",
-        "url": "https://www.cna.com.tw/news/afe/202611300229.aspx",
-        "published_at": "2026-11-30T17:42:27+08:00",
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+        "published_at": "2026-11-30T22:07:30+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
@@ -80,52 +93,552 @@
       "evidence_note_zh": "依來源可讀節錄整理。",
       "editorial_analysis_zh": "",
       "supporting_sources": [],
-      "source_evidence_note_zh": "本則依中央社財經報導節錄撰寫，未取得全文；產業展望與風險判斷均為報導中合庫主管的說法，未另取得獨立驗證資料。"
+      "source_evidence_note_zh": "本次取得Ars Technica報導節錄，並非全文，未取得中國商務部公告原文與完整管制規格。對美國企業及研究機構的供應鏈影響屬報導分析，未有已斷供的證據。"
     },
     {
-      "id": "2026-11-30-evening:event-01",
-      "original_id": "event-01",
-      "category": "taiwan",
+      "id": "2026-12-01-morning:event-04",
+      "original_id": "event-04",
+      "category": "tech-product",
       "is_headline": false,
-      "title_zh": "GB300流入中國引爭議　技嘉稱合規出貨、吳誠文：必要時與美方討論管制",
-      "lede_zh": "輝達GB300人工智慧伺服器流入中國的爭議延燒至台灣供應鏈。技嘉11月30日表示，被追查的樣本伺服器於2025年底出貨給馬來西亞客戶，流程合法合規，但公司不知道機器為何出現在上海。行政院政委兼國科會主委吳誠文則表示，必要時台灣可與美國共同討論AI晶片管制。\n\n彭博的調查指出，兩家中國企業將輝達高階Blackwell機櫃安裝於上海一處資料中心，並用作向金融機構貸款的抵押品。報導透過公開保固資料庫查詢產品序號，指向由技嘉製造的伺服器。這項流向指控與技嘉所稱的合法出貨仍須分開看待，目前取得的資料尚不足以認定技嘉違反出口規定。\n\n吳誠文表示，台灣廠商與輝達合作的產品銷往全球，政府會配合美方要求，經濟部也持續維持台美貿易談判達成的相關協議。至於是否主動加嚴管制，他的回應是，在有必要且與美方達成協議的情況下共同討論，並非宣布立即採取新的限制措施。\n\n美國國會也正調查輝達是否違反對中國的出口管制。黃仁勳預定12月1日以證人身分出席眾議院三個委員會的閉門聯席會議，12月3日再以唯一證人身分出席聯邦參議院銀行委員會公開聽證會，出口管制爭議將進一步進入國會審查。",
+      "title_zh": "AWS新增文件、試算表與簡報工具，讓AI代理在檔案內協作",
+      "lede_zh": "AWS宣布為企業AI工作空間AWS Quick新增Quick Docs、Quick Sheets與Quick Slides，分別處理文件、試算表及簡報。Quick Docs預計12月開放預覽，另外兩項工具則於2027年1月接續開放，將AI代理直接帶進雲端檔案的編輯流程。\n\nAmazon表示，Quick代理可更新資料、留下或回覆留言，並以追蹤修訂方式提出變更。代理也有自己的游標，讓使用者看見它正在檔案的哪個位置工作；對於提出的修改建議，使用者可選擇接受或拒絕。\n\n這套工具也強調跨工作情境運用資訊。依Amazon舉例，業務主管可要求代理根據客戶上週寄來的電子郵件，更新簡報中的特定段落；代理也能提示可能影響草稿的新資訊，例如同事留言、客戶郵件或即時新聞。工具另支援匯入與匯出Word、Excel及PowerPoint檔案。\n\nAmazon表示，Quick Docs背後的技術目前每月已有15萬名內部員工使用。這是公司繼停止WorkDocs服務後，再度擴充辦公軟體布局；此次不只提供內容生成介面，也把代理的操作位置、修訂紀錄與使用者確認納入協作設計。",
       "bullets_zh": [],
       "source": {
-        "name": "中央社財經",
-        "url": "https://www.cna.com.tw/news/afe/202611300235.aspx",
-        "published_at": "2026-11-30T17:52:40+08:00",
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+        "published_at": "2026-11-30T13:47:50+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "這次產品設計的觀察重點，是代理能否在既有文件工作流程中提供可追蹤、可取捨的修改，而不只是生成一份新內容。預覽開放並不等於已證明能提升企業生產力。",
+      "supporting_sources": [
+        {
+          "source_name": "Ars Technica",
+          "source_title": "Amazon takes another shot at productivity software, this time with AI agents",
+          "source_url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+        },
+        {
+          "source_name": "The Decoder",
+          "source_title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+          "source_url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/"
+        },
+        {
+          "source_name": "Engadget",
+          "source_title": "Amazon's AI workspace launches docs, sheets and slides apps",
+          "source_url": "https://www.engadget.com/2331109/amazon-ai-workspace-launches-docs-sheets-and-slides-apps/"
+        }
+      ],
+      "source_evidence_note_zh": "已取得TechCrunch AI報導正文，以及Ars Technica、The Decoder、Engadget的報導節錄，後三者並非全文。各來源對訂閱價格與適用方案的描述不同，本則不據此判定售價。代理功能與內部使用規模為Amazon說法，未經獨立實測或查核。"
+    },
+    {
+      "id": "2026-12-01-morning:event-12",
+      "original_id": "event-12",
+      "category": "tech-product",
+      "is_headline": false,
+      "title_zh": "Apple與新聞出版商合作，將報導整合至Siri AI知識能力",
+      "lede_zh": "Apple宣布與多家新聞出版商建立合作，將新聞報導整合至Siri AI的廣泛知識能力。公司表示，目的是讓這項內建人工智慧助理在回答使用者問題時，能提供更新的資訊；合作交易條件並未公開。\n\n首批參與者涵蓋大型新聞品牌與地方媒體，包括Associated Press、The Atlantic、BBC、CNN、The Guardian及The Washington Post等；地方出版品則有The Arizona Republic、The Detroit News等。Apple表示，未來會持續加入更多出版商，已公布名單並非後續合作的完整範圍。\n\n新聞內容合作也是多家人工智慧業者採取的路線。OpenAI已與Associated Press、The Atlantic等出版商簽訂協議，Google的合作對象包括CNN、Financial Times與Axios，Meta也與People Inc.等媒體建立合作。不過，這些合作對象的重疊，不代表各家取得的內容權利或付款條件相同。\n\nApple今年9月推出由Apple Intelligence支援的升級版Siri AI，加入較具對話性的互動，以及理解使用者個人情境與螢幕內容的能力。Siri AI回答資訊問題時也會提供來源連結。此次合作聚焦新聞資訊的更新，但具體授權範圍與付款安排，目前仍無法從未公開的交易條件判定。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+        "published_at": "2026-11-30T15:05:53+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "新聞合作為Siri AI增加更新資訊的來源，但內容取得、來源呈現與回答正確性仍是不同層次的問題，不能僅憑合作名單判定實際回答品質。",
+      "supporting_sources": []
+    },
+    {
+      "id": "2026-12-01-morning:event-20",
+      "original_id": "event-20",
+      "category": "tech-product",
+      "is_headline": false,
+      "title_zh": "Google將擴大簡訊驗證，協助使用者解除自動帳號鎖定",
+      "lede_zh": "Google宣布自12月1日起擴大簡訊驗證的適用範圍，讓部分遭自動安全系統鎖定的帳號，可透過驗證恢復存取，不必完全依賴人工申訴。這項調整並非取消自動安全檢查，簡訊解鎖也不會適用於所有情況。\n\n事件起於Railway工程師Noah Dunnagan在X發文，表示自己的Google帳號遭停用；貼文廣泛傳播後，Google與他聯繫並恢復帳號。Dunnagan後續說明，該帳號已有一段時間未使用，啟用贈送的試用方案後遭到鎖定。\n\nGoogle執行長Sundar Pichai與公司官方帳號表示，這次鎖定是自動帳號安全系統為防止帳號遭接管而觸發，並非使用Antigravity程式開發工具所致。Google也區分安全鎖定與服務違規處置：若使用者違反特定服務的使用條款，公司表示會先提出警告，再停用該項服務的存取權，而不是因此封鎖其他帳號資料。\n\nGoogle原本就允許部分受停用帳號透過簡訊驗證解鎖，此次是擴大提供範圍，而非全新建立機制。Pichai表示，公司也在檢視帳號安全流程的其他改善方式。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
+        "published_at": "2026-11-30T14:07:49+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "出貨合規主張、設備最終流向與是否違反出口管制，是需要分別查證的問題。後續審查的關鍵，在於能否釐清設備移轉路徑，而非僅憑製造商身分判定責任。",
+      "editorial_analysis_zh": "當多項服務集中於同一帳號，安全鎖定與違規停權的界線，以及使用者能否自行復原，都是平台信任的重要環節。簡訊驗證擴大後的實際價值，仍取決於適用條件與復原流程是否清楚。",
       "supporting_sources": [
         {
-          "source_name": "中央社國際",
-          "source_title": "黃仁勳赴國會聽證前夕　川普力挺並稱超強晶片將登場",
-          "source_url": "https://www.cna.com.tw/news/aopl/202611300068.aspx"
+          "source_name": "Ars Technica",
+          "source_title": "Google announces expansion of SMS verification to unlock suspended accounts",
+          "source_url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/"
         }
       ],
-      "source_evidence_note_zh": "依中央社財經與中央社國際已取得的報導節錄整合，並非兩篇全文；未取得彭博原始調查或出貨文件供獨立核對。"
+      "source_evidence_note_zh": "已取得TechCrunch與Ars Technica的報導節錄，非兩篇全文；未直接取得Google公告原文。推出時間、適用限制與公司說明依兩份節錄交叉整理。目前取得的資訊未交代擴大適用的完整條件。"
+    },
+    {
+      "id": "2026-12-01-morning:event-22",
+      "original_id": "event-22",
+      "category": "tech-product",
+      "is_headline": false,
+      "title_zh": "DDR6設計預覽朝更短模組、更高頻寬發展，上市時程未定",
+      "lede_zh": "DDR6記憶體的設計方向逐漸浮現，變化不只在速度，也包括模組外形。Engadget報導，半導體標準組織JEDEC預覽的DDR6設計，預期可提供現有DDR5套件兩至四倍的記憶體頻寬，模組長度則縮短約45%；目前仍在開發階段，規格可能調整，尚無正式消費市場上市時程。\n\n報導列出的模組長度將從DDR5的133毫米縮至74毫米，目的是提高記憶體配置密度，讓系統有機會在更靠近處理器的位置容納更多記憶體，而非單純改變外觀。為因應模組縮小後的晶片配置空間，設計也朝支援更高容量晶粒與改善堆疊方式發展。\n\nJEDEC預覽所著眼的應用，包括人工智慧推論與代理式人工智慧等需要搬移大量資料的工作負載，試圖緩解高效能運算的記憶體頻寬瓶頸。不過，JEDEC也提醒，頻寬增加不必然代表應用程式效能提升，目前亦無遊戲效能改善的確認資訊。\n\n對準備升級電腦的使用者而言，DDR6尚不能視為可立即採購的選項。報導指出，重新設計的模組預期無法相容DDR5插槽，未來採用時可能還需要搭配相容的主機板與處理器；實際規格與平台需求仍待後續確定。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2328072/ddr6-ram-coming-wont-look-like-whats-in-your-pc/",
+        "published_at": "2026-11-30T19:30:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依已取得的Engadget報導節錄撰寫，未取得全文或JEDEC原始文件。尺寸、頻寬及相容性方向均為報導所述的開發中設計資訊，並非已上市產品規格或獨立實測結果。"
+    },
+    {
+      "id": "2026-12-01-morning:event-26",
+      "original_id": "event-26",
+      "category": "tech-product",
+      "is_headline": false,
+      "title_zh": "Fraimic電子紙畫框結合語音生成，免訂閱但採點數計費",
+      "lede_zh": "Fraimic將生成式AI放進電子紙畫框，使用者可透過語音描述想呈現的畫面，也能自行上傳圖片。產品的AI功能不須訂閱，但並非無限免費：每年提供100點免費額度，每次生成消耗1點，額度不足可另行購買。\n\n產品提供兩種尺寸，13.3吋Standard Canvas搭配14乘18吋外框，標價$349；較大版本採31.5吋顯示器、24乘36吋外框，標價$1,199。Engadget此次評測的是Standard Canvas，採用E Ink Spectra 6技術，解析度為1,600乘1,200，透過USB-C充電。Fraimic宣稱電池可使用多年，但評測未驗證這項續航說法。\n\n操作方式以畫框邊緣的觸控區搭配麥克風為主，點按後說出內容與風格，再確認生成。依Engadget評測，透過OpenAI生成圖片約需不到一分鐘；使用者也能從網頁介面上傳圖片，或選擇The Met的藝術作品，不必另外安裝應用程式。生成點數用完後，可購買50至400點的套組；反覆調整生成結果也會消耗點數。\n\n顯示效果則有電子紙的取捨。Engadget認為畫面具有近似紙張的觀感，但近距離觀看銳利幾何線條時可能看見像素，部分相近色調的呈現也受限。網頁介面另有本機上傳選項，可供手動傳送圖片；透過API還能串接Home Assistant等工具，安排圖片更換或連結天氣、行事曆，不過評測指出進階整合的設定較複雜。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame/",
+        "published_at": "2026-11-30T19:00:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "免訂閱不等於生成服務沒有持續成本。評估這類AI硬體時，除了尺寸與顯示效果，也須區分免費額度、額外生成費用，以及不依賴生成服務的圖片上傳功能。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "取得資料為Engadget評測節錄，並非全文；操作速度、顯示效果與整合難度均為該媒體的評測觀察，未另行實測。多年續航為廠商宣稱，節錄亦明示難以在此次評測中驗證。價格保留來源的「$」標示，未換算幣值。"
+    },
+    {
+      "id": "2026-12-01-morning:event-06",
+      "original_id": "event-06",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "輝達強化出口法遵，要求美國境外新型雲端業者使用部署驗證工具",
+      "lede_zh": "輝達宣布擴大晶片出口管制與治理措施，新增法遵長、安全長等高階職位，並要求所有美國境外的新型雲端服務商客戶使用Fleet Intelligence工具，協助驗證GPU產品身分與部署所在地，降低高階AI晶片遭非法轉運的風險。\n\nFleet Intelligence是開源監測軟體，原先用於追蹤GPU部署後的運作情況，協助客戶找出瓶頸、改善效能。它也能提供即時完整性與驗證資料，作為核實GPU所在地的依據。中央社報導，這項工具目前涵蓋超過10萬顆已實際部署的資料中心GPU。\n\n不過，部署監測並不等於輝達能直接掌握所有晶片流向。Fleet Intelligence不會直接向輝達提供資料，也無法單方面辨識走私庫存。這次要求的重點，是讓相關資料更容易核實，並供執行出口管制的美國工業暨安全局等監管機關取得。\n\n此次措施同時涵蓋組織治理與客戶端部署驗證：前者新增負責法遵及安全的高階職位，後者則把監測工具列為美國境外新型雲端客戶的使用要求。輝達表示，希望與美國國會及政府合作，打擊晶片走私與轉運。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+        "published_at": "2026-11-30T16:15:45+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "這項要求把出口法遵延伸到晶片部署後的資料驗證。但工具提供的是查核依據，不能把它等同於已能自動辨識、追蹤或阻止所有非法轉運。",
+      "supporting_sources": [
+        {
+          "source_name": "中央社財經",
+          "source_title": "輝達擴大國安出口管制　追蹤高階AI晶片防止非法轉運",
+          "source_url": "https://www.cna.com.tw/news/aopl/202611300311.aspx"
+        }
+      ],
+      "source_evidence_note_zh": "已取得TechCrunch AI報導正文及中央社報導節錄，中央社內容並非全文。工具的部署規模與用途依已取得報導整理，未直接查閱輝達公告、工具程式碼或進行技術驗證。"
+    },
+    {
+      "id": "2026-12-01-morning:event-08",
+      "original_id": "event-08",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "黃仁勳赴美國國會閉門約談，情報委員會退出、外委會主導",
+      "lede_zh": "美國眾議院就輝達晶片出口管制與公司治理進行的約談安排出現變動。黃仁勳預定12月1日出席閉門約談，法務長泰特則於2日接受詢問；原訂共同參與的情報委員會退出，改由外交委員會主導，美中戰略競爭特別委員會仍將參與。\n\n兩場約談將不公開，並製作逐字紀錄。情報委員會發言人表示，安排是為了在有限時間內充分詢問黃仁勳與泰特，委員會也已要求透過保密方式取得相關資訊。情報委員會民主黨籍首席議員海姆斯則稱，退出是主席克勞福的單邊決定，並認為可能延後釐清重要國安問題。\n\n約談議題包括輝達晶片出口管制安排，以及先進晶片為何流入中國。議員也將詢問黃仁勳與被指為中國間諜的黃樂之間的關係，是否涉及國安影響。這些均是國會要求說明的問題與相關指控，不能視為已確認的違法事實。\n\n審查範圍也延伸至董事會決策及其與政府的互動。參議員Jack Reed要求輝達公布川普催促董事會讓黃仁勳復任的通話逐字紀錄，並要求黃仁勳揭露與川普的所有通訊。相較於較早報導所列的三個委員會共同參與安排，後續消息已更新為情報委員會退出；目前尚無這兩場約談的結果。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社國際",
+        "url": "https://www.cna.com.tw/news/aopl/202612010005.aspx",
+        "published_at": "2026-12-01T05:18:00+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [
+        {
+          "source_name": "Ars Technica",
+          "source_title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+          "source_url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/"
+        }
+      ],
+      "source_evidence_note_zh": "本次取得中央社與Ars Technica報導節錄，並非全文。約談安排採較晚的中央社報導更新；未取得閉門約談紀錄、公司內部調查資料或相關通話原件，文中指控不代表已獲司法認定。"
+    },
+    {
+      "id": "2026-12-01-morning:event-10",
+      "original_id": "event-10",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "Amazon擬於2027年底對外供應Trainium，從雲端租用走向晶片銷售",
+      "lede_zh": "Amazon計畫直接向其他公司銷售自家Trainium人工智慧晶片，預計自2027年底開始向外部資料中心出貨。過去Trainium僅透過AWS資料中心提供租用；這項規畫將讓Amazon以直接供應晶片的方式，與Nvidia、AMD及Google競爭，但出貨時程仍屬計畫。\n\n軟體工具也是這項布局的一環。為了與Nvidia的CUDA軟體平台競爭，Amazon運用人工智慧程式代理開發新的控制工具：一種模式讓使用者精細控制硬體，另一種則可自動將PyTorch程式碼轉換為適用於Trainium的形式。\n\n供應能力仍是商業擴張的限制。Amazon晶片業務負責人Peter DeSantis表示，製造商TSMC的供應產能仍是一大障礙。這項業務目前仍高度仰賴Anthropic與OpenAI，客戶也包括Pinterest、Uber及Nasdaq；對外銷售計畫能否落實，仍須觀察產能與軟體工具的配合情況。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+        "published_at": "2026-11-30T13:56:35+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "直接銷售晶片與出租雲端運算資源是不同的商業模式。這項計畫的觀察重點，不只是出貨日期，也包括Amazon能否以軟體工具與供應能力支撐外部資料中心的使用需求。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為已取得的The Decoder報導節錄，並非全文；出貨時程為規畫，非已完成的供貨紀錄。"
+    },
+    {
+      "id": "2026-12-01-morning:event-11",
+      "original_id": "event-11",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "CPU新創Nuvacore募資逾2億美元，估值突破22億美元",
+      "lede_zh": "晶片新創Nuvacore完成由Coatue領投、規模超過2億美元的A輪募資，公司估值超過22億美元。這家成立僅八個月的公司，打算打造節能CPU；共同創辦人兼執行長Gerard Williams表示，目前仍處於晶片設計的非常早期階段。\n\nNuvacore的市場押注與人工智慧代理有關。代理執行網頁搜尋、程式碼等運算密集任務，也帶動CPU需求。Williams認為，隨著更多人工智慧推論工作交由通用處理器處理，CPU需求最終可能超越GPU；這是他的市場判斷，並非已發生的需求反轉。\n\n公司希望在幾年內推出首款晶片，長期目標則是成為市場領導者，意味著將與Intel、Arm等既有業者競爭。Arm同時也是Nuvacore的策略投資人。Coatue共同創辦人Thomas Laffont則已加入公司董事會。\n\nNuvacore由Gerard Williams、John Bruno與Ram Srinivasan共同創立，三人先前的公司Nuvia於2021年以14億美元出售給Qualcomm。目前Nuvacore約有140名員工，分布在四個辦公室，據點包括矽谷與奧斯汀。資金與團隊規模已逐步到位，但產品仍在早期設計階段，募資估值不能視為晶片效能或市場地位的證明。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+        "published_at": "2026-11-30T14:11:43+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "這筆投資押注的是人工智慧推論工作可能向通用CPU移動，而不只是專用加速晶片的成長。是否形成新市場機會，仍須與公司尚處早期的產品進度分開看待。",
+      "supporting_sources": []
+    },
+    {
+      "id": "2026-12-01-morning:event-14",
+      "original_id": "event-14",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "Caelus Space 獲300萬美元融資，以 AI 衛星影像分析切入基礎設施監測",
+      "lede_zh": "以色列新創 Caelus Space 取得300萬美元種子前輪融資，由 Verdict Capital 單獨投資。公司以 AI 分析衛星影像中的地表與人工結構微小位移，鎖定保險公司及基礎設施業者，希望協助辨識建築、橋梁與道路的不穩定徵兆。\n\nCaelus 表示，其模型可量測精度達兩毫米的位移，再搭配自有的地質工程失效模式資料庫，評估是否構成結構風險。共同創辦人 Amit Hellman 說，客戶只需提供地址，就能透過衛星資料進行遠端監測；他並表示，公司已有三名付費客戶，其中包括一家大型保險公司與一家再保險公司。\n\n公司宣稱，其系統原可在2021年美國佛羅里達州 Champlain Towers South 倒塌前一年多，辨識地面位移與結構不穩定跡象，也可更早發現舊金山 Millennium Tower 的問題。但這些說法來自事後回溯分析，而非事故前實際發出的預測，不能直接當成已驗證的預警能力。\n\n產品規劃的用途包括協助保險業評估承保與持續監測物業，以及讓公路、鐵路業者找出需要維護或深入檢查的路段。Hellman 表示，目前採用的既有衛星資料每六天取得一次，下一階段希望將自有感測器與硬體送入太空，提高影像取得頻率；這仍屬公司未來計畫。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+        "published_at": "2026-11-30T14:23:06+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "這類服務的商業價值取決於能否把位移訊號轉成可靠的檢查與維護依據。回溯辨識事故徵兆與實際提前預警仍是不同證據層級，不宜混為一談。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得 TechCrunch 報導正文；兩毫米精度、提前辨識事故徵兆及客戶數均為公司說法，提供資料未包含獨立驗證。事故案例屬回溯分析，並非事前預警紀錄。"
+    },
+    {
+      "id": "2026-12-01-morning:event-02",
+      "original_id": "event-02",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "OpenAI倡議超級智慧共同標準，跨越能力門檻前須提出安全證明",
+      "lede_zh": "OpenAI呼籲為超級智慧開發建立共同標準，主張對其超越人類智慧的程度設定可調整的界線，並要求模型在跨越特定能力門檻前，提出具備充分防護措施的證明。這項立場出自執行長Sam Altman、共同創辦人Greg Brockman與公司聯名發表的文章。\n\n公司將人類控制權列為核心原則，表示寧可不打造超級智慧，也不願以交出人類對自身未來控制權的方式開發，並呼籲其他前沿模型實驗室作出同樣承諾。在能力衡量上，OpenAI再次提出以困惑度作為指標之一，搭配其他測試，而非只依賴單一衡量方式。\n\nOpenAI另自述，曾在9月暫停最強模型的訓練，將重心轉向安全，即使因此在競爭中失去部分優勢。公司認為，共同標準可避免較審慎的開發者因放慢腳步而落後。這是公司對開發安排與產業誘因的說明，並不等同於其安全措施已獲成效驗證。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+        "published_at": "2026-11-30T19:38:08+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "僅取得The Decoder報導節錄，未取得報導全文或OpenAI原始文章。暫停訓練、競爭影響及安全立場均為報導所載的公司說法，未經獨立驗證。"
+    },
+    {
+      "id": "2026-12-01-morning:event-05",
+      "original_id": "event-05",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "Google拆開搜尋紀錄與AI訓練授權，保留紀錄也能拒絕使用",
+      "lede_zh": "Google宣布調整搜尋服務的資料控制方式，將搜尋紀錄保存與生成式AI訓練授權分開。使用者未來可繼續記錄、查閱帳號中的搜尋歷史，同時拒絕讓後續搜尋活動被用於訓練AI模型，不必再為了退出訓練而關閉整項搜尋紀錄功能。\n\n這項變更修正了今年稍早政策下的綁定選擇。原先Google雖提供退出AI訓練的方式，卻不是獨立控制項，使用者若要阻止相關資料用於訓練，也得一併放棄保存搜尋紀錄。先前政策涉及的資料不只有文字搜尋，也包括使用者上傳至搜尋工具的圖片、檔案及影音內容。\n\n新選項將設於搜尋服務紀錄設定頁面，涵蓋的服務包括Google Search、Maps與Shopping。Google表示，設定會在未來幾個月逐步向全球使用者推出，因此這次公告並不代表所有帳號已立即取得新開關。\n\nGoogle未說明這次調整的原因。先前Electronic Frontier Foundation等倡議團體曾質疑，舊政策增加了消費者保護個人資料的負擔；此次改動則讓保存紀錄與提供訓練資料，成為可以分別決定的兩件事。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+        "published_at": "2026-11-30T16:44:41+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "將功能使用與模型訓練授權拆開，能減少使用者為保護資料而犧牲搜尋紀錄功能的取捨。不過，這項新控制不宜被理解為涵蓋整個帳號、所有服務的通用退出機制。",
+      "supporting_sources": [
+        {
+          "source_name": "Engadget",
+          "source_title": "Google is adding a new way to opt out of its AI training programs",
+          "source_url": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/"
+        }
+      ],
+      "source_evidence_note_zh": "已取得TechCrunch AI與Engadget的報導節錄，並非兩篇全文，也未直接取得Google公告原文。現有資料支持的調整範圍是未來的搜尋服務活動，無法據此確認能追溯移除既有訓練資料，或適用於所有Google服務。"
+    },
+    {
+      "id": "2026-12-01-morning:event-15",
+      "original_id": "event-15",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "研究者稱 Anthropic 將公布 Claude 密碼分析成果，線索涉及後量子密碼",
+      "lede_zh": "密碼學研究者 Nadim Kobeissi 表示，Anthropic 計畫於本週公布一項密碼分析成果，據其說法，這項成果似乎完全透過向 Claude 下提示而得。他稱已收到論文副本，並認為發現具有重要性；目前公開線索仍不足以判定具體攻擊條件與影響範圍。\n\n安全研究者 Jack Cable 公開了論文題名，依他公布的資訊，研究涉及格基密碼方法，包括 ML-KEM、Falcon 與 ML-DSA。這些方法的發展方向，是在未來取代 RSA 等既有方法，並抵禦量子電腦攻擊，因此消息焦點落在後量子密碼的長期安全性，而非已證實現行網路加密遭到破解。\n\nKobeissi 表示，這項發現不影響 RSA；在他看來，也不威脅 Bitcoin、Ethereum 等主要加密貨幣。Cable 則認為，廣泛使用的密碼方法面對當前攻擊者仍然安全，成果主要關乎長期規劃。這些都是研究者目前的判斷，不能等同完整的安全審計結論。\n\n另一條曾引起聯想的消息也有後續澄清：Anthropic 工程師 Steve Weis 分享密碼學事件審查團體 CIRG 的連結後，表示該獨立團體與 Anthropic 無關，自己的貼文不應被視為公告。現階段仍須區分研究者透露的論文線索、個人判斷與正式研究內容。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+        "published_at": "2026-11-30T19:10:31+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "若要評估 AI 密碼分析成果的實際風險，關鍵仍是完整方法、攻擊成本與適用條件。僅憑待公布研究的線索，不能推導出主流加密已遭破解，也不能作出全面安全保證。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得 The Decoder 報導正文，包含11月30日更新；未直接取得待公布論文、研究者原始貼文或技術驗證資料。研究範圍及安全性判斷依報導中的具名研究者說法整理。"
+    },
+    {
+      "id": "2026-12-01-morning:event-16",
+      "original_id": "event-16",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "MySupport被揭內藏間諜功能，Apple已自App Store下架",
+      "lede_zh": "一款以網路與通話品質檢測為名的MySupport應用程式，被揭內藏間諜軟體UltraMob。Engadget報導，這款應用程式曾在App Store上架約六個月，研究者通報後於9月遭移除。Apple確認，下架原因是程式含有隱藏程式碼，能在未如實揭露用途的情況下取得資料，違反商店政策。\n\n義大利數位權利團體Osservatorio Nessuno的研究者指出，開發商Robco製作了iOS與Android版本的UltraMob。iOS版包裝成MySupport，宣稱可測試網速、檢查網路涵蓋問題及通話音質，卻藉此誘導使用者開啟權限，例如要求使用者複誦數字，看似進行音訊測試，實際取得麥克風使用權。\n\n研究者表示，iOS版可追蹤裝置位置、啟用麥克風、存取照片與影片，部分情況下也能取得WhatsApp對話；其中WhatsApp資料存取涉及舊版iOS漏洞，Apple已於8月修補。操作者另可透過兌換碼啟用MySupport的Pro版本，研究者認為，這是讓間諜功能針對特定對象啟動的機制。\n\nAndroid版則未在Play Store發布。研究者指出，操作者透過釣魚網站誘導使用者側載，並開啟無障礙設定，以取得讀取畫面、存取檔案及安裝其他應用程式等能力。目前受影響人數仍不明；第三方資料顯示MySupport下載人數不到5,000人，但下載量不能直接視為遭監控人數。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/",
+        "published_at": "2026-11-30T21:42:31+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "本案的風險不只涉及漏洞，也包括以正常檢測流程誘導授權，以及用兌換碼選擇性啟動隱藏功能。商店審查、權限用途揭露與系統修補，是不同層次的防線。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依據實際取得的Engadget報導節錄撰寫，未取得完整報導、研究原文或Apple完整回應。監控能力與啟用方式為報導所載研究者說法，未經獨立實測；下載數為第三方資料，Apple未公開下載數據。"
+    },
+    {
+      "id": "2026-12-01-morning:event-17",
+      "original_id": "event-17",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "Comet瀏覽器遭集體訴訟，使用者指關閉紀錄存取後仍傳完整網址",
+      "lede_zh": "Perplexity旗下具AI代理功能的Comet瀏覽器遭使用者提起集體訴訟，爭點是隱私設定是否真正阻止瀏覽資料傳送。原告向加州聯邦法院提出訴訟，指控使用者即使關閉瀏覽紀錄存取設定，Comet仍會擷取造訪網站的完整網址。\n\n訴狀進一步主張，即使關閉名為BHAS的瀏覽紀錄存取設定，而且從未開啟AI助理，Comet仍會將每個造訪頁面的完整網址及其中嵌入的資料傳送至Perplexity伺服器。原告認為，這項開關讓使用者相信瀏覽紀錄受到保護，實際資料處理卻未符合承諾。這些內容目前屬原告指控，並非法院認定。\n\n完整網址可能包含搜尋字詞、密碼或帳號等敏感資訊，因此爭議不只是記錄使用者造訪哪些網站。訴狀指出，網址也可能透露健康狀況、搜尋中的商品，以及閱讀的政治或宗教內容；但現有資料未交代具體受影響人數或資料範圍。\n\n原告要求Perplexity更新這項功能，以阻止其所指控的侵害持續發生。Comet於2025年夏季推出，之後擴展至Android與iOS平台；這次訴訟則將焦點放在瀏覽器的隱私開關與實際資料傳輸行為是否一致。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse/",
+        "published_at": "2026-11-30T19:33:48+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這起爭議的核心是隱私設定能否對應實際資料流向，而不只是介面上有沒有提供關閉選項。是否存在所指控的傳輸行為，仍須進一步證據釐清。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則僅取得Engadget報導節錄，未取得訴狀全文，也未自行測試Comet。所載資料傳輸行為與違反隱私承諾均為訴訟主張；Engadget表示已向Perplexity尋求回應，取得的節錄未載公司答覆。"
+    },
+    {
+      "id": "2026-12-01-morning:event-18",
+      "original_id": "event-18",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "Jagex系統遭未授權存取，籲玩家改密碼並重設多因素驗證",
+      "lede_zh": "RuneScape開發商Jagex確認，11月28日發現部分系統遭未授權存取，並要求玩家更改密碼。為保護帳號，公司一度關閉RuneScape與Old School RuneScape的登入伺服器，之後表示內部系統已恢復穩定，玩家可繼續登入。\n\nJagex已展開全面調查。公司表示，攻擊者可能存取使用者的電子郵件地址、雜湊密碼及驗證權杖資訊；目前尚不清楚有多少人的資料受到影響。這些資料項目仍屬公司初步調查所列的可能存取範圍，不能視為已確認全部外洩。\n\n在帳號防護方面，Jagex要求玩家即使密碼以雜湊形式儲存，仍應為安全起見更換Jagex帳號密碼；若其他服務沿用相同登入憑證，也應一併更換。公司已重設驗證權杖，因此原先啟用多因素驗證的玩家，必須回到RuneScape網站重新設定，並留意後續可能出現的釣魚訊息。\n\n這次服務中斷約16小時。Jagex表示，11月28日具有會員資格，且自11月初以來至少遊玩一次的RuneScape玩家，將獲補償一天會員資格，預計於12月透過兌換碼發放。服務恢復與帳號安全處置是兩件事，玩家仍須依公司要求完成密碼及驗證設定更新。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2331303/runescrape-developer-tells-players-to-change-their-passwords-after-a-data-breach/",
+        "published_at": "2026-11-30T19:03:23+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "本次應變不只要求更換密碼，也包含重設驗證權杖。對玩家而言，登入恢復不代表防護程序已完成，仍須重新設定多因素驗證。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依據Engadget報導節錄撰寫，未取得Jagex公告全文。可能遭存取的資料與系統復原狀態，均依報導所載公司說法；受影響人數尚未明確，不以遊戲累計帳號數推估事故規模。"
+    },
+    {
+      "id": "2026-12-01-morning:event-19",
+      "original_id": "event-19",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "文學獎得主遭AI代筆指控，委員會查核草稿與往來紀錄後澄清",
+      "lede_zh": "辛巴威作家Simbarashe Kundizeza遭指控以AI撰寫得獎小說後，獎項委員會於11月12日為他澄清。查核過程未以AI偵測工具作為判斷依據，而是檢視早期草稿、時間戳記與電子郵件，重建作品的創作歷程。\n\nKundizeza於10月6日獲得Caine Prize for African Writing，五天後，Vauhini Vara在The Atlantic發表文章，指控作品由AI撰寫，並稱偵測軟體Pangram將幾乎整篇文字標記為AI生成。委員會後續除了查閱中繼資料與往來紀錄，也與最初刊登作品的編輯，以及啟發這篇小說的詩作作者交談。\n\nKundizeza表示，自己只使用Word內建的拼字檢查，並未採用Grammarly等工具，因為他認為這類工具會過度改變句意。他批評，單次掃描就足以讓作品受到懷疑，作者卻必須投入更多心力自證清白；破折號或特定句型等文體選擇，也不應被當成AI代筆的概括證據。\n\n他並未全面反對AI寫作輔助，而是主張事先訂明哪些工具可以使用，避免事後才以文風追究作者。這起個案呈現偵測結果與創作歷程證據之間的落差，但不能據此推算Pangram或其他AI偵測工具的整體錯誤率。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
+        "published_at": "2026-11-30T14:23:14+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "辨識工具的輸出不宜取代完整的證據審查。這起事件值得關注的，不只是判斷是否正確，也包括作者為回應指控所承擔的舉證負擔。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得The Decoder報導正文；未取得獎項委員會的原始調查文件、CNN報導或The Atlantic原文。委員會查核過程依已取得報導整理，未獨立檢驗Pangram的偵測結果。"
+    },
+    {
+      "id": "2026-12-01-morning:event-27",
+      "original_id": "event-27",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "英國調查：52%成人若須上傳身分證件，可能不再使用社群平台",
+      "lede_zh": "一項涵蓋2,400名英國成人的調查顯示，若社群服務要求上傳政府核發身分證件的數位副本，52%受訪者表示不太可能或非常不可能繼續使用；73%則擔心上傳的個人資料無法獲得妥善保護。這些數字反映受訪者對驗證條件的態度，並非已發生的退用率或資料外洩情況。\n\n調查由數位權利團體Big Brother Watch委託YouGov執行。結果也顯示，相較於透過全面檢查使用者身分來禁止16歲以下兒少使用社群平台，更多受訪成人選擇移除演算法動態消息等被列為有害的功能，以及加強執行現行法律。\n\n調查公布之際，英國預定自2027年3月起禁止16歲以下兒少使用社群平台，並要求平台在允許使用者進入前查驗身分證件。先前已生效的規範要求成人與色情網站進行年齡驗證，Reddit、Bluesky等平台也已推出類似檢查，以預先因應英國規範。\n\nBig Brother Watch批評，即將上路的制度將使全體社群使用者面對由第三方公司執行的身分檢查。該團體的主張與調查結果共同凸顯，兒少使用限制之外，成年人是否願意交付證件，以及資料如何受到保護，也是年齡驗證制度必須面對的問題。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
+        "published_at": "2026-11-30T15:57:46+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "年齡驗證同時涉及使用資格與個資交付。這項調查提示平台須處理使用者對證件資料的疑慮，但不能據此推算制度上路後的實際退用人數。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "取得資料為TechCrunch報導節錄；調查結果由Big Brother Watch以電子郵件提供給該媒體。本次未取得原始問卷、完整調查報告或法規全文，無法另行核對抽樣、題目設計及制度細節。"
+    },
+    {
+      "id": "2026-12-01-morning:event-21",
+      "original_id": "event-21",
+      "category": "dev",
+      "is_headline": false,
+      "title_zh": "Wine新增macOS ARM64支援，開發團隊預期效能提升一至兩成",
+      "lede_zh": "Wine透過軟體更新新增macOS ARM64支援，讓這套用於執行Windows軟體的工具支援Apple Silicon電腦。更新也加入32位元模擬環境中的AVX支援，並修正多項錯誤。\n\n在此之前，Apple Silicon使用者需透過Rosetta 2執行Wine。Rosetta 2讓較新的Mac能執行Intel時代的程式，但這層轉換也增加執行負擔；報導指出，在執行現代PC遊戲等較吃效能的工作時，速度問題尤其明顯。此次ARM64整合，重點是改善Wine在這類Mac上的執行方式。\n\n開發團隊預期，使用者可獲得10%至20%的效能提升。不過，這是團隊提出的預期，並非已取得的獨立實測結果，也不能據此認定每款Windows應用程式或遊戲都會得到相同幅度的改善。對使用者而言，仍應將架構支援、個別軟體相容性與實際效能分開看待。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs/",
+        "published_at": "2026-11-30T19:31:06+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "新增架構支援是跨平台軟體的重要進展，但不等同於所有應用程式都已相容。判斷更新價值時，應優先確認目標軟體的執行表現，而非只看整體效能預期。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得Engadget報導節錄，非全文；未取得Wine原始版本說明或獨立效能測試。10%至20%的提升為報導所載開發團隊預期。"
+    },
+    {
+      "id": "2026-12-01-morning:event-23",
+      "original_id": "event-23",
+      "category": "dev",
+      "is_headline": false,
+      "title_zh": "AWS更新微調計算量追蹤教學，協助SageMaker AI保存法遵評估紀錄",
+      "lede_zh": "AWS更新SageMaker AI大型語言模型微調教學，說明如何透過開源工具Fine-Tuning FLOPs Meter追蹤訓練計算量、比對歐盟執委會指引門檻，並保存JSON紀錄。文章標示於2026年11月重新檢視與更新，重點是既有微調流程的實作與紀錄方式，而非宣布全新服務上線。\n\n依AWS介紹，開發者可在訓練設定中加入「compute_flops: true」啟用追蹤。工具透過Hugging Face的訓練回呼機制，依模型架構、參數與處理的詞元數估算計算量，同時利用GPU監控建立硬體計算量上限；訓練完成後產生flops_meter.json，並可將結果保存至Amazon S3或Amazon DynamoDB，留下跨次訓練的稽核紀錄。\n\nAWS說明，企業微調模型後，在部分情況下可能成為修改後模型的提供者，承擔相應義務。歐盟執委會指引將修改所耗計算量列為判斷指標之一；若未提供基礎模型的預訓練計算量，工具採用的預設比較門檻為3.3×10²² FLOPs。這些門檻來自指引，而非法案本身直接訂定的數值。\n\n超過門檻並不等於自動被認定為模型提供者。AWS強調，仍須逐案評估修改是否顯著改變模型的通用性、能力或系統性風險。因此，計算量追蹤能提供評估所需紀錄，不能取代法律判斷，也不代表已完成全部歐盟AI法義務。",
+      "bullets_zh": [],
+      "source": {
+        "name": "AWS Machine Learning",
+        "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+        "published_at": "2026-11-30T18:55:54+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依已取得的AWS官方文章節錄撰寫，未取得全文，亦未獨立執行工具或核對歐盟法規與指引原文。工具功能、估算方式及法規說明均保留AWS歸屬，不視為獨立效能驗證或法律意見。"
+    },
+    {
+      "id": "2026-12-01-morning:event-03",
+      "original_id": "event-03",
+      "category": "ai-tools",
+      "is_headline": false,
+      "title_zh": "Cursor整合為Grok Build，12月7日起Slack與GitHub改用新標記",
+      "lede_zh": "Cursor與既有Grok程式開發工具整合為Grok Build。SpaceXSI表示，在8月完成收購後，正將雙方團隊與產品納入同一品牌：Cursor成為Grok Build桌面應用程式，原有Grok Build終端工具則保留介面，改採Cursor的代理協調軟體。\n\n這次更新也調整多人協作與代理操作方式。團隊成員可在同一專案中與代理共同工作，代理能在使用者電腦或雲端虛擬機器上開啟桌面應用程式，檢查修改後的畫面。其他新增項目包括託管應用程式；終端工具則支援平行代理工作流程與動態記憶。\n\n模型選擇仍是整合後的產品重點。終端工具加入Anthropic、Google及部分開放權重模型。至於OpenAI模型存取，OpenAI原訂11月12日切斷Cursor的使用權限，但當天宣布暫時延長，尚未說明延長期限。SpaceXSI也宣稱已重寫代理管理介面，提升載入與回應速度、降低記憶體用量；這些效能改善屬於公司說法。\n\n既有使用者最直接需要調整的是外部服務的呼叫方式。自12月7日起，在Slack、GitHub等應用程式中，須以「@Build」取代「@Cursor」標記。公司表示，既有命令列與API自動化流程將繼續運作；桌面應用程式改名後，也保留許多原有功能。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+        "published_at": "2026-11-30T20:00:35+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [
+        {
+          "source_name": "Engadget",
+          "source_title": "Cursor has been officially Grok-ified",
+          "source_url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/"
+        }
+      ],
+      "source_evidence_note_zh": "已取得The Decoder與Engadget的報導節錄，未取得兩篇全文或公司原始公告。介面速度與記憶體改善為公司主張，所提供資料未包含獨立效能驗證。"
+    },
+    {
+      "id": "2026-12-01-morning:event-07",
+      "original_id": "event-07",
+      "category": "taiwan",
+      "is_headline": false,
+      "title_zh": "技嘉：據報現身上海的AI伺服器，原交付馬來西亞客戶",
+      "lede_zh": "針對據報出現在上海的輝達AI伺服器，技嘉11月30日表示，經追查出貨紀錄，相關設備最初於2025年底交付馬來西亞買方。公司尚未公布客戶名稱，也表示不知道設備如何轉往中國。\n\n技嘉說明，當時交付的是一台輝達GB300伺服器樣機，出貨前已取得必要出口許可。公司已聯繫客戶要求釐清情況，若確認違反合約，將停止後續供貨；目前尚未確認違約，也未釐清設備後續流向。\n\n這項說明出現在上海資料中心據報持有先進Blackwell設備之後。相關融資文件列有GB300與GB200系統，但技嘉未證實其馬來西亞客戶與新加坡Megaspeed有關，也沒有已確認的證據，能將該客戶與Megaspeed的馬來西亞關係企業Speedmatrix連結。\n\n另一方面，馬來西亞貿易部11月13日已表示，正與海關查核輸入當地、可能再出口的AI晶片是否符合法律。技嘉則表示，面對新的美國出口限制，將協助受影響客戶處理出口許可申請。原始出貨是否取得許可，與設備其後如何移轉，仍是需要分別查證的問題。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+        "published_at": "2026-11-30T15:45:19+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本次取得TechCrunch報導節錄，並非全文；未取得出貨紀錄、出口許可或相關融資文件原件。出貨與後續處置說明為技嘉說法，設備流向及客戶關係尚未確認。"
+    },
+    {
+      "id": "2026-12-01-morning:event-13",
+      "original_id": "event-13",
+      "category": "science",
+      "is_headline": false,
+      "title_zh": "Molecule.one 與 Google 串接 AI、自主實驗室，化學探索仍需人類把關",
+      "lede_zh": "Molecule.one 與 Google 將 AI 模型和自主實驗室串接，在約一個月內完成從提出化學研究構想、規劃實驗，到自動操作與分析結果的流程。不過，研究過程仍仰賴人類化學家修改計畫、辨識原料不相容問題，並非完全自主的科學發現。\n\n這項計畫自10月2日開始，結合 Gemini 4 Argon 與 Molecule.one 的 Maria 平台。研究團隊先給予方向，包括探索有潛力的新試劑，以及在同一容器完成準備與反應的「一鍋式」流程。AI 在三天內提出構想與詳細計畫，目標是移除分子中的一個氮原子，並利用這項反應連接兩種常見的分子構件。\n\nMaria 隨後規劃384項實驗，人類化學家調整計畫後，再由機器人實驗室執行。初步結果多未達成預定的移除氮原子效果；人類進一步檢驗，才找出兩種原料不相容的問題。依報導所述，研究團隊修正原料與條件後，下一輪96次嘗試中有37次成功，最後一輪七項一鍋式實驗則有六項達成目標。\n\n團隊已將過程與結果整理為預印本，但也指出，AI 對所引用科學文獻的解讀曾出現幻覺，且事前未辨識出原料衝突。這次成果呈現的是 AI 參與研究構想、實驗執行與迭代的能力，尚不能視為已可取代研究人員，也不等同於已開發出可用的新藥。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+        "published_at": "2026-11-30T17:00:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "值得關注的不只是自動化實驗數量，而是研究構想、操作與結果判讀能否形成可靠的迭代流程；本次仍需人類診斷失敗原因，凸顯自主研究的驗證環節尚未成熟。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得 TechCrunch 報導正文；未直接取得報導提及的預印本、原始實驗資料或獨立重現結果，實驗數字與限制依該報導交代。"
     }
   ],
   "breaking_news": [],
   "meta": {
-    "generated_at": "2026-11-30T19:05:41.213866+08:00",
-    "total_articles": 4,
+    "generated_at": "2026-12-01T07:22:50.658029+08:00",
+    "total_articles": 25,
     "schema_version": "2.0",
-    "edition": "evening",
+    "edition": "morning",
     "model": "gpt-6.1-sol",
     "source_mode": "publisher-articles",
     "reading_time_estimated": true
   },
-  "window_start": "2026-11-30T07:00:00+08:00",
-  "window_end": "2026-11-30T19:00:00+08:00",
+  "window_start": "2026-11-30T19:00:00+08:00",
+  "window_end": "2026-12-01T07:00:00+08:00",
   "publication": {
-    "published_at": "2026-11-30T20:00:12.874984+08:00",
-    "issue_sha256": "c9c8d355677bcddf753f7f644eef1d0c64cc8bb91629a829398453f373a0ca3a",
-    "identity": "2026-11-30-evening",
+    "published_at": "2026-12-01T08:00:14.514415+08:00",
+    "issue_sha256": "b6b22f60d327279fdaab0949c04f085e5b07a3c390213c3a42287565a09703dd",
+    "identity": "2026-12-01-morning",
     "legacy_archive_untouched": true
   }
 }
