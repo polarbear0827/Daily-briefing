@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <base href="/Daily-briefing/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="依可核對來源整理的繁體中文科技與時事新聞。">
+  <title>人工智慧模型與穿戴應用更新，關注機器人、晶片合規及電池成本 · 科技早晚報與時事焦點</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/styles.css?v=october-original">
+</head>
+<body>
+  <div id="app"></div>
+  <noscript><main><h1>人工智慧模型與穿戴應用更新，關注機器人、晶片合規及電池成本</h1><p>2026-12-02 科技晚報</p><article><h2>NVIDIA預告Nemotron 4，Super模型預計2027年初推出</h2><p>NVIDIA宣布Nemotron 4模型規劃，鎖定長時間執行的程式開發任務與企業代理，預計從2027年初推出Nemotron 4 Super開始。這項消息屬於後續產品預告，並非模型已開放使用。
+
+NVIDIA開放模型與軟體副總裁Kari Briski在GTC Washington, D.C.說明，公司將開放模型視為類似CUDA-X函式庫的開發資源，除了模型權重，也提供資料集、訓練方法與框架。她強調，模型可透過後訓練學習特定領域知識，例如理解企業合約、晶片設計或臨床資料；這是公司對客製化模型用途的說明。
+
+同場也介紹新的BioNeMo RFD4-Proteina蛋白質設計模型。NVIDIA列出的開放模型布局涵蓋物理、自動駕駛、機器人、生物學與世界模擬，顯示其發布策略不只聚焦通用語言能力，也面向不同專業領域。
+
+在企業代理的配套上，Briski指出，模型之外還需要取得知識與使用工具的能力，並提及Nemotron Retriever及面向結構化資料的新NVIDIA Kumo Transaction模型。這些內容呈現NVIDIA將模型與代理開發資源搭配推進的方向，不能視為Nemotron 4實際效能已獲驗證。</p><aside>編輯觀察：對企業開發者而言，這次公告值得關注的是模型用途與推出時程。選型時仍須區分公司整體的開放資源策略，以及各款模型實際發布後提供的內容。</aside><p><a href="https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/">NVIDIA</a></p><ul></ul></article><article><h2>Claude推出Apple Watch專用應用程式，免費方案也能使用</h2><p>Anthropic推出Apple Watch專用Claude應用程式，讓使用者直接對手錶說話，與聊天機器人互動。公司表示，這項功能開放所有方案使用，包含免費方案，將Claude的語音操作延伸至手腕裝置。
+
+依Anthropic的功能說明，手錶畫面會顯示Claude正在聆聽、思考或說話，使用者也能調整模型、語言與聲音等設定。應用程式可存取提醒事項、位置與行事曆資料，相關存取權限可在手錶設定中調整。
+
+使用條件方面，手錶必須執行watchOS 26，並搭配已配對的iPhone，且iPhone須安裝最新版Claude。這表示雖然互動入口移到手錶，使用配置仍需要配對手機。報導也提到，先前已有透過第三方應用程式將Claude連接到手錶的非官方做法，這次則提供專用應用程式。</p><aside>編輯觀察：這次產品變化在於新增專用的手錶語音入口，而非脫離手機獨立使用。對使用者而言，裝置相容性與個人資料存取設定，是啟用前應先確認的條件。</aside><p><a href="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/">TechCrunch AI</a></p><ul></ul></article><article><h2>NVIDIA公布機器人開放模型，合作研究用人形機器人預計2027年初推出</h2><p>NVIDIA在GTC Washington, D.C.公布人形機器人與導航開放模型，並宣布與Agile Robots合作打造的研究用人形機器人Agile ONE SN，預計2027年初推出。這波布局同時涵蓋模型、機器人運算晶片與研究硬體。
+
+模型方面，NVIDIA介紹GR00T 2開放模型，以及供機器人與車輛使用的Alpamayo 2 Edge導航模型。晶片方面，公司表示IGX Thor機器人晶片已獲TÜV Rheinland安全認證；這是NVIDIA公布的認證資訊，不能直接延伸為搭載該晶片的整套機器人已通過相同安全驗證。
+
+NVIDIA實體人工智慧模擬副總裁Rev Lebaredian說明，其技術架構結合開放函式庫、模型與資料，並以三類電腦分別負責訓練機器人、在虛擬世界中進行部署前測試，以及在機器人內執行運算。公司列出的相關資源包括CUDA-X、Omniverse、Isaac，以及Nemotron、Cosmos與GR00T模型。
+
+這次公布的內容呈現NVIDIA把訓練、模擬測試與實機運作串連的研發方向。Agile ONE SN則仍是後續推出規劃，不能將公告視為研究硬體已交付。</p><aside>編輯觀察：機器人研發涉及模型、模擬與實機運算，這次公告的重點是相關資源同步推進。評估可用性時，仍須分開看待模型表現、晶片認證範圍與研究硬體的交付狀態。</aside><p><a href="https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/">NVIDIA</a></p><ul></ul></article><article><h2>鋰電池組成本回升至每度電117美元，關稅與稅制變動增添壓力</h2><p>鋰離子電池組成本出現反彈。BloombergNEF資料顯示，平均成本從2025年每度電111美元，升至2026年的117美元，漲幅約5%。原料價格上揚之外，美國關稅與中國稅制調整，也成為今年電池市場的成本壓力。
+
+中國調降電池出口退稅，並對新電池芯課徵消費稅；BloombergNEF另指出，中國固定式儲能需求比預期強勁。這波價格變化涉及的應用包括電動車、電動自行車、電網級儲能，以及資料中心的不斷電系統。
+
+不過，短期漲價尚未抹去長期降本幅度。依BloombergNEF資料，以通膨調整後價格計算，電池組價格自2010年以來已下降92%。採用較便宜原料的磷酸鐵鋰電池組，目前平均生產成本為每度電88美元，低於整體鋰離子電池組水準。
+
+BloombergNEF預測，儘管短期受到干擾，電池組成本仍將延續長期下降趨勢，至本十年末降至每度電88美元，2035年再降至71美元。這些數字是未來預測，與目前已觀察到的成本回升，應分開看待。</p><aside>編輯觀察：對電動車與儲能供應鏈而言，近期成本回升與長期降價預測是兩種不同的決策依據，不宜把未來預測直接當成當前採購條件。</aside><p><a href="https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/">TechCrunch</a></p><ul></ul></article><article><h2>Lego推出40美元互動積木套組，Smart Brick明年4月將可單買</h2><p>Lego擴充Smart Play互動積木系列，推出40美元起的All-in-One Activator套組，並將首次單獨販售Smart Brick，每顆30美元。新套組已於12月2日開放預購，預定2027年1月1日正式販售；單售Smart Brick則要等到2027年4月。
+
+All-in-One Activator共有81個零件，內含Smart Brick與無線充電板，可組成飛機、卡車或河馬。這也是Smart Play首款不屬於其他品牌聯名合作的套組，讓購買選項不再只圍繞既有聯名系列。
+
+互動方式是將隨附的Smart Tags裝在對應模型上，讓Smart Brick配合模型產生聲音反應。例如飛機移動時發出引擎聲，卡車碰撞時發出撞擊聲；河馬翻成仰躺姿勢後會打呼、入睡，輕搖則可將它喚醒。
+
+對已有Smart Play套組的使用者，單售Smart Brick提供了遺失補購或替更多角色、載具增添互動功能的選項。過去可購買或借用其他完整套組中的額外Smart Brick，未來則多了直接單買的管道。不過，30美元的單售版本不附充電板，與包含充電設備的All-in-One Activator仍有配件差異。</p><aside>編輯觀察：這次調整的重點不只是新增模型，也在於拆開互動核心與完整套組的購買方式。比較入門與擴充成本時，是否已持有充電板會是重要差異。</aside><p><a href="https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/">Engadget</a></p><ul></ul></article><article><h2>美議員稱黃仁勳承認晶片遭轉運中國，NVIDIA擴大出口合規計畫</h2><p>美國眾議員Gregory Meeks表示，NVIDIA執行長黃仁勳在國會訪談中宣誓作證時，承認部分NVIDIA晶片遭轉運至中國。Meeks並稱，這與黃仁勳先前否認晶片遭轉運的說法不同；目前這項承認的內容，來自議員對訪談的說明。
+
+黃仁勳週二在兩個國會委員會的閉門會議中接受約11小時詢問。他先前的立場是，沒有證據顯示晶片經新加坡等鄰近國家走私或轉運至中國。這次國會追問的核心，包括受出口管制的人工智慧晶片流向，以及企業對產品銷售與使用的監督。
+
+NVIDIA已於週一宣布擴大國家安全與出口管制合規計畫，表示將強化對其技術在全球銷售、部署及存取方式的監督。公司也新增合規長與全球情報及國家安全副總裁兩個職位，兩者均直接向黃仁勳報告。
+
+國會詢問尚未結束。黃仁勳預定12月3日出席參議院小組的公開作證，美國商務部長Howard Lutnick也將就敏感NVIDIA晶片的出口問題接受詢問。相較於閉門訪談後由議員對外說明，接下來的公開作證將是觀察公司如何回應出口合規爭議的另一個環節。</p><aside>編輯觀察：此案的產業焦點在出口管制與企業合規，而非已證實的技術漏洞。評估新增合規職位的作用，仍須區分公司宣布的組織調整與實際監督成效。</aside><p><a href="https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/">Engadget</a></p><ul></ul></article></main></noscript>
+  <div id="reader-overlay" class="reader-overlay"></div>
+  <script>window.EDITORIAL_REQUESTED_DATE="2026-12-02";window.EDITORIAL_REQUESTED_EDITION="evening";</script>
+  <script src="assets/app.js?v=92f7bd2f98e0"></script>
+  <script defer src="assets/software-updates.js?v=f6f40640924b"></script>
+
+  <!-- Analytics：GoatCounter（免費、隱私友善、無 cookie）
+       後台流量：https://daily-briefing.goatcounter.com
+       文章點開會另送事件（path = article/<id>）→ 看得到「哪幾則最多人讀」。 -->
+  <script data-goatcounter="https://daily-briefing.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
