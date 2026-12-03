@@ -1,22 +1,14 @@
 {
   "schema_version": 2,
-  "issue_number": "2026-12-02-evening",
-  "issue_label_zh": "2026-12-02 科技晚報",
-  "date": "2026-12-02",
+  "issue_number": "2026-12-03-evening",
+  "issue_label_zh": "2026-12-03 科技晚報",
+  "date": "2026-12-03",
   "edition": "evening",
   "edition_label_zh": "科技晚報",
-  "date_display_zh": "2026年12月2日·星期三·科技晚報",
+  "date_display_zh": "2026年12月3日·星期四·科技晚報",
   "weather_locations": [],
   "tagline_zh": "由 AI 為你策展，掌握科技與時事",
   "categories": [
-    {
-      "id": "ai-ml",
-      "name_zh": "一手模型消息"
-    },
-    {
-      "id": "robotics",
-      "name_zh": "機器人／具身智慧"
-    },
     {
       "id": "tech-product",
       "name_zh": "產品發布／平台戰爭"
@@ -26,154 +18,139 @@
       "name_zh": "產業深度／商業應用"
     },
     {
-      "id": "ai-tools",
-      "name_zh": "人工智慧工具"
+      "id": "security",
+      "name_zh": "技術風險"
     }
   ],
   "articles": [
     {
-      "id": "2026-12-02-evening:event-01",
+      "id": "2026-12-03-evening:event-01",
       "original_id": "event-01",
-      "category": "ai-ml",
-      "is_headline": true,
-      "title_zh": "NVIDIA預告Nemotron 4，Super模型預計2027年初推出",
-      "lede_zh": "NVIDIA宣布Nemotron 4模型規劃，鎖定長時間執行的程式開發任務與企業代理，預計從2027年初推出Nemotron 4 Super開始。這項消息屬於後續產品預告，並非模型已開放使用。\n\nNVIDIA開放模型與軟體副總裁Kari Briski在GTC Washington, D.C.說明，公司將開放模型視為類似CUDA-X函式庫的開發資源，除了模型權重，也提供資料集、訓練方法與框架。她強調，模型可透過後訓練學習特定領域知識，例如理解企業合約、晶片設計或臨床資料；這是公司對客製化模型用途的說明。\n\n同場也介紹新的BioNeMo RFD4-Proteina蛋白質設計模型。NVIDIA列出的開放模型布局涵蓋物理、自動駕駛、機器人、生物學與世界模擬，顯示其發布策略不只聚焦通用語言能力，也面向不同專業領域。\n\n在企業代理的配套上，Briski指出，模型之外還需要取得知識與使用工具的能力，並提及Nemotron Retriever及面向結構化資料的新NVIDIA Kumo Transaction模型。這些內容呈現NVIDIA將模型與代理開發資源搭配推進的方向，不能視為Nemotron 4實際效能已獲驗證。",
-      "bullets_zh": [],
-      "source": {
-        "name": "NVIDIA",
-        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-        "published_at": "2026-12-01T23:13:57+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "對企業開發者而言，這次公告值得關注的是模型用途與推出時程。選型時仍須區分公司整體的開放資源策略，以及各款模型實際發布後提供的內容。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "來源為NVIDIA官方文章節錄，非完整全文。發布規劃、開放資源策略與能力描述均來自公司說明；未取得Nemotron 4的獨立評測。"
-    },
-    {
-      "id": "2026-12-02-evening:event-03",
-      "original_id": "event-03",
-      "category": "robotics",
-      "is_headline": false,
-      "title_zh": "NVIDIA公布機器人開放模型，合作研究用人形機器人預計2027年初推出",
-      "lede_zh": "NVIDIA在GTC Washington, D.C.公布人形機器人與導航開放模型，並宣布與Agile Robots合作打造的研究用人形機器人Agile ONE SN，預計2027年初推出。這波布局同時涵蓋模型、機器人運算晶片與研究硬體。\n\n模型方面，NVIDIA介紹GR00T 2開放模型，以及供機器人與車輛使用的Alpamayo 2 Edge導航模型。晶片方面，公司表示IGX Thor機器人晶片已獲TÜV Rheinland安全認證；這是NVIDIA公布的認證資訊，不能直接延伸為搭載該晶片的整套機器人已通過相同安全驗證。\n\nNVIDIA實體人工智慧模擬副總裁Rev Lebaredian說明，其技術架構結合開放函式庫、模型與資料，並以三類電腦分別負責訓練機器人、在虛擬世界中進行部署前測試，以及在機器人內執行運算。公司列出的相關資源包括CUDA-X、Omniverse、Isaac，以及Nemotron、Cosmos與GR00T模型。\n\n這次公布的內容呈現NVIDIA把訓練、模擬測試與實機運作串連的研發方向。Agile ONE SN則仍是後續推出規劃，不能將公告視為研究硬體已交付。",
-      "bullets_zh": [],
-      "source": {
-        "name": "NVIDIA",
-        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-        "published_at": "2026-12-02T01:19:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "機器人研發涉及模型、模擬與實機運算，這次公告的重點是相關資源同步推進。評估可用性時，仍須分開看待模型表現、晶片認證範圍與研究硬體的交付狀態。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "來源為NVIDIA官方文章節錄，非完整全文。未取得完整硬體規格、認證文件及測試細節；模型能力與晶片認證狀態均為公司說明，未經獨立驗證。"
-    },
-    {
-      "id": "2026-12-02-evening:event-05",
-      "original_id": "event-05",
       "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Lego推出40美元互動積木套組，Smart Brick明年4月將可單買",
-      "lede_zh": "Lego擴充Smart Play互動積木系列，推出40美元起的All-in-One Activator套組，並將首次單獨販售Smart Brick，每顆30美元。新套組已於12月2日開放預購，預定2027年1月1日正式販售；單售Smart Brick則要等到2027年4月。\n\nAll-in-One Activator共有81個零件，內含Smart Brick與無線充電板，可組成飛機、卡車或河馬。這也是Smart Play首款不屬於其他品牌聯名合作的套組，讓購買選項不再只圍繞既有聯名系列。\n\n互動方式是將隨附的Smart Tags裝在對應模型上，讓Smart Brick配合模型產生聲音反應。例如飛機移動時發出引擎聲，卡車碰撞時發出撞擊聲；河馬翻成仰躺姿勢後會打呼、入睡，輕搖則可將它喚醒。\n\n對已有Smart Play套組的使用者，單售Smart Brick提供了遺失補購或替更多角色、載具增添互動功能的選項。過去可購買或借用其他完整套組中的額外Smart Brick，未來則多了直接單買的管道。不過，30美元的單售版本不附充電板，與包含充電設備的All-in-One Activator仍有配件差異。",
+      "is_headline": true,
+      "title_zh": "OpenAI與SpaceX達成新協議，Grok Build將持續提供OpenAI模型",
+      "lede_zh": "OpenAI撤回中止Cursor模型存取的安排，宣布與SpaceX達成新協議，讓已更名為Grok Build的程式開發產品持續提供OpenAI模型。OpenAI並表示，協議將擴大Astra模型的使用範圍，讓更多開發者與企業取得存取權。\n\n這項決定改變了先前的供應安排。OpenAI在8月宣布，因SpaceX收購Cursor，將從11月12日起停止讓該產品存取旗下模型；到了原定截止日，OpenAI先延後期限，如今再決定維持供應，模型存取並未中斷。\n\nOpenAI表示，新協議對模型及其輸出的使用方式加入更強的保護措施，並搭配公司持續改善、投入資源的自身防護機制。對Grok Build使用者而言，最直接的變化是原本可能被移除的模型選項得以保留；至於保護措施的效果，目前仍屬OpenAI的說法。",
       "bullets_zh": [],
       "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/",
-        "published_at": "2026-12-02T09:00:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這次調整的重點不只是新增模型，也在於拆開互動核心與完整套組的購買方式。比較入門與擴充成本時，是否已持有充電板會是重要差異。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "僅取得Engadget報導節錄，並非全文；產品功能、價格與上市時程依該節錄整理，未進行產品實測。"
-    },
-    {
-      "id": "2026-12-02-evening:event-04",
-      "original_id": "event-04",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "鋰電池組成本回升至每度電117美元，關稅與稅制變動增添壓力",
-      "lede_zh": "鋰離子電池組成本出現反彈。BloombergNEF資料顯示，平均成本從2025年每度電111美元，升至2026年的117美元，漲幅約5%。原料價格上揚之外，美國關稅與中國稅制調整，也成為今年電池市場的成本壓力。\n\n中國調降電池出口退稅，並對新電池芯課徵消費稅；BloombergNEF另指出，中國固定式儲能需求比預期強勁。這波價格變化涉及的應用包括電動車、電動自行車、電網級儲能，以及資料中心的不斷電系統。\n\n不過，短期漲價尚未抹去長期降本幅度。依BloombergNEF資料，以通膨調整後價格計算，電池組價格自2010年以來已下降92%。採用較便宜原料的磷酸鐵鋰電池組，目前平均生產成本為每度電88美元，低於整體鋰離子電池組水準。\n\nBloombergNEF預測，儘管短期受到干擾，電池組成本仍將延續長期下降趨勢，至本十年末降至每度電88美元，2035年再降至71美元。這些數字是未來預測，與目前已觀察到的成本回升，應分開看待。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
-        "published_at": "2026-12-01T23:00:00+00:00",
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "published_at": "2026-12-03T02:10:36+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-article",
       "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "對電動車與儲能供應鏈而言，近期成本回升與長期降價預測是兩種不同的決策依據，不宜把未來預測直接當成當前採購條件。",
+      "editorial_analysis_zh": "這次轉向顯示，程式開發平台的模型供應不只取決於產品功能，也受供應商與平台之間的商業協議及使用規範影響。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "已取得TechCrunch報導正文。BloombergNEF成本數據與預測均為該報導引述，未取得BloombergNEF原始報告。"
+      "source_evidence_note_zh": "已取得TechCrunch報導正文；未取得協議原文，也未獨立驗證OpenAI所稱保護措施的效果。"
     },
     {
-      "id": "2026-12-02-evening:event-06",
-      "original_id": "event-06",
-      "category": "vc-business",
+      "id": "2026-12-03-evening:event-04",
+      "original_id": "event-04",
+      "category": "tech-product",
       "is_headline": false,
-      "title_zh": "美議員稱黃仁勳承認晶片遭轉運中國，NVIDIA擴大出口合規計畫",
-      "lede_zh": "美國眾議員Gregory Meeks表示，NVIDIA執行長黃仁勳在國會訪談中宣誓作證時，承認部分NVIDIA晶片遭轉運至中國。Meeks並稱，這與黃仁勳先前否認晶片遭轉運的說法不同；目前這項承認的內容，來自議員對訪談的說明。\n\n黃仁勳週二在兩個國會委員會的閉門會議中接受約11小時詢問。他先前的立場是，沒有證據顯示晶片經新加坡等鄰近國家走私或轉運至中國。這次國會追問的核心，包括受出口管制的人工智慧晶片流向，以及企業對產品銷售與使用的監督。\n\nNVIDIA已於週一宣布擴大國家安全與出口管制合規計畫，表示將強化對其技術在全球銷售、部署及存取方式的監督。公司也新增合規長與全球情報及國家安全副總裁兩個職位，兩者均直接向黃仁勳報告。\n\n國會詢問尚未結束。黃仁勳預定12月3日出席參議院小組的公開作證，美國商務部長Howard Lutnick也將就敏感NVIDIA晶片的出口問題接受詢問。相較於閉門訪談後由議員對外說明，接下來的公開作證將是觀察公司如何回應出口合規爭議的另一個環節。",
+      "title_zh": "Nikon發表Z70：4,100萬畫素APS-C相機，支援8K 60fps RAW錄影",
+      "lede_zh": "Nikon發表新款APS-C（DX）旗艦無反相機Z70，搭載4,100萬畫素感光元件，結合高速連拍與8K錄影功能，鎖定野生動物、運動攝影及影音拍攝需求。機身重量為594公克，採用新開發的背照式CMOS感光元件，並非堆疊式設計，搭配Expeed 7影像處理器。\n\n連拍規格方面，Z70在啟用自動對焦與自動曝光時，機械快門最高可拍攝每秒11張RAW照片，電子快門則可達每秒17張。相機配備493點自動對焦系統；Nikon宣稱，每秒120次的對焦運算可協助追蹤鳥類、野生動物與運動員的快速動作。預拍功能則可保留完整按下快門前最多一秒的影像。\n\n錄影支援最高8K 60fps、12位元N-RAW，以及4K 120fps，但後者具有2.1倍裁切。Z70也支援N-Log，並可透過數位熱靴或3.5毫米麥克風插孔進行32位元浮點音訊錄製。Nikon另標示最高7.5級防手震效果，實際追焦與防手震表現仍不能僅憑規格判定。\n\n操作與儲存配置包括機頂設定顯示幕、可指定功能的旋轉式多重選擇器，以及全角度翻轉螢幕。電子觀景窗具396萬點解析度與120fps更新率；雙記憶卡插槽分別支援CFexpress Type B或XQD，以及SDXC UHS II。",
       "bullets_zh": [],
       "source": {
         "name": "Engadget",
-        "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
-        "published_at": "2026-12-02T10:44:40+00:00",
+        "url": "https://www.engadget.com/2334546/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video/",
+        "published_at": "2026-12-03T10:15:29+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "此案的產業焦點在出口管制與企業合規，而非已證實的技術漏洞。評估新增合規職位的作用，仍須區分公司宣布的組織調整與實際監督成效。",
+      "editorial_analysis_zh": "",
       "supporting_sources": [],
-      "source_evidence_note_zh": "僅取得Engadget報導節錄，未取得國會訪談逐字紀錄、議員聲明原文或NVIDIA合規計畫公告。黃仁勳承認晶片遭轉運的說法保留Gregory Meeks歸屬，不視為獨立查證結果或司法認定。"
+      "source_evidence_note_zh": "來源為Engadget報導節錄，未取得全文。產品規格依該節錄整理；自動對焦與防手震效能為廠商宣稱，未經本次獨立實測。"
     },
     {
-      "id": "2026-12-02-evening:event-02",
+      "id": "2026-12-03-evening:event-02",
       "original_id": "event-02",
-      "category": "ai-tools",
+      "category": "vc-business",
       "is_headline": false,
-      "title_zh": "Claude推出Apple Watch專用應用程式，免費方案也能使用",
-      "lede_zh": "Anthropic推出Apple Watch專用Claude應用程式，讓使用者直接對手錶說話，與聊天機器人互動。公司表示，這項功能開放所有方案使用，包含免費方案，將Claude的語音操作延伸至手腕裝置。\n\n依Anthropic的功能說明，手錶畫面會顯示Claude正在聆聽、思考或說話，使用者也能調整模型、語言與聲音等設定。應用程式可存取提醒事項、位置與行事曆資料，相關存取權限可在手錶設定中調整。\n\n使用條件方面，手錶必須執行watchOS 26，並搭配已配對的iPhone，且iPhone須安裝最新版Claude。這表示雖然互動入口移到手錶，使用配置仍需要配對手機。報導也提到，先前已有透過第三方應用程式將Claude連接到手錶的非官方做法，這次則提供專用應用程式。",
+      "title_zh": "Amazon向Blue Origin訂購120次發射，規劃2029年起部署下一代衛星",
+      "lede_zh": "Amazon與Blue Origin宣布新的發射合作，規劃透過120次New Glenn火箭任務，部署超過5,000枚下一代寬頻衛星。這批任務預定自2029年起展開，支援第二代Amazon Leo網路，以及用於行動服務的裝置直連衛星部署。\n\n新訂單分為兩種火箭配置：50次使用現有的New Glenn 7×2，另外70次使用尚未首飛的New Glenn 9×4。後者採用九具助推器引擎、四具上層引擎，並具備更大的酬載整流罩空間。第二代Amazon Leo衛星也將比目前部署的衛星更大、能力更強，但Amazon未公布每次9×4任務能搭載多少枚第二代衛星。\n\n這項合作也涵蓋專用發射與製造基礎設施。Amazon表示，擴建項目包括位於Cape Canaveral、供New Glenn 9×4執行Amazon Leo任務的發射台、額外火箭產能，以及更多運輸與回收船舶。公司認為，大型可重複使用火箭搭配專用設施，將有助增加單次酬載、加快部署並降低長期成本；這些效益仍是公司的預期。\n\nAmazon Leo目前仍處於部署初期，最近一次發射後，衛星數量增至432枚。此次訂單著眼於第二代網路，與正在建置的第一代星系分屬不同部署階段；新一代9×4尚未首飛，也意味規劃中的運輸能力仍待實際任務驗證。雙方未公布這筆協議的金額。",
       "bullets_zh": [],
       "source": {
-        "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-        "published_at": "2026-12-01T23:25:16+00:00",
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+        "published_at": "2026-12-03T10:31:08+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這次產品變化在於新增專用的手錶語音入口，而非脫離手機獨立使用。對使用者而言，裝置相容性與個人資料存取設定，是啟用前應先確認的條件。",
+      "editorial_analysis_zh": "衛星網路擴張不只需要衛星製造能力，也需要長期、穩定的發射運能。這份訂單將第二代網路部署與火箭、發射台及製造設施綁在一起，執行進度將是後續觀察重點。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "取得資料為TechCrunch報導節錄，非完整全文。方案、權限及裝置需求依報導所載Anthropic說明；未取得語音辨識率、續航或隱私安全表現的獨立測試。"
+      "source_evidence_note_zh": "僅取得Ars Technica報導節錄，並非全文。部署與成本效益依節錄中的公司說法呈現，未取得合約原文或獨立驗證資料。"
+    },
+    {
+      "id": "2026-12-03-evening:event-05",
+      "original_id": "event-05",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "Manifest收購紐約移民律師事務所，從法律科技供應商走向直接經營",
+      "lede_zh": "人工智慧法律新創Manifest宣布收購DiRaimondo & Schroeder，將業務從供應法律科技延伸至直接經營律師事務所。這家位於紐約、成立14年的移民法律事務所，將成為Manifest擴展法律服務業務的一部分。\n\n依收購安排，事務所員工將加入Manifest旗下的法律服務部門Manifest Law。該部門使用Manifest OS的技術，將行政工作自動化。這次交易不只是讓既有事務所採用軟體，也涉及將其人員納入Manifest的法律服務體系。\n\n交易金額方面，TechCrunch引述一名消息人士表示，收購價約為500萬美元，主要以股權支付。Manifest另稱，DiRaimondo & Schroeder的創辦合夥人曾考慮一家私募股權公司的八位數報價，但最後選擇接受Manifest較低的出價。\n\nManifest Law背後的Manifest OS公司位於紐約，成立近三年，並於4月完成6,000萬美元A輪募資，投資者包括Menlo Ventures、Kleiner Perkins、First Round Capital及Quiet Capital。此次收購讓這家人工智慧法律業者的擴張，同時涵蓋技術平台與律師團隊。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+        "published_at": "2026-12-03T01:44:59+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為TechCrunch報導節錄，未取得全文。約500萬美元及主要以股權支付的交易條件，來自報導中的消息人士；競爭報價與合夥人的選擇則為Manifest說法。"
+    },
+    {
+      "id": "2026-12-03-evening:event-03",
+      "original_id": "event-03",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "美國安全機關與科技業促加速後量子密碼遷移，尚無現行加密遭破解證據",
+      "lede_zh": "美國NSA、CISA與ONCD警告，人工智慧進展正為加密系統帶來新的安全風險，呼籲政府與產業加快更新數位基礎設施。NSA另要求國家安全系統加速轉向後量子密碼學（PQC）；聯合聲明同時指出，目前並不存在立即、廣泛的威脅。\n\nAmazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI與Oracle共同表態，支持美國政府推動PQC標準的指引。NSA針對敏感機密及軍事網路的供應商與營運者，要求立即加速遷移，並找出、移除未經核准的加密方法。NSA也提醒，對手已在蒐集加密資料，準備日後解密。\n\n與這波警示相關的研究討論，涉及Anthropic模型在HAWK中發現的理論弱點。HAWK是尚未部署、仍由美國標準機關審查的PQC簽章候選方案。Anthropic表示，研究結果不影響正式運作中的系統，也不影響其他PQC候選方案，或目前保護網際網路的既有加密技術，不能據此認定現行網路加密已遭破解。\n\n安全機關警示與Anthropic研究之間的直接關聯仍不明確，兩者不宜視為已證實的因果關係。政策上，PQC遷移也並非此次才啟動：白宮已在6月簽署命令，要求美國機關於2035年前完成遷移，高價值資產及高影響系統則適用更緊迫的期限。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+        "published_at": "2026-12-03T10:02:11+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "應區分提前遷移的風險管理需求，與現行加密已失效的技術判斷。前者已有政策與產業支持，後者並未獲得本次資料證實。",
+      "supporting_sources": [
+        {
+          "source_name": "Engadget",
+          "source_title": "Tech giants advise shift to new encryption methods over impending AI threat",
+          "source_url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/"
+        }
+      ],
+      "source_evidence_note_zh": "已取得The Decoder與Engadget的報導節錄，均非全文；未取得機關聲明、遷移指引或Anthropic研究原文。研究結果與影響範圍依報導中的歸屬呈現，未獨立驗證。"
     }
   ],
   "breaking_news": [],
   "meta": {
-    "generated_at": "2026-12-02T19:07:43.200846+08:00",
-    "total_articles": 6,
+    "generated_at": "2026-12-03T19:06:02.240744+08:00",
+    "total_articles": 5,
     "schema_version": "2.0",
     "edition": "evening",
     "model": "gpt-6.1-sol",
     "source_mode": "publisher-articles",
     "reading_time_estimated": true
   },
-  "window_start": "2026-12-02T07:00:00+08:00",
-  "window_end": "2026-12-02T19:00:00+08:00",
+  "window_start": "2026-12-03T07:00:00+08:00",
+  "window_end": "2026-12-03T19:00:00+08:00",
   "publication": {
-    "published_at": "2026-12-02T20:00:18.102804+08:00",
-    "issue_sha256": "2e521d6551d61e86cf6c6b2fa1bea4d5cf76d051d946734d8f9e76343bc2432a",
-    "identity": "2026-12-02-evening",
+    "published_at": "2026-12-03T20:00:20.701067+08:00",
+    "issue_sha256": "1d09a5ce972feff26ccebe4b2301bdbf23a2e40a022ae2aa14355ee1410ab859",
+    "identity": "2026-12-03-evening",
     "legacy_archive_untouched": true
   }
 }
