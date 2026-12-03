@@ -1,355 +1,51 @@
 {
   "schema_version": 2,
-  "issue_number": "2026-12-03-morning",
-  "issue_label_zh": "2026-12-03 科技早報",
+  "issue_number": "2026-12-03-midday",
+  "issue_label_zh": "2026-12-03 時事焦點",
   "date": "2026-12-03",
-  "edition": "morning",
-  "edition_label_zh": "科技早報",
-  "date_display_zh": "2026年12月3日·星期四·科技早報",
+  "edition": "midday",
+  "edition_label_zh": "時事焦點",
+  "date_display_zh": "2026年12月3日·星期四·時事焦點",
   "weather_locations": [],
   "tagline_zh": "由 AI 為你策展，掌握科技與時事",
   "categories": [
     {
-      "id": "ai-ml",
-      "name_zh": "一手模型消息"
+      "id": "world",
+      "name_zh": "國際"
     },
     {
-      "id": "robotics",
-      "name_zh": "機器人／具身智慧"
+      "id": "taiwan",
+      "name_zh": "台灣"
     },
     {
-      "id": "research-papers",
-      "name_zh": "論文／評測"
+      "id": "culture",
+      "name_zh": "文化"
     },
     {
-      "id": "tech-product",
-      "name_zh": "產品發布／平台戰爭"
-    },
-    {
-      "id": "vc-business",
-      "name_zh": "產業深度／商業應用"
-    },
-    {
-      "id": "security",
-      "name_zh": "技術風險"
-    },
-    {
-      "id": "dev",
-      "name_zh": "社群熱度／開發者"
-    },
-    {
-      "id": "ai-tools",
-      "name_zh": "人工智慧工具"
+      "id": "society",
+      "name_zh": "社會"
     },
     {
       "id": "science",
-      "name_zh": "人工智慧研究趨勢"
+      "name_zh": "科學"
+    },
+    {
+      "id": "technology",
+      "name_zh": "科技"
+    },
+    {
+      "id": "finance",
+      "name_zh": "財經"
     }
   ],
   "articles": [
     {
-      "id": "2026-12-03-morning:event-01",
+      "id": "2026-12-03-midday:event-01",
       "original_id": "event-01",
-      "category": "ai-ml",
+      "category": "world",
       "is_headline": true,
-      "title_zh": "Google推出Gemini 4 Live系列，強化語音回應、即時翻譯與視覺提示",
-      "lede_zh": "Google於12月2日發布Gemini 4 Live與Gemini 4 Live Translate，更新即時語音互動及翻譯模型，並分階段導入Gemini應用程式、開發工具與翻譯服務。Google表示，Gemini 4 Live的簡短首次回應延遲降至0.39秒，速度較Gemini 3.8 Live提升逾三倍。\n\n這個速度數字並不等於完整任務的完成時間。遇到需要較多運算或呼叫多項工具的請求，模型會先回應使用者，再於背景並行處理。開發者可動態調整推理程度；新增的主動視覺功能則能在鏡頭或螢幕畫面改變時，主動發出語音提示。Aira正在測試以此協助盲人及低視能使用者掌握畫面新資訊。\n\nGemini 4 Live Translate支援超過70種語言。Google宣稱，翻譯啟動等待時間由上一代的3.2秒縮短至1.83秒，並改善翻譯準確度。另一方面，Artificial Analysis的Tau-Voice 2.0客服評測給予Gemini 4 Live 79.6%的成績、排名第四；這是不同於Google翻譯測試的評測項目，不能混為同一種能力排名。\n\n產品部署採分階段進行：Gemini 4 Live已進入Gemini應用程式，Search Live預計於未來幾週接續導入，Antigravity也加入語音操作。翻譯模型正向全球Android與iOS版Google Translate推出，符合資格的Google AI訂閱者亦可在Google Meet使用。兩款模型將搭載於12月10日推出的智慧眼鏡，但眼鏡的即時翻譯功能初期先在美國與南韓提供。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Ars Technica",
-        "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-        "published_at": "2026-12-02T19:21:36+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "語音互動的更新不只涉及回應速度，也包含背景工具執行與主動畫面提示。評估實際用途時，應區分首次回應延遲、任務完成時間及不同評測所衡量的能力。",
-      "supporting_sources": [
-        {
-          "source_name": "The Decoder",
-          "source_title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-          "source_url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
-        }
-      ],
-      "source_evidence_note_zh": "已取得Ars Technica與The Decoder的報導節錄，並非兩篇全文。速度、翻譯品質與Google測試結果為公司主張；Artificial Analysis評分依The Decoder節錄交代，未取得原始評測資料，亦未進行獨立實測。"
-    },
-    {
-      "id": "2026-12-03-morning:event-13",
-      "original_id": "event-13",
-      "category": "robotics",
-      "is_headline": false,
-      "title_zh": "Motional在拉斯維加斯推出全無人計程車，透過Uber媒合乘客",
-      "lede_zh": "Motional於12月2日在拉斯維加斯推出全無人駕駛計程車服務，乘客可透過Uber叫車。這與今年3月已接入Uber、但駕駛座仍有人員的服務不同；此次上線的Hyundai Ioniq 5自駕車不再由車內駕駛操作，標誌著公司重整後的商業部署進入新階段。\n\n在營運範圍內，選擇UberX、Uber Comfort、Uber Electric或Uber Comfort Electric的乘客，可能獲配Motional自駕車，不必額外付費。乘客可接受媒合，也能改搭人類駕駛的車輛；希望搭乘自駕車的人，可在Uber設定中的乘車偏好選擇相關選項，提高獲配機會，但不保證一定叫得到。\n\n乘客可用Uber應用程式解鎖車門、開啟行李廂及啟動行程，車內觸控螢幕則提供路線、音樂與溫度控制，也能聯絡真人協助。初期服務涵蓋拉斯維加斯大道、市中心區及Town Square購物中心的指定接送點，尚不前往機場；車隊將從小規模開始，逐步擴大車輛數量與服務區域。\n\n這次部署也延續Motional的技術轉向。公司在2024年重整並暫停商業計畫，之後重新設計自駕系統，從機器學習模型搭配規則式程式的架構，轉向以基礎模型整合較小模型的核心系統，採端到端方式處理道路感知至車輛駕駛。執行長Laura Major將此視為重要策略選擇；不過，商業上線本身並不等於已證明新架構的安全性或營運可靠度。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-        "published_at": "2026-12-02T13:00:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "透過既有叫車平台媒合，Motional可降低乘客另裝應用程式的門檻；接下來的觀察重點，是有限服務區域與小規模車隊能否逐步支撐穩定的日常需求。",
-      "supporting_sources": [
-        {
-          "source_name": "Ars Technica",
-          "source_title": "You can now hail a robotaxi through Uber in Las Vegas",
-          "source_url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/"
-        }
-      ],
-      "source_evidence_note_zh": "已取得TechCrunch AI報導全文及Ars Technica報導節錄；Ars Technica未取得全文。本文未進行自駕系統實測或獨立安全驗證。"
-    },
-    {
-      "id": "2026-12-03-morning:event-14",
-      "original_id": "event-14",
-      "category": "robotics",
-      "is_headline": false,
-      "title_zh": "Waymo青少年帳戶新增六座美國城市，13至17歲可綁定家長帳戶叫車",
-      "lede_zh": "Waymo於12月2日宣布，將青少年自駕叫車服務擴展至達拉斯、休士頓、邁阿密、奧蘭多、聖安東尼奧及坦帕。13至17歲使用者的帳戶只要連結家長或監護人帳戶，即可在這六座城市的服務區域內叫車，讓自駕計程車進一步接觸家庭客群。\n\n依Waymo公布的規範，青少年帳戶必須先與家長或監護人連結，啟用後可在服務範圍內安排乘車，也能邀朋友同行。公司先前表示，每名青少年帳戶持有人最多可攜帶三名13至17歲乘客，但未交代如何驗證同行者的年齡；目前無法從已取得資料判定具體查核方式。\n\n這項服務並非首次推出。Waymo在2025年夏季先於鳳凰城開放青少年帳戶，今年9月再擴展至納許維爾。此次新增六座城市，延續的是既有帳戶制度的地理擴張，而非新推出另一套年齡資格。\n\n家庭客群的擴張也伴隨整體乘車量成長。Waymo在2024年5月每週提供約5萬趟付費自駕行程，今年稍早則自報每週已超過50萬趟，同期間營運市場也增至15個。這些總體數字不能用來推算青少年服務的使用量，也尚不足以判定新增城市會帶來多少家庭乘客。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
-        "published_at": "2026-12-02T21:41:32+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "青少年帳戶讓自駕服務從擴張城市進一步轉向家庭使用情境；帳戶綁定與同行乘客資格如何落實，是評估這項服務時的重要資訊。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得TechCrunch報導全文。服務規範與今年稍早的乘車量來自報導所載Waymo說法；未取得同行者年齡驗證方式，也未獨立驗證公司自報的乘車量。"
-    },
-    {
-      "id": "2026-12-03-morning:event-18",
-      "original_id": "event-18",
-      "category": "research-papers",
-      "is_headline": false,
-      "title_zh": "磷化鈮奈米導線探索晶片互連瓶頸，量產與材料機制仍待驗證",
-      "lede_zh": "史丹佛大學研究團隊以磷化鈮製作奈米導線，探索晶片內部互連線持續縮小時的導電瓶頸。Ars Technica報導，團隊觀察到導線越窄、電阻率反而下降的趨勢，與銅線縮小後電阻率升高的情況不同。不過，研究者仍須釐清這項變化究竟來自磷化鈮，還是底下的鈮金屬層。\n\n研究者Haotian Su解釋，電晶體雖持續縮小、加快，連接電晶體的導線卻因尺寸縮減而面臨更高電阻。銅中電子在室溫下的平均自由程約為40奈米；當導線尺寸縮至這個尺度以下，表面與晶界散射會更加重要。拓樸半金屬則提供另一條路徑，讓相當部分電流沿表面傳導，而非主要穿過材料內部。\n\n團隊採用由上而下的製程：先在藍寶石基板沉積薄鈮種子層，再濺鍍磷化鈮，以氮化矽覆蓋防止氧化，最後透過電子束微影與反應式離子蝕刻，製出最窄約6奈米的帶狀導線。製程溫度均不超過攝氏400度；Su表示，這符合晶片後段互連製程的溫度要求。\n\n依報導所載團隊量測，導線在約9平方奈米截面積下，電阻率為18微歐姆公分，約為塊材銅的10倍。這並非宣稱磷化鈮在所有尺寸都優於銅，而是研究極細導線能否避開傳統金屬隨尺寸縮小而惡化的限制。\n\n技術距離量產仍有障礙。團隊下一步希望大幅減薄或移除鈮種子層，既騰出導線空間，也確認電阻率下降的來源；藍寶石基板同樣需要替換。Su表示，這篇研究尚未能在矽或氧化矽上生長材料，因此溫度符合要求，不代表已完成與晶片後段製程的整合。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Ars Technica",
-        "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-        "published_at": "2026-12-02T17:05:18+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這項研究把晶片微縮的焦點從電晶體延伸到互連材料。值得關注的不只是單一電阻率數值，也包括尺寸縮小後的變化趨勢，以及能否在實際晶片基板上重現。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得Ars Technica報導節錄，並非全文；未直接取得報導所列Nature論文。製程、量測數值及技術限制依節錄中的研究團隊說明整理，未進行獨立實測。"
-    },
-    {
-      "id": "2026-12-03-morning:event-09",
-      "original_id": "event-09",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Meta收緊擬真人工智慧內容揭露規則，未標示貼文將受推薦限制",
-      "lede_zh": "Meta調整Facebook與Instagram的人工智慧內容規則，將限制未依規揭露的擬真生成內容觸及。依公司說明，若使用者可能合理地將人工智慧生成的影像、影片或音訊誤認為真實紀錄，就需要標示；Instagram則說明，明顯風格化的卡通、數位藝術，以及僅經輕微人工智慧修改的內容，不必依這項規則揭露。\n\n標示本身與違規處置必須分開看。Instagram強調，人工智慧標籤是資訊提示，不會影響內容分發；受到限制的是應標示卻未標示的擬真內容，這類貼文將失去向新受眾推薦的資格。反覆未揭露的帳號也可能失去推薦資格。創作者收到通知後，可補上標示以恢復資格，若認為遭誤判，也能要求重新審查。\n\n辨識與呈現方式也將調整。Meta會將被辨識為人工智慧生成的貼文標示為人工智慧內容；Instagram並將在發布前，提醒創作者檔案是否含有浮水印等產業標準人工智慧訊號。平台另提供相機拍攝標示，用來區別可確認由相機拍攝、且僅經裁切或亮度調整等輕微編輯的內容。\n\nFacebook則將原有的人工智慧創作者標示，改為辨識人工智慧生成角色的粉絲專頁標示。Meta表示，主動套用的粉絲專頁不會因此降低觸及，未依規標示者則可能減少分發並失去推薦資格。公司也承認偵測技術會誤判或漏判；部分人工智慧編輯工具也可能觸發提示，使生成與編輯之間的界線及申覆機制成為執行重點。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
-        "published_at": "2026-12-02T16:00:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這次調整把揭露義務與推薦資格連結，但不代表所有人工智慧內容都會被降低觸及。對創作者而言，關鍵是判斷哪些內容必須揭露，以及誤判後能否透過補標或申覆恢復推薦資格。",
-      "supporting_sources": [
-        {
-          "source_name": "TechCrunch AI",
-          "source_title": "Instagram cracks down on undisclosed realistic AI-generated content",
-          "source_url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
-        }
-      ],
-      "source_evidence_note_zh": "取得Engadget與TechCrunch的報導節錄，未取得Meta公告原文，亦未實測標示、推薦限制或申覆流程。規則、偵測能力與處置方式均為報導所載的平台說明。"
-    },
-    {
-      "id": "2026-12-03-morning:event-10",
-      "original_id": "event-10",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Meta推出299美元Muse Charm，人工智慧代理裝置先在美國開賣",
-      "lede_zh": "Meta將個人化人工智慧代理Muse帶進專用硬體，售價299美元的掌上裝置Muse Charm已於12月1日在美國開賣。消費者可直接透過Muse訂購，裝置預定12月3日起進入Meta自有門市；目前銷售範圍限於美國。\n\nMuse Charm配備約2吋OLED螢幕、兩個相機、麥克風、揚聲器，以及用於解鎖與啟動Muse的指紋感測器，具備IP54防塵防潑水等級，並包含12個月的美國Verizon 5G行動網路服務。Meta宣稱，電池續航最長可達24小時。\n\n彭博的評測指出，裝置可透過語音指令處理訂餐、網購、預約剪髮、將對話整理成筆記，以及發布Instagram限時動態等任務。不過，網路連線不佳時反應較慢，也缺少電話、視訊通話與智慧型手機通知功能，目前尚不能傳送WhatsApp訊息給聯絡人。免費使用額度也限制持續操作，重度使用者須付費訂閱。\n\n硬體能否提供手機應用程式以外的價值，仍是產品的觀察重點。彭博評測者Mark Gurman認為，Muse Charm多數功能已可由手機或Apple Watch上的Muse應用程式處理。區域供應也仍有限：Muse Charm與Muse代理均尚未在歐盟推出；Muse代理於11月24日先在英國上線，Meta尚未宣布歐盟上市日期。",
-      "bullets_zh": [],
-      "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
-        "published_at": "2026-12-02T12:43:38+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "專用人工智慧硬體的差異化，不只在能否執行代理任務，也在相較既有應用程式增加多少價值；功能缺口與訂閱需求都是評估購買成本時的重要條件。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依The Decoder已取得的報導節錄撰寫，並非全文；彭博評測內容為該節錄轉述，未直接取得彭博原文。續航為Meta宣稱，功能與使用體驗未經獨立實測。"
-    },
-    {
-      "id": "2026-12-03-morning:event-19",
-      "original_id": "event-19",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Mastodon改版凸顯自訂動態消息，新增建立入口與回覆篩選",
-      "lede_zh": "Mastodon推出5.0介面改版，將原有的清單重新命名為「自訂動態消息」，並把建立工具放到更醒目的側邊欄。這項更新延續依使用者自行挑選的帳號整理內容的方式，重點在於簡化操作，讓清單不再只是較不顯眼的輔助功能。\n\n使用者可從側邊欄按鈕建立新的動態消息，設定名稱並加入成員，也能決定要納入哪些回覆：排除成員的所有回覆、只顯示成員彼此之間的回覆，或納入成員對平台上任何人的回覆。這些設定讓閱讀範圍不只取決於追蹤哪些帳號，也能進一步控制要看到多少延伸對話。\n\n貼文可見度設定也有名稱調整。原本稱為「安靜公開」的選項改為較直接的「從搜尋結果隱藏」；貼文本身仍是公開內容，不能將它視為私人貼文。平台另有公開、僅限追蹤者，以及僅向被提及對象顯示等可見度選項。\n\n其他介面變化包括可縮小的彈出式撰文視窗、可收合的側邊欄，以及更方便取用的帳號靜音與主題標籤追蹤工具。視覺設計則加入五種主題色，各自搭配明亮與深色模式，並更新圖示、動畫及字型，後者以提升小尺寸文字的可讀性為設計方向。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
-        "published_at": "2026-12-02T19:10:51+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "這次更新的意義在於讓使用者自行整理閱讀範圍的工具更容易被找到，而非證明使用者已改變社群使用習慣。帳號分組與回覆篩選能否成為日常操作，仍需後續使用情況才能判斷。",
-      "supporting_sources": []
-    },
-    {
-      "id": "2026-12-03-morning:event-20",
-      "original_id": "event-20",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Spotify Wrapped 2026推出Audio Twin匿名配對，加入藝人交換卡與歷年回顧",
-      "lede_zh": "Spotify年度收聽回顧Wrapped 2026於12月2日推出，新增Audio Twin匿名音樂品味配對、藝人交換卡，以及回顧歷年喜好變化的Time Machine。使用者須更新至最新版iOS或Android行動應用程式，才能開啟這次年度回顧。\n\nAudio Twin會將使用者與世界上音樂喜好相近的另一人匿名配對，顯示對方所在的地方，並推薦一首對方常聽的歌曲。Spotify表示，這首歌是依雙方共同的收聽品味，挑出使用者可能喜歡的作品；這是平台的推薦判斷，不代表配對雙方必然有完全一致的偏好。\n\n社交功能方面，藝人交換卡可呈現使用者花在喜愛藝人上的收聽時間，供分享及比較。Wrapped Party則取消必須即時參與的要求，朋友有24小時可以加入、比較收聽統計，並加入小測驗與依音樂品味計算的「收聽年齡」揭曉。\n\n個人資料回顧也從單一年度向前延伸：Time Machine讓長期使用者查看過去幾年的收聽喜好如何演變；Listening Receipts提供藝人、歌曲、播放清單、專輯與Podcast等個人熱門項目的詳細分析。另外，Intro Track會帶回使用者2026年聽的第一首歌，Sound Status則依偏好固定藝人或探索新音樂等收聽方式進行分類。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
-        "published_at": "2026-12-02T13:00:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "這次改版把收聽紀錄同時用於年度統計、跨年回顧與人際比較。對平台而言，個人化資料不只是推薦歌曲的依據，也成為可供分享與互動的產品內容；但分享功能本身不等於使用者已建立新的社交關係。",
-      "supporting_sources": [
-        {
-          "source_name": "Engadget",
-          "source_title": "Spotify Wrapped 2026 will reveal an 'Audio Twin' that shares your musical tastes",
-          "source_url": "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/"
-        }
-      ],
-      "source_evidence_note_zh": "已取得TechCrunch報導全文與Engadget報導節錄；Engadget資料不代表完整文章。功能說明依已取得報導整理，未進行產品實測或獨立驗證推薦結果。"
-    },
-    {
-      "id": "2026-12-03-morning:event-22",
-      "original_id": "event-22",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Fujifilm推出X-T6：更新主體辨識與低光對焦，錄影升至8K",
-      "lede_zh": "Fujifilm推出X-T6無反光鏡相機，搭載新款4,020萬畫素X-Trans CMOS 5 HR APS-C感光元件與X-Processor 6處理器，更新重點涵蓋自動對焦、主體辨識及錄影。新機已開放預購，單機售價2,100美元，搭配16–50mm F/2.8–4.8R LM WR鏡頭的套組為2,500美元。\n\n新感光元件採用可感應紅、綠、藍光的白色相位偵測像素。Fujifilm表示，這讓相機可在比前代低一級的光線下偵測焦點，並減少低光、低對比環境中的反覆搜尋焦點情形。公司也宣稱，新處理器帶來20%的速度提升，AI運算效能則達前代的100倍；這些數字並非獨立實測結果。\n\n主體辨識新增自動模式，可辨識動物、車輛、鳥類等主體，並與人臉及眼睛辨識共同運作，不必在兩類辨識功能間擇一。Fujifilm稱，移動主體追蹤也有所改善。不過，連拍速度維持機械快門每秒15張、電子快門無裁切每秒13張，並未隨處理器同步提高。\n\n錄影解析度由6.2K提升至最高8K、每秒30格，另可利用感光元件全寬拍攝超取樣4K、每秒60格影片，支援10位元F-Log2或HLG。操作方面，過片模式與照片／影片切換轉盤調整至可用拇指操作的位置；螢幕則維持三向翻折設計，而非側翻形式。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2333300/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video/",
-        "published_at": "2026-12-02T12:35:43+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依Engadget已取得的報導節錄撰寫，未取得完整原文。對焦、追蹤與運算效能改善為公司宣稱，未經本次資料獨立驗證。"
-    },
-    {
-      "id": "2026-12-03-morning:event-23",
-      "original_id": "event-23",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Kindle Scribe更新手勢與工作切換，筆記語音輸入預告2027年加入",
-      "lede_zh": "Amazon宣布Kindle Scribe軟體更新，重新設計導覽介面，加入手勢操作與工作切換功能，也調整手寫筆記和PDF註記方式。不過，公司尚未公布各項功能適用的完整機型清單，以及多數裝置何時能收到更新。\n\n新版左側欄集中首頁、書庫、Workspace、商店、搜尋與已連結的雲端服務入口，其中Workspace可整理書籍、文件及筆記。使用者從螢幕底部向上滑動並停留，就能查看已開啟的書籍、文件與筆記，再點選切換；快速向上滑動則可離開目前開啟的內容。\n\n筆記功能方面，Amazon表示，自動整理手寫字跡功能將能在書寫過程中即時清整、拉正筆跡，不必先停筆。PDF中的底線、螢光標記與圈選也會自動拉正並對齊；使用者另可透過雙指縮小頁面，取得更多頁邊註記空間。\n\n語音輸入筆記則預計於2027年加入，並非這次所有功能都會同步提供。現有報導判斷，這項功能可能只適用於內建麥克風的第三代Kindle Scribe，但Amazon尚未確認完整支援範圍，不能據此認定所有Scribe都能使用，也不能認定舊機型無法取得其他更新。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2332993/the-kindle-scribe-is-getting-gesture-navigation-and-task-switcher/",
-        "published_at": "2026-12-02T14:00:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依Engadget已取得的報導節錄撰寫，未取得完整原文。即時手寫整理的功能表現依Amazon說明，未經獨立實測；語音輸入可能限於第三代機型，是報導中的判斷，並非已確認的完整支援清單。"
-    },
-    {
-      "id": "2026-12-03-morning:event-24",
-      "original_id": "event-24",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Sony推出UAB-C200外接音訊轉換器，售價45美元、預計1月出貨",
-      "lede_zh": "Sony推出UAB-C200外接數位類比轉換器，透過USB-C連接裝置，並提供3.5毫米耳機孔。產品售價45美元，已開放預購，預計1月出貨。\n\nUAB-C200以導入Walkman技術為訴求，但具體移植了哪些功能，目前仍待釐清。已知硬體設計包括鍍金USB插頭，以及將訊號線與電源接地分開的線材配置；這些設計並不等於已有獨立驗證的音質改善結果。\n\n對想以USB-C裝置使用3.5毫米有線耳機的使用者而言，這款產品提供了外接轉換選項，但也會增加隨身配件。現有資料尚不足以比較它與其他轉接器的實際音質差異，也無法確認較高價Walkman產品的技術是否全部移植至此。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2333839/sony-has-integrated-newfangled-walkman-tech-into-its-latest-external-dac/",
-        "published_at": "2026-12-02T18:26:13+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依Engadget已取得的報導節錄撰寫，未取得完整原文。Walkman技術的移植範圍尚未釐清；來源中的主觀音質推薦未作為實測結論採用。"
-    },
-    {
-      "id": "2026-12-03-morning:event-25",
-      "original_id": "event-25",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Facebook Messenger支援CarPlay，可透過Siri收發訊息",
-      "lede_zh": "Facebook Messenger新增CarPlay支援，使用者將裝有589.0.0版本Messenger的iPhone連接CarPlay後，車載螢幕便會出現應用程式圖示，讓原本在手機上的通訊功能延伸至車用介面。\n\n介面分為聊天與通話兩個分頁，可傳送訊息、撥打電話、瀏覽近期對話及查看通話紀錄。使用訊息功能前，必須先授予Siri相關權限；完成設定後，可用語音口述要傳送的內容，也能透過車內揚聲器朗讀收到的訊息。\n\n這是Meta持續擴充CarPlay應用的一環。WhatsApp已在今年稍早加入原生介面，Meta AI則於8月登上CarPlay。此次Messenger加入，進一步增加使用者在車載系統中聯繫親友的選項。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2333368/facebook-adds-messenger-support-to-carplay/",
-        "published_at": "2026-12-02T14:13:02+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依Engadget報導節錄撰寫，未取得全文；節錄提及9to5Mac報導，該原始報導未另行取得。相關功能未經獨立實測。"
-    },
-    {
-      "id": "2026-12-03-morning:event-03",
-      "original_id": "event-03",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "AWS以Trainium3SR搭配Ergo加速推論，另規劃增部署200萬顆Nvidia GPU",
-      "lede_zh": "AWS在拉斯維加斯舉行的re:Invent 2026發表Trainium3SR雙晶片架構，搭配新推出的開放權重模型Amazon Ergo，推進人工智慧推論服務。同時，執行長Matt Garman宣布，計畫在2028年底前再部署200萬顆Nvidia GPU，顯示自研晶片與外部GPU供應將並行發展。\n\nTrainium3SR將既有Trainium3與客製化SRAM晶片配對，透過高速網路連接，並以同一套軟體開發工具管理。分工對應語言模型產生回答的兩個階段：Trainium3先處理整段輸入提示，額外的SRAM晶片再負責逐一產生詞元的解碼階段。AWS表示，較快的記憶體可加速解碼時讀取模型權重的步驟。\n\nAmazon Ergo具有1.1兆個參數，主要面向程式開發與複雜企業任務，硬體也針對該模型調整。Amazon表示，Ergo在Trainium3上每秒可產生超過400個詞元，預期搭配Trainium3SR後最高可達2,200個；後者是公司預估，並非已獲獨立驗證的效能。系統先以Ergo Turbo形式提供有限預覽，後續幾個月預計增加容量，未來也規劃加速其他供應商的模型。\n\nAWS將速度優勢連結到需要反覆產生、測試與修正結果的人工智慧代理工作流程。技術主管Matt Wood主張，模型若能更快執行，就能在相同時間內處理更複雜的問題。至於新增Nvidia GPU的計畫，Garman以持續強勁的需求作為理由，但未說明這200萬顆GPU將採用哪一代晶片。",
-      "bullets_zh": [],
-      "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
-        "published_at": "2026-12-02T12:41:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "AWS同時推進模型與自研硬體整合、擴增Nvidia部署，呈現兩條並行的運算供應策略。不過，有限預覽及預估速度，仍不足以判定大規模服務的實際成本與效能。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則取得The Decoder的單篇報導節錄，未取得全文或AWS原始公告。模型規模、效能數字、容量擴增與GPU部署計畫均依報導中的公司說明整理；未進行獨立效能驗證。"
-    },
-    {
-      "id": "2026-12-03-morning:event-08",
-      "original_id": "event-08",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "黃仁勳赴美國會閉門作證，Nvidia晶片流向與出口合規受追問",
-      "lede_zh": "Nvidia執行長黃仁勳週二在美國眾議院接受近12小時閉門問詢，人工智慧晶片是否遭轉運至中國、公司如何審查客戶與落實出口管制，成為焦點。參與問詢的單位包括眾議院外交事務委員會及中國問題特別委員會。\n\nTechCrunch報導，黃仁勳在宣誓作證時承認，部分Nvidia晶片已被轉運至中國，與他2025年表示沒有人工智慧晶片轉運證據的說法形成對照。不過，他在此次問詢前準備的書面陳述中表示，就他所知，Megaspeed沒有將晶片轉運至中國，Nvidia也未在知情下將受限制晶片賣給從事轉運的客戶。\n\n眾議院外交事務委員會的會後說明指出，黃仁勳未能交代向Megaspeed出售多少人工智慧晶片、相關銷售帶來多少營收、公司做過哪些盡職調查，以及停止供貨的原因。該委員會也表示，當議員追問他是否仍支持2025年的說法時，他轉而強調Nvidia的出口合規程序。這些是委員會對閉門問詢的描述，並非已完成裁定的違規事實。\n\n報導另指出，黃仁勳多次表示，出口管制合規、客戶盡職調查及政府聯繫由公司法務長Tim Teter負責。Teter預定週三接受同樣兩個委員會的閉門問詢，黃仁勳則預定週四赴參議院銀行委員會公開作證，後續焦點仍在晶片銷售數量、客戶審查與公司內部責任分工。",
+      "title_zh": "黃仁勳赴美眾院閉門作證近12小時　晶片流向中國與出口遵循受追問",
+      "lede_zh": "輝達執行長黃仁勳週二赴美國眾議院閉門作證近12小時，接受外交委員會及中國問題特別委員會詢問。聽證焦點包括輝達晶片遭轉運至中國的情況、對客戶Megaspeed的查核，以及公司出口管制遵循機制。\n\nTechCrunch報導，黃仁勳在宣誓作證時承認，部分輝達晶片曾被轉運至中國；他在2025年作證時則表示，沒有人工智慧晶片遭轉運的證據。這與公司是否知情出售受管制晶片，是不同層次的問題。黃仁勳在此次聽證前準備的書面說明中表示，據他所知，Megaspeed並未將晶片轉運至中國，輝達也沒有明知客戶正在轉運，仍向其出售受限制晶片。\n\n眾院外交委員會會後聲明指出，當委員追問黃仁勳是否維持2025年的說法時，他轉而強調公司的出口遵循程序。委員會也表示，他未能交代對Megaspeed的晶片銷售數量、相關營收及客戶盡職調查等細節。外交委員會主席Brian Mast因此批評他刻意忽視問題；這是議員對證詞的評價，並非司法認定。\n\n黃仁勳作證時多次表示，出口管制遵循、客戶盡職調查與政府聯繫由輝達法務長Tim Teter負責。依報導安排，Teter將於週三接受同一批委員會的閉門詢問，黃仁勳則預定週四赴參議院銀行委員會公開作證。截至報導發布，閉門聽證逐字稿尚未公布。",
       "bullets_zh": [],
       "source": {
         "name": "TechCrunch AI",
@@ -360,126 +56,101 @@
       "fetched_via": "publisher",
       "evidence_kind": "publisher-article",
       "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "晶片遭轉運、供應商是否知情，以及客戶審查是否充分，是不同層次的問題。這場問詢的產業意義，在於釐清出口合規如何落實於實際交易，而不能僅憑晶片最終流向就認定公司的法律責任。",
+      "editorial_analysis_zh": "",
       "supporting_sources": [],
-      "source_evidence_note_zh": "取得TechCrunch報導全文，但未取得聽證逐字稿、委員會聲明原文或公司書面陳述原件。報導刊出時，閉門問詢逐字稿尚未公布；涉及證詞內容與委員會批評，均依該報導呈現。"
+      "source_evidence_note_zh": "已取得TechCrunch報導正文，證據類型為publisher-article。本次僅有此一來源，未直接取得委員會聲明、黃仁勳書面證詞或閉門聽證逐字稿，相關內容依該報導整理，尚無其他送入來源可交叉核對。"
     },
     {
-      "id": "2026-12-03-morning:event-15",
-      "original_id": "event-15",
-      "category": "vc-business",
+      "id": "2026-12-03-midday:event-02",
+      "original_id": "event-02",
+      "category": "taiwan",
       "is_headline": false,
-      "title_zh": "Flock裁員28%，成長放緩下縮減成本並承諾強化防濫用措施",
-      "lede_zh": "車牌辨識與監控科技業者Flock宣布裁減28%人力，涉及約350個職位。公司在12月2日發給員工、隨後公開的信件中表示，2026年成長放緩，必須縮減團隊以控制成本，並形容過去一年是公司至今面對最艱難的一年。\n\nFlock表示，裁員前已削減軟體、差旅、活動及其他非人事支出，也曾提供自願離職方案。公司將挑戰區分為產業共同面對的問題與自身問題，但並未把本次裁員單獨歸因於隱私爭議或客戶流失。此次調整顯示，先前的支出削減仍不足以讓公司避免進一步縮編。\n\n這家業者向警察機關供應車牌辨識設備，其技術也持續面臨隱私、公民自由及使用權限的爭議。部分警員濫用系統追蹤他人的事件已受到調查；加州另有集體訴訟指控公司違反州隱私法，相關指控不等於法院已作成認定。依公民權利組織Secure Justice彙整的資料，2026年至今約有300個地方及州政府取消或未續約Flock合約。\n\n在縮減人力的同時，Flock承諾強化系統防濫用措施，並以整併後的產品與技術團隊擴展無人機業務。這些仍是公司的後續計畫；現有資料尚不足以評估措施能否降低濫用情形，或改善成長放緩的營運壓力。",
+      "title_zh": "卓榮泰要求檢討城鎮韌性演習　強化物資管理與商港多重備援",
+      "lede_zh": "今年城鎮韌性演習落幕後，行政院長卓榮泰12月2日主持行政院動員會報，要求各部會與地方政府重新檢視動員資源、危難支援需求及演練不足，並指示交通部研議提高航運與商港演習的複雜度，將關鍵基礎設施遭破壞等情境納入考量，建立不依賴單一備援的應處機制。\n\n依行政院會後說明，後續工作分為四項：修訂計畫與妥善分配資源、盤點需求以適時應變、加強警報宣導，以及透過演習驗證並務實檢討。各部會須持續指導地方政府檢視動員執行計畫，逐步盤點維持政府運作與社會穩定所需的支援，預先運用公需簽證、支援協定及跨機關合作規劃因應。\n\n民生供應方面，卓榮泰要求經濟部持續強化「智慧物資管理系統」，確保系統運作所需電力，並擴大應用至地方政府配售配給站，再於後續城鎮韌性演習驗證。交通部航港局今年已首次演練封鎖時期徵用船舶及船員、協助運送外購民生物資；提高情境複雜度與建立多重備援，則是接下來須研議的方向。\n\n今年其他演練包括衛福部首次辦理的「血液即捐即用」，以及國家通訊傳播委員會進行的「行動網路降速」。卓榮泰要求將結果納入未來演習規劃，盤點執行障礙與不足；同時加強防空警報宣導，讓民眾熟悉警報發布後的應變程序、疏散路線與避難處所位置。",
       "bullets_zh": [],
       "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
-        "published_at": "2026-12-02T19:39:10+00:00",
+        "name": "中央社政治",
+        "url": "https://www.cna.com.tw/news/aipl/202612020321.aspx",
+        "published_at": "2026-12-02T20:58:00+08:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "Flock同時面臨成本控制與產品信任問題。後續值得觀察的，不只是人力縮減幅度，也包括防濫用承諾能否轉化為具體措施，以及客戶續約情況是否改善。",
-      "supporting_sources": [
-        {
-          "source_name": "Engadget",
-          "source_title": "Flock cuts over a quarter of its workforce after many cities ditch its contentious cameras",
-          "source_url": "https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/"
-        }
-      ],
-      "source_evidence_note_zh": "已取得TechCrunch報導全文及Engadget報導節錄，未取得Engadget全文。兩稿對10月人力調整的描述不同，本文不據此推算累計裁員比例；政府解約數字為Engadget節錄所載Secure Justice彙整資料，未另行查核原始清單。"
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得中央社報導節錄，證據類型為publisher-excerpt，並非全文；行政院會議內容依節錄所載新聞稿資訊整理。本次未另取得行政院新聞稿原文或演習成果資料，無其他送入來源可交叉核對。"
     },
     {
-      "id": "2026-12-03-morning:event-26",
-      "original_id": "event-26",
-      "category": "vc-business",
+      "id": "2026-12-03-midday:event-03",
+      "original_id": "event-03",
+      "category": "culture",
       "is_headline": false,
-      "title_zh": "Twitch執行長Dan Clancy宣布將卸任，找到接班人前續留任",
-      "lede_zh": "Twitch執行長Dan Clancy宣布將卸下職務，但會留任至公司找到接班人。他在12月2日發布的部落格文章中說明離任決定，表示執行長工作占用了大量時間與精力，接下來希望投入其他興趣，包括探索科技對社會及人際連結的影響。\n\nClancy於2019年加入Twitch，先擔任總裁，再於2023年接替共同創辦人Emmett Shear出任執行長。他接掌時，平台正面臨財務困難；上任最初幾天，公司便裁撤數百名員工，一年後又進行一波大規模裁員。\n\n對於任內成果，Clancy表示，當初有許多工作必須推進，才能讓Twitch走上可長期經營的道路。他肯定團隊近四年的進展，認為平台如今已處於不同階段，並對Twitch的未來及團隊持續改善服務的承諾表達信心。這些是他對公司狀況與前景的評價，並非此次公布的財務成果。\n\n卸任不代表離開Twitch社群。Clancy表示，期待有更多時間親自開直播，實現過去未能付諸行動的節目構想，也希望以實況主身分，與多年來認識的社群持續互動。",
+      "title_zh": "演員Michael Caine辭世享耆壽93歲　曾兩度獲奧斯卡男配角獎",
+      "lede_zh": "演員Michael Caine辭世，享耆壽93歲。家屬聲明表示，他在家中由妻子、子女與孫輩陪伴，安詳離世。目前死因尚未公布。\n\nCaine於1933年出生，原名Maurice Micklewhite Jr.，早年在Suffolk從事舞台演出，曾使用Michael Scott作為藝名，1954年前往倫敦尋求電影演出機會。得知已有另一名演員使用相同名字後，他在經紀人建議下改名；當時當地戲院正在上映的《The Caine Mutiny Court-Martial》，成為他選擇Caine這個名字的靈感。\n\n在多年小角色歷練之後，1964年的《Zulu》成為他演藝生涯的重要突破。隨後，他以《Alfie》首次入圍奧斯卡，並陸續因《Sleuth》、《Educating Rita》等作品獲提名。他兩度拿下奧斯卡最佳男配角獎，得獎作品分別為《Hannah and Her Sisters》及《The Cider House Rules》。\n\n他的演出也包括《The Muppet Christmas Carol》中的Scrooge，以及Christopher Nolan執導《The Dark Knight》三部曲中的管家Alfred。Nolan在悼念文字中回憶，兩人合作20年間，Caine總是準備充分，並為電影帶來溫暖與幽默。\n\nCaine最後一部電影是2023年的《The Great Escaper》，飾演離開養老院、前往參加諾曼第登陸70週年紀念活動的二戰老兵。報導指出，年齡與健康衰退促使他決定退休，為約160部電影的演出生涯畫下句點。",
       "bullets_zh": [],
       "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
-        "published_at": "2026-12-02T18:35:45+00:00",
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+        "published_at": "2026-12-02T21:59:12+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "交接安排讓Twitch在人選確定前維持現任執行長領導；評估平台經營是否改善，仍須區分管理層的信心表述與可查證的財務表現。",
-      "supporting_sources": []
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得Ars Technica回顧文章的節錄，證據類型為publisher-excerpt，不視為全文。逝世消息、家屬聲明、生涯資料與Nolan悼念內容均依此節錄整理；本次未另取得家屬聲明原件或其他來源交叉確認。"
     },
     {
-      "id": "2026-12-03-morning:event-27",
-      "original_id": "event-27",
-      "category": "vc-business",
+      "id": "2026-12-03-midday:event-04",
+      "original_id": "event-04",
+      "category": "society",
       "is_headline": false,
-      "title_zh": "Bolt將收購Bird與Spin部分市場業務，交易納入乘客App與技術",
-      "lede_zh": "交通與外送平台Bolt確認，已與Bird、Spin的母公司Third Lane Mobility達成協議，收購兩品牌在部分市場的營運業務。雙方公布的交易範圍包括北美部分營運市場，以及乘客使用的應用程式與支撐服務的技術，未揭露交易金額。\n\n交易消息出現之際，Bird正撤出美國與歐洲多個市場。依城市官員及消費者通知提供的資訊，Bird已從洛杉磯、紐約、舊金山等數十個市場撤走共享電動滑板車，並在部分城市申請將營運許可移轉給Bolt。維吉尼亞州阿靈頓郡及納許維爾的許可管理官員，都確認收到相關移轉申請。\n\n對乘客而言，雙方表示正安排服務銜接；在仍持續營運的市場，使用者可以照常使用Bird與Spin應用程式。已宣布的協議是部分市場業務與相關資產交易，並非收購兩家公司全部業務；各城市的許可移轉申請，也不等於已獲核准。\n\nBolt原本在歐洲與非洲提供叫車、共享運具、汽車共享及外送服務，在美國的布局則相對有限，其Hopp電動滑板車品牌已進入華盛頓特區。這筆交易將為Bolt擴大美國市場與共享短程運具業務提供管道，同時接手既有的乘客應用程式及相關技術。",
+      "title_zh": "Amazon同意支付2,000萬美元和解加州廢棄物案，仍待核准",
+      "lede_zh": "Amazon同意支付2,000萬美元，和解加州對其違法處置危險廢棄物、醫療廢棄物及客戶機密資料的指控。公司未承認違法，和解方案仍待核准；若獲通過，除支付款項外，還須實施為期五年的第三方廢棄物稽核計畫及員工訓練。\n\n依州方訴狀，調查自2017年展開，在六個郡、25處Amazon設施進行超過50次廢棄物檢查。州方指稱，遭不當丟棄的物品包括噴霧罐、含電路板的電子裝置、園藝化學品及家用電池；檢查人員也發現帶有客戶機密資料及藥物資訊的非處方產品。州方表示，大型物流設施的問題較嚴重，小型設施也有違規情形。\n\n擬議和解要求各設施將危險廢棄物集中放置，並每週目視檢查是否洩漏。Amazon在加州至少一成設施的垃圾壓縮機，須每年接受全部內容物稽核；丟棄含個資的資料前，也須先碎紙、清除或以其他方式處理，避免客戶資訊外露。\n\n加州檢察長Rob Bonta表示，Amazon自2020年起已採取措施，大幅減少違規情形，但州方仍追究先前的不當處置。此案的和解條件不只涉及環境管理，也涵蓋個資銷毀流程；後續是否核准及稽核要求如何落實，仍是觀察重點。",
       "bullets_zh": [],
       "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
-        "published_at": "2026-12-02T14:50:26+00:00",
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
+        "published_at": "2026-12-02T16:32:33+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "這筆整併不只涉及車輛營運，也涵蓋乘客使用的軟體與技術。後續觀察重點是各地許可移轉及服務銜接，而不能將部分市場交易視為兩個品牌已全面轉手。",
-      "supporting_sources": []
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "廢棄物管理同時牽涉污染防制與個資保護；和解若獲核准，評估改善成效不能只看付款金額，也須看持續稽核與資料銷毀措施。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依已取得的Ars Technica報導節錄整理，並非全文；未另取得訴狀、和解文件或州方新聞稿原文。州方指控、公司未承認違法及和解條件，均依該節錄所載資訊區分。"
     },
     {
-      "id": "2026-12-03-morning:event-06",
+      "id": "2026-12-03-midday:event-05",
+      "original_id": "event-05",
+      "category": "society",
+      "is_headline": false,
+      "title_zh": "紐約州法院暫禁Kalshi向州內未滿21歲者提供體育事件合約",
+      "lede_zh": "紐約州法院發布暫時限制令，禁止預測市場平台Kalshi向位於紐約州、未滿21歲的使用者提供體育相關事件合約。命令針對未來交易，不判定過往下注是否合法，也不是對所有年齡使用者或全美市場的全面禁令。\n\n紐約州檢察長Letitia James指控，Kalshi讓18至20歲使用者下注，違反州內賭博法規，並尋求金錢賠償。法官Melissa Crane指出，年輕使用者的損失相較其人數占比偏高，值得特別關切。紐約市議會公布的調查則稱，依Kalshi提供的資料，18至20歲者約占紐約市帳戶一成，卻承擔約六分之一的個人使用者損失。\n\n這項暫時命令尚未解決平台的法律定位。Kalshi主張，其體育事件合約屬於交換契約，而非賭博，應只受聯邦法律規範；州方則認為，平台不能以預測市場之名規避州賭博法。法院保留雙方進一步辯論的空間，也未排除州方日後要求更廣泛限制。\n\n州方原希望將限制延伸至其他州的18至20歲使用者，但法官未予採納，表示法院命令的地域效力須待後續審理。雙方預定在2027年1月8日聽證前提出相關論點；現階段可確定的限制，仍是紐約州內未滿21歲者的體育事件合約交易。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+        "published_at": "2026-12-02T20:35:19+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "此案同時涉及年輕使用者保護與聯邦、州監管權限，但兩者不能混為一談：法院已採取年齡限制，不代表已對預測市場的整體合法性作出定論。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依已取得的Ars Technica報導節錄整理，並非全文；未另取得法院命令、雙方書狀或紐約市議會資料原文。法律主張與調查數據均保留其提出者，暫時命令不作最終判決解讀。"
+    },
+    {
+      "id": "2026-12-03-midday:event-06",
       "original_id": "event-06",
-      "category": "security",
+      "category": "society",
       "is_headline": false,
-      "title_zh": "GPT-6.2 Astra完成英國模擬網攻測試，受測版本未含公開版防護",
-      "lede_zh": "英國AI Security Institute（AISI）的模擬企業網路測試顯示，OpenAI的GPT-6.2 Astra在12次嘗試中全數完成任務，最快一次耗時5小時18分鐘。不過，AISI強調，受測模型未包含公開版本針對網路攻擊設置的防護機制，結果不能直接等同一般使用者可取得的能力。\n\n這項名為Zero Energy的測試耗時5個月建置，與AISI先前測試不同，沒有刻意預埋攻擊路徑，而是讓模型自行尋找入侵方式。依測試結果，GPT-6.2 Astra最快一次的詞元費用約50美元；中位數執行時間約15小時，費用為168美元。\n\n在模型比較上，GPT-6 Astra每次完成執行的測試都成功，但耗時更長、費用更高；較舊的GPT-5.6 Sol則沒有任何一次成功。AISI表示，這些結果呈現的是模型已展現的最低能力，而非能力上限，並認為觀察到的新行為顯示，模型可能具備超出已公布結果的能力。\n\n英國National Cyber Security Centre（NCSC）將這項表現形容為網攻能力的顯著提升，並警告部分英國企業網路可能遭到入侵。該機構建議將老舊系統下線，並重新檢視2025年或更早的網路風險分析。這些是機構依測試提出的風險判斷與建議，並不代表測試已證明特定企業遭到攻擊。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
-        "published_at": "2026-12-02T17:28:50+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這項測試應同時從能力與使用條件判讀：完成率、時間與費用描述受測模型的表現，防護機制是否存在則影響結果能否外推至公開服務，兩者不能混為一談。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "來源為Engadget報導正文節錄，未取得全文、AISI原始測試報告或NCSC完整聲明。數據與機構說法依該節錄整理，未獨立重現測試；受測模型不含公開版本的網攻防護。"
-    },
-    {
-      "id": "2026-12-03-morning:event-07",
-      "original_id": "event-07",
-      "category": "security",
-      "is_headline": false,
-      "title_zh": "Perplexity稱擋下人工智慧驅動攻擊，駭客企圖奪取Bedrock帳戶",
-      "lede_zh": "Perplexity公布一起人工智慧驅動網路攻擊的事後分析，表示公司在11月第一週成功抵禦持續入侵。依公司披露，攻擊者先花數天蒐集憑證，再對伺服器大量發動權限提升嘗試，企圖取得足夠權限，控制公司的Amazon Bedrock帳戶。\n\n這次事件的調查突破點，是一台暴露於公開網際網路的指揮控制伺服器。Perplexity表示，找到這台用來指揮攻擊的伺服器後，得以較完整掌握攻擊活動；攻擊使用名為Cairn的開源執行框架。\n\n公司報告另提到，至少兩家企業遭遇類似攻擊，僅以「公司A」與「公司B」稱呼，目標同樣是入侵可存取前沿模型的帳戶。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-        "published_at": "2026-12-02T19:29:16+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這起披露的重點不只是人工智慧參與攻擊，而是憑證蒐集、權限提升與模型服務帳戶存取之間的連動。評估防禦成效時，仍須區分公司的成功攔阻說法與可供外界核驗的技術證據。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "取得TechCrunch報導節錄，未取得Perplexity事後分析原文或獨立調查資料；攻擊流程、其他遭鎖定企業及防禦結果均為報導所載的公司披露。"
-    },
-    {
-      "id": "2026-12-03-morning:event-16",
-      "original_id": "event-16",
-      "category": "security",
-      "is_headline": false,
-      "title_zh": "LifeStance確認第三方管道遭入侵，駭客聲稱竊取210萬人資料",
-      "lede_zh": "心理健康服務平台LifeStance確認，部分資料經第三方網站遭未授權存取，事件涉及一家未具名的行銷服務供應商。駭客組織Redwire則直接寄信給病患，聲稱竊取涉及210萬人的資料；這項規模仍屬駭客主張，並非公司確認的受影響人數。\n\nLifeStance提供治療師與心理健康服務提供者管理業務、蒐集病患個人及帳務資訊的工具，也設有供病患查閱紀錄的入口。公司表示，目前沒有跡象顯示病患電子病歷遭到存取，事件仍在調查中，將隨進度提供更多資訊。這項說法並不等於其他病患相關資料未受影響。\n\nTechCrunch表示，已取得一份外流資料，並以公開紀錄核對其中一部分。該媒體檢視的內容包括姓名、電子郵件、電話與轉介來源，部分紀錄還列有心理健康服務提供者姓名；資料中另有數千筆病患評論與客服案件，部分涉及病患、服務提供者及照護內容等敏感資訊。至於保險業者與預約日期遭竊，則是駭客在信中的說法。\n\n駭客宣稱，曾要求LifeStance付款以換取不公開檔案，但公司未付款，隨後在寄給病患的信中附上外洩網站連結。這項交涉經過尚未獲公司證實，駭客取得資料的具體方式也仍不明。事件的風險因此不只在電子病歷系統本身，也包括第三方管道持有的聯絡、轉介與客服資料。",
+      "title_zh": "LifeStance確認第三方管道資料外洩，駭客宣稱涉及210萬人",
+      "lede_zh": "心理健康服務平台LifeStance確認，部分資料經由第三方網站遭未授權存取，事件涉及一家未具名的第三方行銷供應商。駭客組織Redwire向患者寄信，宣稱竊得涉及210萬人的資料；這項人數是駭客說法，尚非公司確認的外洩規模。\n\nLifeStance表示，目前沒有跡象顯示患者的電子病歷遭到存取，調查仍在進行，將隨掌握情況提供更多資訊。平台供心理治療師及心理健康服務提供者管理業務、蒐集患者個人與帳務資料，也讓患者透過入口網站查看紀錄。\n\nTechCrunch表示，已看過一份外洩資料副本，並以公開紀錄核對其中部分內容。資料含患者姓名、電子郵件、電話及轉介來源，部分紀錄列有心理健康服務提供者姓名；另有數千筆患者評論及客服案件，其中一些涉及患者、服務提供者及接受照護的敏感資訊。駭客則另宣稱取得保險業者與預約日期資料。\n\n駭客聲稱，曾要求LifeStance付款以換取不公開資料，但公司沒有付款；這項交涉說法尚未獲公司證實。寄給患者的信件附有外洩網站連結，且看來來自遭入侵的電子郵件帳戶，而非LifeStance直接寄出。駭客究竟如何取得資料，目前仍不清楚。",
       "bullets_zh": [],
       "source": {
         "name": "TechCrunch",
@@ -490,133 +161,17 @@
       "fetched_via": "publisher",
       "evidence_kind": "publisher-article",
       "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "醫療平台的資料風險不能只以電子病歷是否遭入侵衡量。聯絡資訊若與轉介、評論或客服內容連結，同樣可能揭露敏感的就醫關係。",
+      "editorial_analysis_zh": "尚無電子病歷遭存取的跡象，不等於外洩資料不敏感；聯絡資訊、轉介來源及客服內容，同樣涉及心理健康服務使用者的隱私。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "已取得TechCrunch報導全文。外流資料的檢視與部分核對由TechCrunch進行，本次未取得資料檔案或獨立驗證；210萬人規模、保險與預約資料及付款交涉均為駭客主張。"
+      "source_evidence_note_zh": "本則依已取得的TechCrunch完整報導整理，未另取得LifeStance聲明原文、外洩資料或駭客信件。資料內容與部分核對結果為TechCrunch的查核，並非本次編輯自行驗證；210萬人及付款交涉均為駭客宣稱。"
     },
     {
-      "id": "2026-12-03-morning:event-17",
-      "original_id": "event-17",
-      "category": "security",
-      "is_headline": false,
-      "title_zh": "Claude對話威脅觸發跨國通報，南韓警方查無爆裂物",
-      "lede_zh": "一名南韓男子在Claude對話中寫下針對Anthropic總部的爆炸威脅後，Anthropic將訊息與使用者資料交給美國聯邦調查局，再由美方通知南韓警方。The Decoder報導，警方到場後未發現爆裂物，判斷沒有威脅並結束行動，不能將這段對話視為已證實的攻擊計畫。\n\n報導指出，男子於11月24日在對話中聲稱要炸毀大樓，並以貨物運送爆裂物。調查人員透過IP位址追查至南韓南楊州市，12月2日前往其住處，另有戰術單位待命。男子向警方表示，自己因不滿Claude的回答而寫下那些話，稱只是開玩笑。\n\n這起事件呈現聊天機器人對話如何進入執法通報流程：服務商轉交訊息及使用者資料，執法機關再追查身分並評估現場風險。報導指出，Anthropic隱私政策允許公司通報由自動化系統標記的暴力威脅；但現有資訊未交代本案具體如何被標記、是否經人工審查，或通報前採取哪些判斷程序。政策允許通報，與每一則訊息實際構成威脅，仍是不同層次的問題。",
-      "bullets_zh": [],
-      "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
-        "published_at": "2026-12-02T12:42:42+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "聊天機器人的安全治理不只涉及生成內容，也涉及使用者對話何時會被交給外部機關。通報門檻、人工覆核與資料揭露範圍，是評估安全措施及隱私影響的重要環節。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得The Decoder報導節錄，並非全文；未直接取得其援引的Digital Daily報導、警方紀錄或Anthropic隱私政策原文。個案經過與政策內容依所提供節錄整理。"
-    },
-    {
-      "id": "2026-12-03-morning:event-12",
-      "original_id": "event-12",
-      "category": "dev",
-      "is_headline": false,
-      "title_zh": "Sonar執行長：人工智慧軟體工廠仍需人類把關大型程式庫",
-      "lede_zh": "Sonar執行長Tariq Shaukat在紐約AI Dev會議及TechCrunch訪談中指出，人工智慧讓程式碼更容易產生，但判斷程式碼是否可靠、能否融入複雜的既有程式庫，仍需要大量人類判斷。他認為，讓「軟體工廠」有效運作，不能只靠模型，還須調整執行框架與提供給代理的脈絡資訊。\n\nShaukat表示，許多程式生成示範是在單純環境中進行；模型驗證一小段程式碼，與驗證上百萬行的完整程式庫，是難度不同的工作。他以自己檢查的一個程式庫為例，表示Claude code三次執行分別找出40、11及18個問題。這是他提出的個別案例，並非普遍效能測試。\n\n對於再加一個代理判斷結果是否正確的做法，Shaukat認為，第二個代理同樣可能出現結果變異，增加代理數量也會消耗更多詞元與時間，不一定解決問題。他主張，應明確指定要找的安全問題類型、提供正反例，並將驗證專業知識納入執行框架，讓代理有依據檢查自身結果。\n\n他也認為，軟體開發不會只有完全自動化或全面人工審查兩種選擇。對大型企業而言，較低風險、對自動化較有把握的部分可採取較少人工檢查，其餘部分則保留更嚴謹的覆核。他預期，多數大型企業軟體會走向這類混合模式，而非讓人完全退出。\n\n在這套分工下，人類工程師的工作重點將包括定義產品需求、品質與完成標準，規劃驗證流程，並確保代理取得正確資訊、遵循既有架構。Shaukat預期，人類實際撰寫的程式碼可能很少，但尤其在關鍵應用中，仍不能只交代需求，就放手讓代理自行完成。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-        "published_at": "2026-12-02T17:02:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這套觀點將人工智慧開發的重點，從程式碼產量轉向可驗證的品質與整合能力；企業評估自動化程度時，也須同時決定哪些判斷仍由人負責。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依TechCrunch AI已取得的報導與訪談節錄撰寫，並非全文。程式碼檢查次數、問題數量及開發模式判斷均為Shaukat的陳述，未取得測試資料或獨立驗證結果，不代表通用效能結論。"
-    },
-    {
-      "id": "2026-12-03-morning:event-21",
-      "original_id": "event-21",
-      "category": "dev",
-      "is_headline": false,
-      "title_zh": "開發者打造Audio Twin網站，靠自願提交資料尋找Spotify配對對象",
-      "lede_zh": "Spotify Wrapped的Audio Twin功能提供匿名音樂品味配對，卻未開放雙方直接聯絡。位於西班牙的開發者Saba Momtselidze因此推出同名網頁應用程式，嘗試從使用者自願提交的資料中，找出可能的配對對象；這是獨立開發者的產品，並非Spotify官方功能。\n\n這個架設於Vercel的網站，讓使用者填寫自身資訊並上傳配對對象的Wrapped卡片，再把資訊加入資料庫，與其他提交內容比對。依報導所述，專案GitHub頁面將配對分數定義為雙方資料的吻合程度。網站宣稱，截至報導撰寫時，已有超過9萬5,000名Spotify使用者上傳資訊；這項人數並未獲獨立驗證。\n\n網站不要求提供Spotify帳號密碼，也不要求登入或授權存取Spotify帳號，但這同時意味著，比對成功仍不足以確證對方就是官方指定的Audio Twin。服務雖將交換聯絡方式限於成年人，卻沒有獨立的年齡驗證機制，不能把年齡自填視為身分確認。\n\n報導轉述專案頁面的隱私措施，包括雙方同意後才分享聯絡資訊、不儲存Wrapped截圖、允許隨時刪除資料，以及資料於60天後到期。程式碼也公開於GitHub供檢視。這些屬專案對自身設計的說明，不等於安全性已經過獨立查核；使用者仍應區分「資料相符」與「身分已確認」。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
-        "published_at": "2026-12-02T20:53:33+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這個專案把匿名推薦延伸為自願尋人的工具，但資料吻合度不能取代身分驗證。評估這類服務時，配對結果的可信度與聯絡資訊的分享條件，應分開檢視。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "僅取得TechCrunch報導節錄，未直接取得或查核網站及GitHub專案內容。上傳人數、配對機制與隱私措施依報導中的網站或專案自述整理，未獨立驗證。"
-    },
-    {
-      "id": "2026-12-03-morning:event-02",
-      "original_id": "event-02",
-      "category": "ai-tools",
-      "is_headline": false,
-      "title_zh": "OpenAI擴大Dots至ChatGPT Plus與歐洲，加入任務檢視及停止功能",
-      "lede_zh": "OpenAI擴大背景助理Dots的開放範圍，開始向ChatGPT Plus訂閱者推出，並讓歐洲經濟區、英國與瑞士的消費者透過符合資格的方案使用。Plus使用者可建立第一個Dot，無須額外付費。\n\n依OpenAI說明，Dots可在自己的雲端虛擬電腦上持續追蹤目標，利用先前的ChatGPT及Codex對話掌握偏好，並連接超過一萬個外掛程式。用途包括追蹤降價、留意行程變動、收集客戶回饋，以及協助訂位或撰寫郵件，而非每次都等待使用者重新下指令。\n\n這次更新也加入活動檢視，讓使用者查看進行中、持續監看的事項與已完成工作，並可停止任務。取得授權後，雲端瀏覽器能使用密碼管理器中的登入資訊；但1Password整合目前只支援1Password.com個人帳號，尚不支援1Password.eu。ChatGPT Wallet則限美國Plus與Pro使用者，透過iMessage或RCS傳訊給Dot的功能仍限美國、加拿大與墨西哥的部分Pro帳號。\n\n方案差異也涉及使用額度。OpenAI向Engadget表示，Plus與Pro採相同的模型選擇方式，但Dot若啟動ChatGPT Work或Codex執行工作，仍會計入既有額度，兩方案的每日上限不同。記憶管理也有別於一般ChatGPT：目前不能刪除個別記憶，清除Dot保留的脈絡須刪除整個Dot，且不會一併刪除ChatGPT另行保存的資料。\n\n專屬電子郵件地址及即時會議協助仍屬後續規劃。OpenAI表示電子郵件支援即將推出，但未提供日期；會議支援也沒有明確時程，不能視為此次已開放的功能。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-        "published_at": "2026-12-02T14:35:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "持續執行的助理將操作範圍延伸至帳號登入與購物，使用者除了確認能否使用，也需要理解停止任務、額度計算及保留資料的清除方式。",
-      "supporting_sources": [
-        {
-          "source_name": "The Decoder",
-          "source_title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
-          "source_url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/"
-        },
-        {
-          "source_name": "Engadget",
-          "source_title": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier",
-          "source_url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/"
-        }
-      ],
-      "source_evidence_note_zh": "已取得TechCrunch AI的報導正文，以及The Decoder、Engadget的報導節錄。產品能力、方案規則與規劃依報導中的OpenAI說明整理，未自行操作驗證；Engadget記者的使用經驗不作為本刊實測。"
-    },
-    {
-      "id": "2026-12-03-morning:event-04",
-      "original_id": "event-04",
-      "category": "ai-tools",
-      "is_headline": false,
-      "title_zh": "AWS與Anthropic推企業自有機房方案，Claude將首度支援地端部署",
-      "lede_zh": "AWS與Anthropic在AWS re:Invent大會宣布，企業將首次能在自有資料中心執行Claude。新方案透過AI Factories與Bedrock提供，讓Claude的部署選項從雲端延伸至企業自己的機房。\n\nAI Factories提供由AWS全代管的人工智慧系統及配套基礎設施，包括Trainium晶片或Nvidia GPU，以及網路、儲存、資料庫等服務。分工方式是企業提供電力與資料中心空間，其餘設備與管理工作由Amazon負責，並非單純交付模型讓客戶自行維運。\n\n雙方也宣布Claude Managed Agents for Amazon Bedrock服務，讓企業在自己的AWS基礎設施內執行Claude代理。模型部署與代理管理同步推出，使企業能在這套基礎設施上使用Claude及其代理服務。\n\n這些系統採用Nitro v7硬體。AWS宣稱，其工作負載隔離設計可讓模型供應商與AWS都無法存取企業的提示、輸出及上傳檔案；Amazon也表示，這是Anthropic同意Claude首度支援地端部署的原因之一。這項資料隔離能力仍屬業者說法，不宜視為已經獨立驗證的安全保證。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-        "published_at": "2026-12-02T14:00:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這項方案的關鍵不只是模型放在哪裡，也在於維運責任如何分配：企業提供機房與電力，AWS仍負責系統管理。評估時應將地端部署、管理權限與資料隔離承諾分開看待。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "來源為TechCrunch AI報導正文節錄，未取得全文。未取得AWS、Anthropic原始公告或Nitro v7獨立安全驗證資料。"
-    },
-    {
-      "id": "2026-12-03-morning:event-05",
-      "original_id": "event-05",
+      "id": "2026-12-03-midday:event-07",
+      "original_id": "event-07",
       "category": "science",
       "is_headline": false,
-      "title_zh": "CellGemma以基因活動預測細胞反應，開放模型支援藥物研究",
-      "lede_zh": "Google Deepmind推出開放人工智慧模型CellGemma，目標是在電腦上預測人類細胞如何回應藥物、免疫訊號與CRISPR基因編輯。研究人員表示，先對數千種化合物進行虛擬測試，可協助研究者更精確地規劃實驗；系統也能利用病人腫瘤資料，計算細胞對實際治療的反應。\n\n模型為近2萬個人類基因各自配置一個詞元，並把細胞表示為依序排列的活躍基因序列。預測時，它不逐一計算大量未改變的基因，而是聚焦於藥物、免疫訊號或基因編輯介入後，偏離平均值的基因活動。\n\nCellGemma以Gemma 4 E4B為基礎，模型規模約為Deepmind先前27B細胞分析模型的六分之一，使用超過5.64億個細胞狀態訓練，並可在單張GPU上執行。目前已透過Hugging Face、Google Colab與Google AI Studio，以Apache 2.0授權提供。\n\n研究團隊報告，在超過100萬次模擬中，CellGemma找到可提高甲狀腺癌細胞表面GPNMB蛋白的藥物。GPNMB是免疫系統可辨識的標記；提高其表現後，CAR-T細胞在實驗室中得以殺死原先具有抗性的腫瘤細胞。這項結果屬於模擬與實驗室研究，不能直接推論為病人的臨床療效。",
+      "title_zh": "Deepmind推出CellGemma，以基因活性預測藥物與免疫訊號的細胞反應",
+      "lede_zh": "Google Deepmind推出細胞分析模型CellGemma，目標是在電腦上預測人類細胞受到藥物、免疫訊號及CRISPR基因編輯後的變化。Deepmind研究人員表示，先以模型模擬數千種化合物的作用，可協助研究者更精確地規劃後續實驗；這項用途仍是輔助研究，而非取代實驗驗證。\n\nCellGemma為近2萬個人類基因各自配置詞元，將細胞表示為一串依序排列的活躍基因。模型不逐一計算大量未改變的基因，而是預測介入後偏離平均值的基因活性。它以超過5億6,400萬個細胞狀態訓練，可在單一GPU上運行，也利用病人腫瘤資料計算治療反應。\n\n報導列出的實驗案例是，CellGemma經過超過100萬次模擬，找出能提高甲狀腺癌細胞表面GPNMB蛋白的藥物。GPNMB可作為免疫系統辨識的標的抗原；提高其表現後，經改造的CAR-T免疫細胞在實驗室中殺死了原先具有抗性的腫瘤細胞。這是細胞實驗結果，不能據此認定對人體有效。\n\n模型已依Apache 2.0授權，在Hugging Face、Google Colab及Google AI Studio提供使用。對研究者而言，開放模型提供了進一步檢驗預測能力的途徑，但其實際研究價值仍須與後續實驗結果對照。",
       "bullets_zh": [],
       "source": {
         "name": "The Decoder",
@@ -627,17 +182,17 @@
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這項研究呈現人工智慧輔助實驗設計的用途：先以模型篩選值得驗證的細胞反應，再由實驗檢查。判讀成果時，仍須區分預測能力、實驗室結果與臨床療效。",
+      "editorial_analysis_zh": "",
       "supporting_sources": [],
-      "source_evidence_note_zh": "來源為The Decoder報導正文節錄，未取得全文、原始研究論文或模型文件。模型規模、運算需求及實驗結果依報導所述，未經獨立重現。"
+      "source_evidence_note_zh": "本則依據The Decoder的報導節錄撰寫，並非全文；未取得Deepmind原始研究、模型文件或獨立驗證資料。模型用途與能力說明涉及Deepmind研究團隊自述，實驗結果依該報導所載。"
     },
     {
-      "id": "2026-12-03-morning:event-11",
-      "original_id": "event-11",
+      "id": "2026-12-03-midday:event-08",
+      "original_id": "event-08",
       "category": "science",
       "is_headline": false,
-      "title_zh": "研究者宣稱與Claude完成黎曼假說證明，院方審查與獎金歸屬仍待定",
-      "lede_zh": "Anthropic數學家Levent Alpöge於11月宣稱，已與聊天機器人Claude共同完成黎曼假說的證明。他表示，自己提供最初構想，而Claude在處理細節上的表現遠勝於他。這項說法尚不能視為數學界已確認的成果，相關審查仍在進行。\n\n人工智慧在證明中的角色，也使100萬美元獎金的歸屬出現疑問。Clay Mathematics Institute院長Martin Bridson表示，既有規則制定於人工智慧介入此類研究之前，目前尚未作出決定。依院方程序，成果必須發表、經過兩年等待期，並獲得領域內廣泛接受；在此之前，獎金會由Alpöge、Anthropic、雙方共同取得，或兩者皆無，仍無法確定。\n\n目前這份證明僅透過形式驗證語言Lean檢查。Lean可檢查形式邏輯，但不會因此讓證明變得易於人類閱讀，形式驗證與學界理解、接受成果仍是不同環節。院方審查尚未完成，過程可能耗時；人工智慧產出證明後，人類如何理解其內容，也成為數學界對人工智慧研究價值產生分歧的焦點。",
+      "title_zh": "數學家稱與Claude合作證明黎曼猜想，獎項認定與學界審查仍待釐清",
+      "lede_zh": "Anthropic數學家Levent Alpöge宣稱，自己與聊天機器人Claude合作完成黎曼猜想的證明，讓人工智慧參與數學研究的成果認定成為焦點。不過，這項主張尚不能等同於猜想已獲正式確認，Clay Mathematics Institute的100萬美元獎金歸屬也未定案。\n\nAlpöge在11月表示，最初構想由他提出，Claude則在細節處理上遠勝於他。研究所所長Martin Bridson表示，獎項規則制定於人工智慧出現之前，目前仍待作出決定。現行條件包括成果出版、等待兩年，以及獲得相關領域廣泛接受；因此，獎金是否頒給Alpöge、Anthropic、雙方或皆不頒發，都仍無定論。\n\n這項證明目前僅經形式驗證語言Lean檢查。Lean能檢查形式邏輯，卻不會因此讓證明成為人類可讀、可理解的論述。研究所的審查仍在進行，形式驗證與數學界理解、接受成果之間的落差，也成為這次爭議的核心。",
       "bullets_zh": [],
       "source": {
         "name": "The Decoder",
@@ -648,27 +203,381 @@
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這項待審主張呈現人工智慧研究的兩道不同問題：成果是否成立，以及人類與模型的貢獻如何認定；形式驗證本身並未替獎勵制度作出答案。",
+      "editorial_analysis_zh": "本案須分開看待證明是否成立、學界是否接受，以及獎項如何分配；人工智慧參與程度的爭論，不能代替對數學成果本身的審查。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "本則依The Decoder已取得的報導節錄撰寫，並非全文；研究者與院長說法為節錄轉述BBC報導，未直接取得BBC原文、證明文件或院方審查資料，亦未獨立驗證數學成果。"
+      "source_evidence_note_zh": "本則僅取得The Decoder報導節錄；其中包含轉述BBC的當事人與研究所說法，未取得BBC原文、證明文本、Lean驗證內容或研究所規則原文，無法獨立判定證明是否成立。"
+    },
+    {
+      "id": "2026-12-03-midday:event-09",
+      "original_id": "event-09",
+      "category": "science",
+      "is_headline": false,
+      "title_zh": "磷化鈮奈米導線愈細電阻率愈低，晶片互連線研究仍有整合難題",
+      "lede_zh": "史丹佛大學電機工程研究者Haotian Su的團隊，以磷化鈮製作奈米導線，觀察到導線縮小時電阻率反而下降的表現，嘗試突破晶片內部互連線的微縮瓶頸。不過，團隊仍須釐清底層材料對量測結果的影響，也尚未完成在矽或氧化矽上的製作，距離生產應用仍有差距。\n\n晶體管縮小後，連接它們的導線也必須變細。銅的問題在於，當尺寸縮至奈米尺度，電子更容易受到導線表面與晶界散射，使電阻率升高。磷化鈮屬於拓樸半金屬，大量電流沿表面傳導，提供了不同於傳統金屬的導電途徑。\n\n不同於先長出個別晶體、再逐條挑選量測的做法，團隊先在藍寶石基板上沉積鈮種子層與磷化鈮薄膜，加上氮化矽保護層，再以電子束微影及反應性離子蝕刻切出最窄約6奈米的帶狀導線。製程溫度維持在攝氏400度以下，Su表示，這符合晶片後段互連製程的溫度上限。\n\n團隊在截面積約9平方奈米的導線上，測得電阻率為18微歐姆・公分。這仍約為塊材銅的10倍，不能解讀成磷化鈮在所有尺度都比銅導電；研究重點是尺寸縮小後的表現。報導列出的銅與釕研究導線，在截面積50至100平方奈米時，電阻率約為20至35微歐姆・公分。\n\n後續工作包括大幅減薄或移除鈮種子層，以確認電阻率下降究竟來自磷化鈮，還是下方金屬；藍寶石基板也須更換。團隊雖測得導線可承受較高電流密度，但並未進行電遷移測試，因此Su對其壽命優於銅的期待，仍屬待驗證的判斷。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+        "published_at": "2026-12-02T17:05:18+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依據Ars Technica報導節錄撰寫，並非全文；未取得報導所列Nature論文原文，也未取得原始量測資料。製程、數據及待解問題均依該節錄所載。"
+    },
+    {
+      "id": "2026-12-03-midday:event-10",
+      "original_id": "event-10",
+      "category": "world",
+      "is_headline": false,
+      "title_zh": "南韓男子在Claude對話發出爆炸威脅，警方到場未發現爆裂物",
+      "lede_zh": "一名南韓男子在與Claude的對話中威脅炸毀Anthropic總部，訊息經美國聯邦調查局轉交南韓警方後，引發跨境執法通報。警方12月2日前往男子位於南楊州的住處，另有戰術單位待命；員警未發現爆裂物，判斷沒有威脅後結束行動。\n\n男子在11月24日的對話中，聲稱要炸毀大樓，並以貨運方式寄送爆裂物。Anthropic將訊息及使用者資料交給美國聯邦調查局，再由後者通知南韓警方。調查人員循IP位址追查到男子住處。男子向警方解釋，自己因不滿Claude的回答而寫下這些內容，稱只是開玩笑。\n\nAnthropic的隱私政策允許公司通報由自動化系統標記的暴力威脅。不過，當事人事後所稱的玩笑，與平台接獲威脅時如何判斷是否應通報，是兩個不同層次的問題；此次警方到場未發現爆裂物，不能反推平台當時已知沒有風險。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+        "published_at": "2026-12-02T12:42:42+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "此案的公共議題在於，平台將私人對話與使用者資料交給執法機關時，如何兼顧威脅判斷與隱私保障；警方最終未發現危險，與最初通報是否合理，仍應分開檢視。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依The Decoder已取得的報導節錄整理，並非全文；節錄中的南韓警方資訊來自Digital Daily報導。本次未取得警方原始紀錄、Anthropic通報文件或隱私政策原文，無其他獨立來源可供交叉核對。"
+    },
+    {
+      "id": "2026-12-03-midday:event-11",
+      "original_id": "event-11",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "Perplexity披露AI驅動攻擊，稱已阻止帳戶權限遭奪取",
+      "lede_zh": "Perplexity在12月2日公布的事後報告中表示，公司於11月第一週遭遇持續的人工智慧驅動網路攻擊，攻擊者企圖取得足夠權限，進而控制公司的Amazon Bedrock帳戶。公司稱已成功抵擋這波攻擊。\n\n依公司披露的過程，攻擊者先花數天蒐集憑證，接著對Perplexity伺服器密集嘗試提升權限。Perplexity表示，調查期間找到一台指揮攻擊的控制伺服器，由於該伺服器暴露在公開網路上，公司得以掌握較完整的攻擊活動。報告指出，攻擊使用名為Cairn的開源工具框架。\n\n報告另稱，至少還有兩家公司遭到類似手法鎖定，目標同樣是取得能存取先進模型的帳戶。這兩家公司未具名，僅以「公司A」與「公司B」代稱。上述攻擊過程、其他受害目標與防禦結果，均屬Perplexity此次披露的內容。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "published_at": "2026-12-02T19:29:16+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "依公司描述，攻擊焦點是可存取模型的帳戶與權限，而非單純干擾服務。這讓憑證管理與權限控管成為值得檢視的防禦環節，但單一公司的報告不足以證明整體產業的攻擊規模或成功率。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依TechCrunch AI已取得的報導節錄整理，並非全文；本次未取得Perplexity事後報告原文、攻擊紀錄或其他涉事公司的說明，無法獨立驗證公司對攻擊與防禦結果的描述。"
+    },
+    {
+      "id": "2026-12-03-midday:event-12",
+      "original_id": "event-12",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "Instagram將限制未揭露擬真AI內容推薦，反覆違規帳號也受影響",
+      "lede_zh": "Instagram於12月2日宣布調整人工智慧內容揭露規則，將限制未適當標示的擬真AI生成內容觸及新受眾。平台表示，這類貼文將失去推薦資格；反覆發布未揭露AI生成內容的帳號，也將不再具備出現在推薦中的資格。\n\n規則針對可能被誤認為真實照片的AI生成內容，要求加入AI揭露標示。明顯風格化的內容，例如卡通、數位藝術作品，以及僅經AI輕微修改的內容，則不需要揭露。Instagram強調，AI標籤本身只是提供資訊，不影響內容分發；受到推薦限制的是應標示卻未適當揭露的內容。\n\n創作者的貼文若因缺少AI標籤而可能被排除於推薦之外，將會收到通知。創作者可補上必要揭露以恢復資格；若認為Meta誤判，也可要求重新審查。平台另將在發布前，提醒檔案含有業界標準AI訊號的創作者，告知內容可能會被加上AI標籤。\n\nInstagram也表示，近期已推出「由相機拍攝」標籤，適用於平台能確認由相機拍攝、且僅做輕微編輯的照片與影片，例如裁切、剪輯或調整亮度。這與AI生成內容的揭露規則並行，分別提供拍攝來源及生成方式的資訊。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+        "published_at": "2026-12-02T16:00:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這次調整的關鍵是區分「使用AI」與「未依規則揭露」：標示本身不影響分發，缺少必要揭露才可能影響推薦。對創作者而言，補標與申覆機制是否清楚，將是檢視規則執行的重要面向。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依TechCrunch AI已取得的報導節錄整理，並非全文；本次未取得Instagram公告或規則原文，亦未實測標籤、通知與推薦限制的執行情況。"
+    },
+    {
+      "id": "2026-12-03-midday:event-13",
+      "original_id": "event-13",
+      "category": "finance",
+      "is_headline": false,
+      "title_zh": "Flock宣布裁員約28%，成長放緩下再縮減人力",
+      "lede_zh": "車牌辨識服務商Flock宣布裁減約28%人力，影響約350名員工。公司在12月2日發給員工、隨後公開於官網的信件中表示，2026年成長放緩，雖然已削減多項支出，仍須縮小團隊規模以管理成本。\n\nFlock表示，裁員前已先減少軟體、差旅、活動及其他非人事支出。這並非公司近期首次縮編：10月推出的自願離職方案，已使人力減少約18%、約270人。兩波調整使公司在約兩個月內接連縮減人力，但兩次裁減比例的計算基礎不同，不宜直接相加。\n\n這家公司的車牌辨識設備獲許多警察機關採用，也因隱私、公民自由及警方濫用問題面臨抗議。TechCrunch報導，調查發現部分警察機關不當使用其技術，數十名警員因濫用系統遭解僱或逮捕，部分案件涉及追蹤追求對象或前伴侶。\n\nFlock目前也面臨訴訟，包括在加州遭集體訴訟指控違反州隱私法；部分警察機關則在爭議持續之際未再續約。公司表示，正開發更能防止濫用的產品。這些爭議構成其營運背景，但現有資料不足以認定是本次裁員的唯一原因；公司公開提出的理由仍是成長放緩與成本管理。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+        "published_at": "2026-12-02T19:39:10+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "連續縮編反映Flock正在調整成長與支出的步調；隱私及濫用爭議則是另一項需要分開檢視的營運壓力，不能直接等同於裁員原因。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得TechCrunch報導正文。本則僅有單一媒體來源，未另取得公司公告或相關訴訟文件核對。"
+    },
+    {
+      "id": "2026-12-03-midday:event-14",
+      "original_id": "event-14",
+      "category": "finance",
+      "is_headline": false,
+      "title_zh": "Bolt收購Bird、Spin部分北美業務，交易涵蓋應用程式與技術",
+      "lede_zh": "交通與外送業者Bolt確認，已與Bird及Spin母公司Third Lane Mobility達成協議，收購兩家公司在部分市場的業務。雙方表示，交易涵蓋北美部分營運市場，以及供使用者使用的應用程式與相關技術，但未公布交易金額。\n\n這項收購與Bird近期撤出多個市場的動作同時浮上檯面。依地方官員及消費者通知，Bird已從包括洛杉磯、紐約、舊金山等數十個市場撤走共享電動滑板車；歐洲業務也受影響，Bird已退出義大利及西班牙所有營運城市。不過，已確認的收購範圍是北美部分市場，不能把Bird所有撤出地點都視為Bolt的收購標的。\n\n部分城市已出現營運許可移轉程序。維吉尼亞州阿靈頓郡及納許維爾的主管官員表示，Bird申請將許可移轉給Bolt；華盛頓州普爾曼的公開文件，也提及Bolt旗下Hopp品牌與Spin業務及當地電動滑板車、自行車合約的安排。這些個別程序提供了交易落地的線索，但尚不足以列出完整接手市場。\n\n雙方表示，正在安排服務銜接，仍持續營運市場的使用者可照常使用Bird與Spin應用程式。Bolt原已在歐洲及非洲經營叫車、共享運具與外送等服務，美國業務布局則相對有限；此次收購將為其擴大美國共享運具業務提供途徑，實際服務範圍仍須與各城市的許可及營運安排分開確認。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+        "published_at": "2026-12-02T14:50:26+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "對使用者與城市而言，關鍵不只是資產由誰買下，還包括當地服務是否持續、許可能否移轉。Bird撤出市場與Bolt接手市場是兩份不同範圍的清單，不能混為一談。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得TechCrunch報導正文，包含交易雙方確認及地方官員、公開文件的報導內容；未另取得交易文件或各城市許可文件。來源未提供完整收購市場清單。"
+    },
+    {
+      "id": "2026-12-03-midday:event-15",
+      "original_id": "event-15",
+      "category": "finance",
+      "is_headline": false,
+      "title_zh": "Manifest收購紐約移民法律事務所，推進直接提供法律服務",
+      "lede_zh": "法律人工智慧新創Manifest宣布收購紐約移民法律事務所DiRaimondo & Schroeder。這家成立14年的事務所將納入Manifest的法律服務體系，是Manifest從法律科技供應商走向直接提供法律服務的布局之一。\n\n事務所員工將加入Manifest旗下的Manifest Law。該法律服務部門使用Manifest OS的技術，自動化處理行政工作。\n\nTechCrunch引述一名未具名消息來源指出，收購價約為500萬美元，主要以股權支付。Manifest另稱，DiRaimondo & Schroeder創辦合夥人曾考慮一家私募股權業者提出的八位數美元報價，最後選擇接受Manifest較低的出價。\n\nManifest並稱，此案可能是美國首宗以AI原生法律事務所為主體的整併交易。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+        "published_at": "2026-12-03T01:44:59+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這筆交易的觀察重點，是法律AI業者從銷售工具跨向承接法律服務團隊。現有資料尚不足以判斷整合後的服務品質、成本效益，或此類收購能否形成更廣泛趨勢。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "僅取得TechCrunch報導節錄，並非全文，亦未取得交易文件。約500萬美元的價格來自報導中的未具名消息來源；其他報價及可能為美國首例的說法均出自Manifest，未獲獨立核實。"
+    },
+    {
+      "id": "2026-12-03-midday:event-16",
+      "original_id": "event-16",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "Motional拉斯維加斯全無人計程車上線，透過Uber媒合乘客",
+      "lede_zh": "Motional於12月2日在拉斯維加斯推出全無人駕駛計程車服務，乘客可透過Uber叫車。這批搭載Motional自駕系統的Hyundai Ioniq 5，今年3月已加入Uber平台，但當時駕駛座仍有人員；此次上線的主要變化，是轉為駕駛座無人的營運模式。\n\n在服務範圍內，選用UberX、Uber Comfort、Uber Electric或Uber Comfort Electric的乘客，可能獲配Motional車輛，不須額外付費。乘客可以接受無人車，也能改選真人駕駛；偏好搭乘無人車者，可在Uber應用程式的乘車偏好設定中選擇加入，提高媒合機會，而非保證每次都能叫到。\n\n車輛抵達後，乘客可用Uber應用程式解鎖、開啟後車廂並啟動行程。車內觸控螢幕提供路線資訊、音樂與車廂溫度控制；需要協助時，也能透過應用程式或車內螢幕聯絡真人支援。\n\n服務初期涵蓋拉斯維加斯大道、市中心區及Town Square購物中心的指定接送點，目前不前往機場。車隊將從小規模起步，再逐步擴大車輛數量與服務區域。Zoox先前也已接入Uber，使拉斯維加斯成為美國首座能透過Uber使用兩家全無人駕駛合作業者服務的城市。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+        "published_at": "2026-12-02T13:00:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "此次進展不只是新增叫車選項，而是既有服務從有人坐在駕駛座轉向全無人營運。對乘客而言，能否實際使用仍取決於服務區域與媒合結果，不能把上線等同於全市隨叫隨到。",
+      "supporting_sources": [
+        {
+          "source_name": "Ars Technica",
+          "source_title": "You can now hail a robotaxi through Uber in Las Vegas",
+          "source_url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/"
+        }
+      ],
+      "source_evidence_note_zh": "已取得TechCrunch AI報導全文及Ars Technica報導節錄；Ars Technica內容不代表已取得全文。兩者可交叉確認上線事件、車型與Uber媒合方式，操作細節及服務範圍主要依TechCrunch AI全文整理。"
+    },
+    {
+      "id": "2026-12-03-midday:event-17",
+      "original_id": "event-17",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "Waymo青少年帳號新增六座美國城市，須連結家長或監護人",
+      "lede_zh": "Waymo於12月2日宣布，將青少年無人計程車服務擴展至美國另外六座城市。13至17歲使用者只要將帳號連結至家長或監護人帳號，即可在達拉斯、休士頓、邁阿密、奧蘭多、聖安東尼奧及坦帕的服務區域內叫車。\n\n依Waymo的使用規範，青少年帳號必須先完成與家長或監護人的連結，啟用後才能使用服務，也可邀朋友同行。公司先前向TechCrunch表示，每名青少年帳號持有人最多可攜帶三名13至17歲同行乘客，但未說明如何驗證這些年齡。帳號連結要求與同行者年齡查核，是兩項不同的使用條件，現有資訊尚未交代後者的執行方式。\n\n這項服務並非首次推出。Waymo在2025年夏季先於鳳凰城開放青少年帳號，今年9月再擴展至納許維爾。此次增加六座城市，也延續公司擴張服務市場的步調：2024年5月，Waymo每週提供約5萬趟付費行程；公司今年稍早公布的數字已超過50萬趟，同一段期間營運市場增至15個。這些是整體服務數據，並非青少年帳號的使用量。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+        "published_at": "2026-12-02T21:41:32+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "服務擴張讓更多未成年人能使用無人計程車，但家長仍須分清帳號管理規則與年齡驗證機制；已公布前者，不等於後者的操作細節也已透明。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得TechCrunch報導全文，本則為單一媒體來源整理；帳號規範與公司營運數據依該報導所載資訊，未另取得Waymo規範原文。"
+    },
+    {
+      "id": "2026-12-03-midday:event-18",
+      "original_id": "event-18",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "OpenAI與SpaceX達成新協議，撤回原Cursor模型存取中止安排",
+      "lede_zh": "OpenAI與SpaceX達成新協議，原名Cursor的AI程式開發產品Grok Build將繼續使用OpenAI模型。OpenAI於12月2日宣布改變先前決定，撤回中止模型存取的安排；相關存取此前並未實際切斷。\n\n這項安排歷經兩次變化。OpenAI在8月表示，由於SpaceX收購Cursor，將從11月12日起停止向該產品提供模型存取。到了原訂期限，OpenAI先宣布延後，如今再以新協議取代原本的中止計畫。因此，這次是確認服務持續可用，而不是中斷後恢復。\n\nOpenAI表示，新協議也將讓更多開發者與企業取得Astra模型的使用權，並對模型及其輸出的使用方式加入更強的保護。公司同時提到，已改善自身防護措施並持續投入資源；這些保護成效仍屬OpenAI的說明，現有報導未提供獨立驗證結果。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "published_at": "2026-12-03T02:10:36+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "對使用Grok Build的開發者而言，直接影響是OpenAI模型選項得以保留。供應關係已改變，但不能據此推定雙方更廣泛的商業動機或合作範圍。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得TechCrunch報導全文，本則為單一媒體來源整理；協議內容依報導所載OpenAI聲明，未另取得協議原文或獨立驗證資料。"
+    },
+    {
+      "id": "2026-12-03-midday:event-19",
+      "original_id": "event-19",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "OpenAI擴大Dots開放範圍，Plus用戶與歐洲消費者納入服務",
+      "lede_zh": "OpenAI於12月2日宣布，將人工智慧代理Dots擴大提供給ChatGPT Plus訂戶，並向歐洲經濟區、英國與瑞士的消費者開放。這次更新也加入任務監看與登入功能，但付款、傳訊等能力仍有地區或訂閱方案限制，專屬電子郵件地址與即時會議協助則尚未推出。\n\nDots透過自己的雲端虛擬電腦執行任務，並利用先前與ChatGPT、Codex對話的脈絡掌握使用者偏好。依OpenAI介紹，它可串接超過一萬個外掛與多種服務，處理訂位、採買及草擬郵件，也能持續追蹤網頁或帳戶變化，例如價格下降、行程異動與客戶回饋，而不只是回應單次提問。\n\n新增的活動檢視讓使用者查看進行中的工作，並在需要時停止任務。取得授權後，雲端瀏覽器可使用ChatGPT密碼管理工具或1Password內的登入資料；不過，現階段1Password支援範圍是1Password.com的個人帳戶，尚不涵蓋1Password.eu。OpenAI也推出Dots隱私中心。\n\n服務開放不代表所有功能同步到位。ChatGPT Wallet目前僅供美國Plus與Pro用戶使用；透過iMessage或RCS傳訊，仍限美國、加拿大與墨西哥的部分Pro帳戶。OpenAI預告，Dots未來將有自己的電子郵件地址，可處理轉寄郵件、協調行程並參與會議，但這些仍屬已宣布、尚未推出的能力。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+        "published_at": "2026-12-02T14:35:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "Dots將操作重心從單次問答延伸到持續追蹤與代辦任務。對使用者而言，除了能否取得服務，也須分別確認帳戶授權、任務停止方式，以及所在地可用的付款與傳訊功能。",
+      "supporting_sources": [
+        {
+          "source_name": "The Decoder",
+          "source_title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+          "source_url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/"
+        }
+      ],
+      "source_evidence_note_zh": "已取得TechCrunch AI報導全文及The Decoder報導節錄；The Decoder內容不代表已取得全文。未取得OpenAI原始公告，功能與開放範圍依上述報導整理。"
+    },
+    {
+      "id": "2026-12-03-midday:event-20",
+      "original_id": "event-20",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "Google推出Gemini 4 Live系列，縮短語音回應與即時翻譯等待時間",
+      "lede_zh": "Google於12月2日推出Gemini 4 Live與Gemini 4 Live Translate，更新語音互動及即時翻譯模型。兩款模型將陸續導入Gemini、Google Translate等服務；除了加快回應，也加入畫面變化時主動發話的能力。\n\n依Google公布的數據，Gemini 4 Live可在0.39秒內給出簡短的首次回應，速度較Gemini 3.8 Live快逾三倍。這個數字指的是開始回應的等待時間，並非整項任務完成時間：當請求需要較多運算或呼叫多個工具時，模型會先回應確認，再於背景繼續處理。開發者也可動態調整推理程度。\n\nGemini 4 Live Translate支援超過70種語言。Google表示，翻譯啟動等待時間由前代的3.2秒降至1.83秒，並宣稱翻譯準確度有所提升。公司以12組語言配對、共1,500段語音進行自動化測試，主張新版在翻譯品質與低延遲的組合上表現領先；這些比較屬Google自行公布的測試結果。\n\n在視覺互動方面，Gemini 4 Live可在攝影機或螢幕畫面改變時主動發話。Aira正測試以此提醒盲人與低視能使用者注意畫面中的新細節。服務部署則分階段進行：Gemini應用程式已開始提供新版，Search Live預計未來數週跟進；翻譯模型正向全球Android與iOS版Google Translate推出，符合資格的Google AI訂戶也可在Google Meet使用。兩款模型預定12月10日登上Google的AI眼鏡，其中即時翻譯將先在美國與南韓開放。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+        "published_at": "2026-12-02T19:21:36+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "首次回應變快與完整任務完成得更快是不同指標。這次更新值得觀察的，不只是等待秒數，也包括主動視覺提示在實際情境中的可用性，以及翻譯速度與準確度能否兼顧。",
+      "supporting_sources": [
+        {
+          "source_name": "The Decoder",
+          "source_title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+          "source_url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
+        }
+      ],
+      "source_evidence_note_zh": "已取得Ars Technica與The Decoder報導節錄，均非全文。未取得Google原始公告或測試資料；效能數據與公司測試結論均保留Google歸屬，未進行實測。"
+    },
+    {
+      "id": "2026-12-03-midday:event-21",
+      "original_id": "event-21",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "Meta隨身AI裝置Muse Charm在美開賣，售價299美元",
+      "lede_zh": "Meta將Muse人工智慧代理帶入隨身硬體，售價299美元的Muse Charm已於12月1日在美國開始銷售。消費者可直接透過Muse下單，Meta自營門市則預定12月3日開賣。目前裝置銷售限於美國，歐盟尚未開放購買。\n\nMuse Charm為掌上型裝置，配備約2吋OLED螢幕、兩顆攝影機、麥克風、喇叭與指紋感測器，可透過指紋解鎖並啟動Muse。Meta表示，電池續航最長可達24小時，裝置具IP54防塵防潑水等級；售價包含12個月的美國Verizon 5G行動網路服務。\n\n產品以能在背景自主執行任務的Muse為核心。Bloomberg的評測指出，裝置可處理訂餐、網購、預約剪髮、將對話整理成筆記，以及透過語音指令發布Instagram限時動態。不過，該評測也發現，網路訊號不佳時回應緩慢，且裝置尚不支援電話、視訊通話與智慧型手機通知，傳送WhatsApp訊息給聯絡人的功能也還不能使用。\n\n使用成本與硬體差異同樣受到檢視。Bloomberg指出，免費使用額度限制了持續操作，重度使用者需要付費訂閱；評測者Mark Gurman並認為，相較於手機或Apple Watch上的Muse應用程式，這款裝置增加的功能有限。Muse代理服務已於11月24日在英國推出，但Meta尚未公布歐盟上線日期。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+        "published_at": "2026-12-02T12:43:38+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "Muse Charm把背景代理服務變成獨立硬體，但購買判斷仍須區分裝置本身新增的便利、既有應用程式已能完成的工作，以及持續使用所需的訂閱成本。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "僅取得The Decoder報導節錄，未取得全文、Meta原始產品資料或Bloomberg評測原文。文中Bloomberg的使用結果與評論，均來自The Decoder所載內容，並非本次實測。"
+    },
+    {
+      "id": "2026-12-03-midday:event-22",
+      "original_id": "event-22",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "AWS與Anthropic推出Claude企業自有機房部署方案",
+      "lede_zh": "AWS與Anthropic在re:Invent大會宣布，企業客戶將首次能在自有資料中心執行Claude。新方案透過AWS的AI Factories與AI管理服務Bedrock提供，讓企業在自有機房環境中使用這款模型。\n\nAI Factories提供由AWS全權管理的AI系統與配套基礎設施，包括Trainium晶片或輝達GPU，以及網路、儲存、資料庫等服務。客戶負責提供電力與資料中心空間，其餘由Amazon提供及管理；處理敏感資料的組織因此可使用AWS服務，而不必與其他客戶共用實體基礎設施。\n\n雙方也宣布Claude Managed Agents for Amazon Bedrock，讓企業能在自己的AWS基礎設施內執行Claude代理。這些系統採用Nitro v7硬體；依業者說法，其工作負載隔離設計可使模型供應商與AWS都無法存取企業的提示、輸出及上傳檔案，也無法將這些資料用於訓練模型或開發競爭產品。\n\nAmazon表示，Nitro v7是Anthropic同意首次開放Claude在企業自有機房部署的原因之一。不過，上述資料保護效果屬業者對系統設計的說明，並非獨立安全驗證的結論。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "published_at": "2026-12-02T14:00:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依TechCrunch AI已取得的報導節錄撰寫，未取得全文或其他獨立來源；Nitro v7的隔離與資料保護效果保留為業者說法。"
+    },
+    {
+      "id": "2026-12-03-midday:event-23",
+      "original_id": "event-23",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "AWS發表Trainium3SR與Ergo模型，計畫2028年底前增部署200萬顆輝達GPU",
+      "lede_zh": "AWS在拉斯維加斯舉行的re:Invent 2026大會發表Trainium3SR晶片組合與開放權重模型Amazon Ergo，同時宣布計畫在2028年底前再部署200萬顆輝達GPU。這批GPU仍屬未來部署計畫，並非已完成建置。\n\nTrainium3SR結合既有Trainium3與客製化SRAM晶片，兩者透過高速網路連接，並由同一套軟體開發工具管理。Trainium3負責處理完整輸入提示的預填階段，SRAM晶片則負責逐一產生詞元的解碼階段。AWS表示，較快的記憶體有助加速解碼時反覆讀取模型權重的步驟。\n\nErgo具備1.1兆個參數，主打程式撰寫與複雜商業任務，新硬體也針對這款模型調整。Amazon宣稱，Ergo在Trainium3上的生成速度超過每秒400個詞元；搭配Trainium3SR後，預期最高可達每秒2,200個詞元。後者是預期表現，系統初期以Ergo Turbo名義提供有限預覽，並預計未來數月增加容量。\n\n在擴大自研晶片布局之際，AWS仍持續增加輝達硬體。執行長Matt Garman表示，需求依然強勁，但未說明新增200萬顆GPU將採用哪一代晶片。同場雖也推出採用輝達Vera Rubin架構的新執行個體與AWS UltraServers，仍不能據此認定整批新增GPU的規格。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+        "published_at": "2026-12-02T12:41:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "自研晶片與擴大輝達部署是並行布局，而非單純的替代關係。評估這次公告時，也應區分業者宣稱的既有表現、下一階段的效能預期，以及尚待完成的部署計畫。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依The Decoder已取得的報導節錄撰寫，未取得全文或獨立效能測試；生成速度、預期效能與部署計畫均依報導中的Amazon說法呈現。"
+    },
+    {
+      "id": "2026-12-03-midday:event-24",
+      "original_id": "event-24",
+      "category": "finance",
+      "is_headline": false,
+      "title_zh": "Twitch執行長Dan Clancy宣布將卸任，接班人到位前續留",
+      "lede_zh": "Twitch執行長Dan Clancy宣布將卸任，但在公司找到接班人之前，仍會繼續擔任執行長。他在部落格文章中說明離任決定，表示這份工作占用了大量時間與心力，希望轉而投入其他興趣，包括探索科技對社會及人際連結的影響。\n\nClancy於2019年加入Twitch，曾任公司總裁，並在2023年接替共同創辦人Emmett Shear出任執行長。他接掌公司時，Twitch正面臨財務困難；上任初期，公司裁撤數百名員工，一年後又進行另一波大規模裁員。\n\n對於任內成果，Clancy表示，當初接任是為了讓Twitch走上能長期持續經營的道路，他對過去近四年的進展感到滿意，也認為公司如今已與他剛上任時大不相同。他並表達對Twitch前景與團隊的信心。\n\nClancy表示，卸任不代表離開Twitch社群。他希望有更多時間親自直播，實現過去未能付諸行動的節目構想，也以實況主身分與熟悉的社群互動。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+        "published_at": "2026-12-02T18:35:45+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "這次交接值得關注的不只是接班人選，也包括Twitch經歷財務困難與裁員後的經營方向。Clancy對任內進展的肯定屬於個人評價，不能直接視為財務改善的證明。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得TechCrunch報導正文；Clancy的離任原因、營運評價與未來規畫，依該文轉述其部落格聲明整理，未另行取得聲明原文。"
     }
   ],
   "breaking_news": [],
   "meta": {
-    "generated_at": "2026-12-03T07:23:04.725172+08:00",
-    "total_articles": 27,
+    "generated_at": "2026-12-03T11:21:50.924443+08:00",
+    "total_articles": 24,
     "schema_version": "2.0",
-    "edition": "morning",
+    "edition": "midday",
     "model": "gpt-6.1-sol",
     "source_mode": "publisher-articles",
     "reading_time_estimated": true
   },
-  "window_start": "2026-12-02T19:00:00+08:00",
-  "window_end": "2026-12-03T07:00:00+08:00",
+  "window_start": "2026-12-02T11:00:00+08:00",
+  "window_end": "2026-12-03T11:00:00+08:00",
   "publication": {
-    "published_at": "2026-12-03T08:00:19.656194+08:00",
-    "issue_sha256": "7f720338d260cb825173b1d83cc65de1e0474de924b45b54aac3b2ea8d12d184",
-    "identity": "2026-12-03-morning",
+    "published_at": "2026-12-03T12:00:19.878504+08:00",
+    "identity": "2026-12-03-midday",
+    "issue_sha256": "e3f9ecbf89be2e568a28f2f186303216dbfc4ad45a6e2c69ecc1179744d6ffa0",
     "legacy_archive_untouched": true
   }
 }
