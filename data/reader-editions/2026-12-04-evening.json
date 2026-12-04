@@ -1,0 +1,253 @@
+{
+  "schema_version": 2,
+  "issue_number": "2026-12-04-evening",
+  "issue_label_zh": "2026-12-04 科技晚報",
+  "date": "2026-12-04",
+  "edition": "evening",
+  "edition_label_zh": "科技晚報",
+  "date_display_zh": "2026年12月4日·星期五·科技晚報",
+  "weather_locations": [],
+  "tagline_zh": "由 AI 為你策展，掌握科技與時事",
+  "categories": [
+    {
+      "id": "ai-ml",
+      "name_zh": "一手模型消息"
+    },
+    {
+      "id": "tech-product",
+      "name_zh": "產品發布／平台戰爭"
+    },
+    {
+      "id": "vc-business",
+      "name_zh": "產業深度／商業應用"
+    },
+    {
+      "id": "security",
+      "name_zh": "技術風險"
+    },
+    {
+      "id": "taiwan",
+      "name_zh": "中文科技"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-04-evening:event-01",
+      "original_id": "event-01",
+      "category": "ai-ml",
+      "is_headline": true,
+      "title_zh": "Qwen發布開放權重模型Qwen4-35B-A3B，支援長任務與本機部署",
+      "lede_zh": "Qwen發布開放權重模型Qwen4-35B-A3B，主打較長的代理任務，並具備影像處理能力。模型與旗艦Qwen4-Max採用相同架構，總參數量為350億，每次僅啟用其中30億參數；使用者可分級調整推理強度，也能完全關閉推理。\n\nQwen表示，新模型可處理最多100萬個詞元的輸入，記憶體需求較低，並能以較少的中間步驟完成任務，應用例子包括前端、3D與遊戲開發。這些長上下文與資源需求表現屬於Qwen的說法。\n\n第三方評測方面，Artificial Analysis給予Qwen4-35B-A3B的智慧指數分數為25分；其評測所列每項任務成本為0.55美元，低於Qwen3.8-27B的3.53美元。這是該機構評測下的結果，不能直接視為所有實際使用情境的成本。\n\n模型權重以Apache 2.0授權釋出，可透過Ollama、vLLM與SGLang在本機執行，也提供Qwen Cloud的API，讓開發者可在自行部署與雲端存取之間選擇。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+        "published_at": "2026-12-04T10:17:36+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依The Decoder已取得的報導節錄撰寫，未取得全文。模型能力與記憶體需求保留Qwen歸屬，分數與任務成本保留Artificial Analysis歸屬；所附資料不構成獨立實測。"
+    },
+    {
+      "id": "2026-12-04-evening:event-05",
+      "original_id": "event-05",
+      "category": "tech-product",
+      "is_headline": false,
+      "title_zh": "NVIDIA說明五類AI網路分工，涵蓋GPU互連、跨資料中心與推論儲存",
+      "lede_zh": "NVIDIA在GTC Washington, D.C.說明五類人工智慧運算網路的分工，將GPU互連、叢集擴充、跨資料中心運算、推論資料儲存及前端流量納入同一套架構。公司網路業務資深副總裁Gilad Shainer表示，目標是透過共同設計的網路，讓多組伺服器與運算元件作為單一運算系統運作。\n\n在GPU互連層，Scale-up使用NVLink，目前連結72顆GPU，未來規劃擴充至超過1,000顆。Scale-out則透過Spectrum-X乙太網路及InfiniBand，將多組運算單元連成數十萬顆GPU規模的叢集；Scale-across採用Spectrum-XGS，讓相隔較遠的資料中心執行同一項工作負載。\n\n另兩類網路著重資料與服務之間的連結：Context scale以BlueField DPU建立推論資料的新儲存層；Scale-in則取代傳統前端網路，處理代理、模型與儲存之間的安全流量。這些分工呈現NVIDIA不只連結GPU，也將推論儲存及跨站運作納入網路設計的方向。\n\nShainer另表示，公司正推進多平面網路拓樸，目標是在擴大規模時減少交換器數量，並計畫於3月的Optical Fiber Communication會議展示新光學模組。超過1,000顆GPU的互連規模與光學模組展示仍屬規劃，不能視為已完成部署。",
+      "bullets_zh": [],
+      "source": {
+        "name": "NVIDIA",
+        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+        "published_at": "2026-12-03T23:53:06+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "這套分工顯示，評估AI基礎設施不能只看GPU數量，也須區分單一運算單元、叢集、跨資料中心與儲存層的連結需求；公司的擴充藍圖仍須與實際部署成果分開看待。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得NVIDIA官方文章全文。本則架構、現行連結規模與後續規劃均依公司說明整理，未取得獨立部署驗證或測試資料。"
+    },
+    {
+      "id": "2026-12-04-evening:event-09",
+      "original_id": "event-09",
+      "category": "tech-product",
+      "is_headline": false,
+      "title_zh": "Sony美國商店PS5新品缺貨，部分認證整新品改採預購",
+      "lede_zh": "Sony美國商店的PlayStation 5系列出現供貨吃緊。Engadget報導當時，PlayStation 5與PlayStation 5 Pro新品頁面顯示無法購買，仍提供購買選項的兩個認證整新品項，也都標示為預購，預計12月18日出貨。\n\n這次預購並非針對尚未上市的新硬體，而是已推出多年的主機整新品。對當時透過Sony美國商店購機的消費者而言，認證整新品也不是可立即出貨的替代選項；上述狀態僅反映報導當時的該商店，不能推及其他通路或全球庫存。\n\nEngadget分析，記憶體與其他零組件成本上升，加上《Grand Theft Auto VI》上市帶來的換機誘因，共同影響今年的主機市場。不過，已取得資料未提供各項因素對此次缺貨的量化影響，不能據此判定單一原因。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2335689/sony-will-now-let-you-pre-order-a-refurbished-playstation-5/",
+        "published_at": "2026-12-03T23:54:54+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "取得Engadget報導正文節錄，非完整全文；未直接取得或查驗Sony商店頁面。庫存與預計出貨日期均為報導當時資訊，零組件及遊戲上市的影響屬該媒體分析。"
+    },
+    {
+      "id": "2026-12-04-evening:event-02",
+      "original_id": "event-02",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "Baseten完成30億美元G輪募資，兩批交易估值最高300億美元",
+      "lede_zh": "人工智慧推論基礎設施新創Baseten完成30億美元G輪募資，分成兩批交易，估值分別為260億與300億美元，由Sands Capital與Altimeter Capital領投。此次募資並非全數採用同一估值。\n\n距離上一輪募資僅約半年，Baseten再度取得大筆資金。今年6月，公司曾分兩批募得合計15億美元，當時估值分別為110億與130億美元。Baseten表示，其營收年化規模已增至原先的三倍；這是公司自述的營運指標，並非已實現的全年營收數字。\n\nBaseten的業務聚焦模型上線後持續運作所需的推論基礎設施，提供企業管理多種AI模型的工具，涵蓋前沿模型與開放權重模型。產品包括AI閘道、安全護欄及代理沙箱，協助企業管理模型與代理的使用。\n\n公司也透過Loops產品延伸至模型訓練，讓企業利用自有資料，對開放權重模型進行後訓練與反覆改進。Baseten列出的客戶包括Canva、Cognition、Coinbase、Datadog與HubSpot；本輪其他投資者則包括CapitalG、General Atlantic、Greylock與Nvidia等。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+        "published_at": "2026-12-03T23:49:46+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依TechCrunch已取得的報導正文撰寫。營收年化規模成長與客戶名單為Baseten自述，並非本刊獨立查核結果。"
+    },
+    {
+      "id": "2026-12-04-evening:event-06",
+      "original_id": "event-06",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "NVIDIA以DSX串接電力與運算調度，提出資料中心配合電網降載方案",
+      "lede_zh": "NVIDIA在GTC Washington, D.C.另一場說明中，提出以DSX連結能源管理系統與運算工作負載控制，讓資料中心依電網狀況暫時放慢或暫停可延後的工作。公司主張，資料中心不必只有全開或關閉兩種狀態，也能在供電吃緊時降低需求，電力充裕時再增加運算。\n\nNVIDIA主管Warren Barkley以夏季傍晚的用電高峰為例，說明資料中心可放慢部分推論工作，將訓練移至深夜，並由現場電池與發電設備協助銜接。他估計，若資料中心每年僅有0.5%的時間、約44小時配合降載，美國電網可能釋出約100 GW容量；這是公司提出的估算，並非已實現的節電成果。\n\n公司也提出位於加州Santa Clara的Eos資料中心案例：依NVIDIA說法，該中心展示依要求降低用電需求的能力後，Silicon Valley Power透過FLIP計畫提出將其供電容量提高約25%，由約9 MW增至11 MW。Barkley表示，當地原有1,000顆GPU因電力不足而閒置，增加供電將能讓這些設備投入運作；報導未將這項增供描述為已完成。\n\n在系統整合方面，NVIDIA表示正與GE Vernova、Hitachi Energy等能源業者合作，其中GE Vernova已完成模擬測試，展示能源系統與DSX交換訊號、依電網狀況調整用電的能力。公司另介紹DSX MaxLPS，可隨工作負載變化在機櫃間調配電力、平滑尖峰；實際生產力與能源效益仍須和模擬測試、個別案例分開判讀。",
+      "bullets_zh": [],
+      "source": {
+        "name": "NVIDIA",
+        "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+        "published_at": "2026-12-03T23:41:53+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "此方案把AI工作排程與可用電力直接連動，評估重點不只是總用電量，也包括哪些工作能延後，以及降載是否影響服務。取得更多供電容量，與降低整體耗電並不是同一件事。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得NVIDIA官方文章全文。電網容量估算、Eos案例、合作進度及效益說法均來自公司，未取得電力業者原始文件或獨立驗證；GE Vernova相關成果明確為模擬測試。"
+    },
+    {
+      "id": "2026-12-04-evening:event-07",
+      "original_id": "event-07",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "黃仁勳赴參院說明晶片轉運爭議，議員追問下游客戶查核",
+      "lede_zh": "Nvidia執行長黃仁勳在美國參議院聽證會上，面對人工智慧晶片是否經第三國中介、走私或遠端運算安排流向中國的質詢。議員追問公司掌握資訊的時間，以及對下游客戶的查核是否充分；參議員Elizabeth Warren會後更指控他在宣誓作證時說謊，表示將與委員會成員討論移送司法部追訴，但是否獲委員會支持仍不明朗。\n\n黃仁勳承認存在晶片走私至中國的情況，但否認Nvidia明知客戶會轉運晶片仍予以銷售。他表示，晶片供應體系複雜，難以追蹤最終使用者；公司先前對Megaspeed的調查未能證實轉運，仍持續調查近期涉及該公司及關係企業的報導。他也堅稱，自己先前否認轉運問題時，相信所說屬實。\n\nMegaspeed於2025年6月被列入Nvidia禁售名單。黃仁勳說，公司察覺對方不願讓人查看部分裝有電腦的箱子，法務主管得知後便停止出貨；但他未能說明是否、何時向美國商務部通報。黃仁勳並表示將強化管控，包括增設合規與情報職務、董事會監督委員會，以及運用Fleet Intelligence技術追蹤晶片。\n\n問責也涉及黃仁勳過去的安全許可。Engadget報導，他曾持有Q等級安全許可，目前已不再有效；黃仁勳向議員表示，取得許可是為了進入特定國家實驗室。相關資訊不能直接證明晶片轉運或機密外洩，Warren的說法也仍是議員指控，並非司法認定。\n\n後續監督將延伸至出口管制主管機關。參院委員會已授權，若商務部長Howard Lutnick未自行於12月17日出席，便可發出傳票。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "published_at": "2026-12-04T00:35:52+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這場爭議的產業焦點，是晶片供應商如何查核下游客戶、掌握最終用途，並讓對外說法與合規紀錄相互對照；不能以議員的指控取代調查結論。",
+      "supporting_sources": [
+        {
+          "source_name": "TechCrunch AI",
+          "source_title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+          "source_url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+        },
+        {
+          "source_name": "Engadget",
+          "source_title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+          "source_url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/"
+        }
+      ],
+      "source_evidence_note_zh": "取得TechCrunch AI兩篇報導及Engadget一篇報導的正文節錄，均非完整全文。未取得聽證會完整紀錄、出口許可申請文件或安全許可官方資料；安全許可資訊依Engadget報導，未另行核實。"
+    },
+    {
+      "id": "2026-12-04-evening:event-08",
+      "original_id": "event-08",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "T. Rowe Price募得約8.8億美元，設後期私人投資專屬基金",
+      "lede_zh": "T. Rowe Price宣布，Private Opportunities Fund已完成約8.8億美元募資，資金來自全球客戶。公司表示，這是旗下首個專門投入後期私人投資的基金，將聚焦較成熟、距離上市或出售約二至四年的企業。\n\n報導列出的主要持股包括Anthropic、Databricks、Revolut與太空製造公司K2 Space。T. Rowe Price表示，基金將維持集中投資策略。上述名稱只是主要持股的部分清單，尚不足以判定完整產業配置，也不能據此將基金定位為專投人工智慧。\n\n這次募資是設立專屬投資工具，並非T. Rowe Price首次投入未上市企業。報導指出，公司自2007年起直接投資私人企業，累計投入282億美元、涵蓋321家公司。目前由David DiPietro主管私募股權業務，並與Emma Norchet、Chris Graff共同參與新基金的投資委員會。\n\n基金所設定的二至四年，是公司挑選投資標的的目標階段，不代表持股企業已確定上市或出售時程。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+        "published_at": "2026-12-04T00:38:56+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得TechCrunch報導正文。基金規模、策略與持股資訊依該報導，未取得基金官方文件或完整持股明細。"
+    },
+    {
+      "id": "2026-12-04-evening:event-04",
+      "original_id": "event-04",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "DoorDash稱遭AI工具輔助入侵，用戶電話、電子郵件與住址外洩",
+      "lede_zh": "DoorDash表示，攻擊者利用人工智慧工具取得用戶資料，遭存取的資訊包括電話號碼、電子郵件與住址。公司在11月發現未經授權的存取後，已阻斷連線、啟動調查並修補受影響系統，但未公布受影響帳號數。\n\n依DoorDash說法，資料遭竊期間為10月22日至11月25日；政府核發的身分證明、銀行帳戶、信用卡及密碼相關資料未遭存取。公司表示已聯繫所有受影響用戶，但目前提供的資訊仍不足以判定事件規模，也未具體說明攻擊者如何運用AI工具取得存取權限。\n\nDoorDash稱，目前沒有證據顯示外洩資訊已被用於傷害受影響者，但仍提醒用戶留意網路釣魚與可疑活動。公司並表示，原本已使用AI尋找及修補漏洞，接下來將擴大這項工作，並把此次事件的經驗納入防禦措施。上述資料範圍、處置進度與尚無受害證據的說法，均來自公司說明。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+        "published_at": "2026-12-04T09:20:18+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這起事件的可確認重點是個資暴露與後續釣魚風險。AI在入侵中的具體作用仍不清楚，不宜據此推論攻擊已全面自動化，或密碼防護技術已遭突破。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依已取得的Engadget報導節錄撰寫，未取得報導全文或DoorDash公告原文；事件細節與處置情況為報導所載的公司說法，未經獨立驗證。"
+    },
+    {
+      "id": "2026-12-04-evening:event-03",
+      "original_id": "event-03",
+      "category": "taiwan",
+      "is_headline": false,
+      "title_zh": "台積電赴日投資2820億日圓獲准，與Sony合資布局影像感測器",
+      "lede_zh": "經濟部投資審議會12月4日核准台積電以2820億日圓、約合18.8億美元，與Sony在日本合資設立公司，從事影像感測器研發與製造等業務。此次進展為對外投資案獲准，並非工廠已開始生產。\n\n依台積電今年8月公布的規劃，雙方將在日本熊本縣合志市成立合資公司，由Sony擔任單一控制股東，並計畫以索尼集團合併子公司的形式營運。這項安排交代了雙方合作的控制架構，台積電此次投資則取得台灣主管機關核准。\n\n合資公司原規劃於2029年量產智慧手機影像感測器。這仍是先前公布的量產目標，不能將投資核准視為量產時程已落實。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社財經",
+        "url": "https://www.cna.com.tw/news/afe/202612040198.aspx",
+        "published_at": "2026-12-04T16:58:00+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依中央社已取得的報導節錄撰寫，未取得全文。合資架構與2029年量產目標，為該報導所載台積電今年8月公布的規劃。"
+    }
+  ],
+  "breaking_news": [],
+  "meta": {
+    "generated_at": "2026-12-04T19:09:09.713815+08:00",
+    "total_articles": 9,
+    "schema_version": "2.0",
+    "edition": "evening",
+    "model": "gpt-6.1-sol",
+    "source_mode": "publisher-articles",
+    "reading_time_estimated": true
+  },
+  "window_start": "2026-12-04T07:00:00+08:00",
+  "window_end": "2026-12-04T19:00:00+08:00",
+  "publication": {
+    "published_at": "2026-12-04T20:00:57.215843+08:00",
+    "issue_sha256": "a90e1d3ad5774a7f963456797b3bf36c299569d45bec32c91a3f420d70f31299",
+    "identity": "2026-12-04-evening",
+    "legacy_archive_untouched": true
+  }
+}
