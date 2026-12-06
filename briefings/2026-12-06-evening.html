@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <base href="/Daily-briefing/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="依可核對來源整理的繁體中文科技與時事新聞。">
+  <title>人工智慧數學證明主張與研究代理訓練方法 · 科技早晚報與時事焦點</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/styles.css?v=october-original">
+</head>
+<body>
+  <div id="app"></div>
+  <noscript><main><h1>人工智慧數學證明主張與研究代理訓練方法</h1><p>2026-12-06 科技晚報</p><article><h2>OpenAI稱模型提出光滑四維龐加萊猜想反證，仍待獨立審查</h2><p>OpenAI宣稱，其人工智慧模型提出了推翻光滑四維龐加萊猜想的證明。公司以六份日期標示為12月4日的文稿呈現論證，其中包括刊登於alphaXiv的預印本。不過，這項主張仍待獨立審查，目前不能視為已獲數學界確認的成果。
+
+原始龐加萊猜想可追溯至1904年，處理的是三維空間問題，Grigori Perelman已於2000年代初提出解答。OpenAI這次處理的則是廣義猜想最後尚未解決的情形，而非重新解決原始的三維問題。
+
+數學界目前的回應涉及論證方法與新意，尚非對整體結論的認可。數學家Paul Wedrich表示，團隊兩項論證中的一項似乎已透過證明輔助工具Lean完成驗證；史丹佛數學家Ciprian Manolescu則指出，這項工作部分建立在他的研究上，也包含一些新想法。單項論證據稱通過形式驗證，仍不能擴大解讀為整套反證已成立。</p><aside>編輯觀察：這項消息的重要性取決於論證能否經得起獨立檢查。判讀人工智慧參與數學研究的成果時，必須區分提出證明、部分形式驗證與整體結論獲確認三個層次。</aside><p><a href="https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/">The Decoder</a></p><ul></ul></article><article><h2>Ai2以模擬搜尋訓練DR Tulu 2，環境建置費17.52美元</h2><p>Ai2以本地模擬搜尋環境訓練40億參數的研究代理DR Tulu 2，嘗試減少訓練期間反覆呼叫商用搜尋服務的支出。依Ai2公布的比較結果，模型在10項研究測試中的9項，勝過團隊納入比較的其他開放研究代理；這是團隊公布的評測結果，並非獨立實測。
+
+訓練工具DR-Anything從文件集合與少量種子詞出發，由已訓練的研究代理搜尋可支持的事實，再產生難題、參考答案或評分標準。為避免環境只剩相關文件、讓任務過於容易，工具也會產生可能的查詢，從網路一次下載各查詢的前10筆結果，之後在本地進行訓練。
+
+Ai2表示，模擬環境建置費為17.52美元；若把同一批超過900萬次訓練查詢交由搜尋API處理，估計需4,548美元。兩者比較的是環境建置費與搜尋API費用，17.52美元並不代表模型的完整訓練成本。
+
+團隊也讓使用相同題目、分別在模擬環境與真實網路受訓的代理，都到真實網路接受測試。Ai2公布的三項基準平均分數分別為38.2與35.4，模擬訓練組較高。不過，DR Tulu 2的表現高度依賴搜尋：在10項測試中的9項，啟用搜尋時平均為48.8分，停用後降至7.9分，顯示這些成績不能直接視為模型不靠外部資料的答題能力。
+
+Ai2已在Hugging Face以Apache 2.0授權釋出DR Tulu 2，並公開程式碼、訓練環境與技術報告。模型卡建議，執行研究任務時使用具24 GB顯示記憶體的GPU。</p><aside>編輯觀察：這項研究把改善重點放在練習題、搜尋環境與訓練流程，而不只是增加模型參數。評估其實用價值時，仍須分開看待搜尋費用、完整訓練成本，以及模型對外部檢索的依賴。</aside><p><a href="https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/">The Decoder</a></p><ul></ul></article></main></noscript>
+  <div id="reader-overlay" class="reader-overlay"></div>
+  <script>window.EDITORIAL_REQUESTED_DATE="2026-12-06";window.EDITORIAL_REQUESTED_EDITION="evening";</script>
+  <script src="assets/app.js?v=92f7bd2f98e0"></script>
+  <script defer src="assets/software-updates.js?v=f6f40640924b"></script>
+
+  <!-- Analytics：GoatCounter（免費、隱私友善、無 cookie）
+       後台流量：https://daily-briefing.goatcounter.com
+       文章點開會另送事件（path = article/<id>）→ 看得到「哪幾則最多人讀」。 -->
+  <script data-goatcounter="https://daily-briefing.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
