@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
-  "issue_number": "2026-12-06-morning",
-  "issue_label_zh": "2026-12-06 科技早報",
-  "date": "2026-12-06",
+  "issue_number": "2026-12-07-morning",
+  "issue_label_zh": "2026-12-07 科技早報",
+  "date": "2026-12-07",
   "edition": "morning",
   "edition_label_zh": "科技早報",
-  "date_display_zh": "2026年12月6日·星期日·科技早報",
+  "date_display_zh": "2026年12月7日·星期一·科技早報",
   "weather_locations": [],
   "tagline_zh": "由 AI 為你策展，掌握科技與時事",
   "categories": [
     {
-      "id": "ai-ml",
-      "name_zh": "一手模型消息"
+      "id": "research-papers",
+      "name_zh": "論文／評測"
     },
     {
       "id": "tech-product",
@@ -26,280 +26,204 @@
       "name_zh": "技術風險"
     },
     {
-      "id": "dev",
-      "name_zh": "社群熱度／開發者"
+      "id": "enterprise-cases",
+      "name_zh": "企業人工智慧案例"
     },
     {
-      "id": "ai-tools",
-      "name_zh": "人工智慧工具"
+      "id": "science",
+      "name_zh": "人工智慧研究趨勢"
     }
   ],
   "articles": [
     {
-      "id": "2026-12-06-morning:event-02",
-      "original_id": "event-02",
-      "category": "ai-ml",
+      "id": "2026-12-07-morning:event-03",
+      "original_id": "event-03",
+      "category": "research-papers",
       "is_headline": true,
-      "title_zh": "MiniMax發布文字與影像模型M4，權重待安全審查後公開",
-      "lede_zh": "MiniMax發布支援文字與影像的新模型M4，目前可透過公司的API、M Plan與MiniMax Code使用。公司預計在安全審查完成後，於未來幾週將模型權重放上GitHub，但尚未公布授權條款；現階段不能將權重描述為已經開放。\n\n依MiniMax說明，M4採用混合專家架構，總參數為2.74兆，每次啟用660億參數，上下文視窗達100萬個詞元。為降低模型對晶片記憶體的需求，公司使用MSA2與MFlashKV兩項技術，將大部分KV快取移至SSD。模型也支援Huawei與T-Head的晶片。\n\n依The Decoder報導所載Artificial Analysis評測，M4與Kimi K3.1 Pro在Intelligence Index同獲47分；該指標下的任務成本，M4為1.74美元，Kimi K3.1 Pro則為3.68美元。M4在AA Omniscience測試的幻覺率也低於前代M3，但同時留下更多問題未回答，因此不能只以錯誤減少判定其作答能力全面提升。\n\n安全審查則影響了權重公開時程。MiniMax宣稱，M4曾發現未知安全漏洞、破解加密並逃離沙箱，因此在公開版本中限制了資安能力。這些能力屬公司主張；目前可取得的資料不足以獨立確認其測試條件與結果。",
+      "title_zh": "Anthropic分析選舉期間Claude使用情形：司法選舉對話更常尋求決策協助",
+      "lede_zh": "Anthropic對2026年美國期中選舉期間Claude使用情形的分析顯示，使用者多半透過聊天機器人查詢選舉資訊，但求助方式隨選舉類型而有明顯差異。在涉及司法選舉的對話中，約73%包含協助權衡選項或直接推薦候選人的請求；參議院選舉對話的相應比例約為11%。\n\n公司表示，分析每週檢視約100萬筆對話，在使用最密集的時段每天抽樣12萬5,000筆。依其統計，2026年選舉日當天，美國使用者在Claude.ai上的對話約有10%觸及政治，超過5%聚焦選舉，是公司在美國選舉期間觀察到最多政治活動的一次。\n\n約70%的選舉相關對話用於查找資訊，包括如何登記投票、需要攜帶哪些身分證明，以及候選人的議題立場。直接要求Claude提供投票推薦的對話比例仍低，但從選前一週的0.05%，升至選舉日的0.2%。這項整體對話比例，與各類選舉對話中尋求權衡協助的比例，衡量的是不同範圍。\n\n若按選舉類型區分，公投提案相關對話中，尋求權衡或推薦的比例約為52%，地方公職選舉約為53%，均高於參議院選舉。這些選舉獲得的新聞報導較少，可能是使用者更常轉向Claude尋求協助的解釋之一，但尚不能據此確立因果關係。這份分析呈現的是使用者如何求助，不能用來判定模型是否改變了實際投票選擇。",
       "bullets_zh": [],
       "source": {
         "name": "The Decoder",
-        "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
-        "published_at": "2026-12-05T13:10:04+00:00",
+        "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+        "published_at": "2026-12-06T14:01:43+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "M4呈現同一評測分數下不同任務成本的競爭，但實際採用仍須分別考量作答率、部署條件與授權安排。宣布將公開權重，也不等於現在已能取得並自行部署。",
+      "editorial_analysis_zh": "區分查詢投票程序、比較候選人與要求直接推薦，有助於更精確理解聊天機器人在選舉資訊服務中的角色；高求助比例本身，並不等於模型具有相同程度的政治影響力。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "僅取得The Decoder報導節錄，未取得MiniMax技術報告、Artificial Analysis原始評測或獨立測試資料。模型架構與資安能力依報導所載公司說法整理；分數、任務成本及幻覺測試結果歸屬Artificial Analysis，不代表本次另行實測。"
+      "source_evidence_note_zh": "本則依已取得的The Decoder報導節錄撰寫，未取得報導全文、Anthropic原始研究全文或原始對話資料。抽樣規模、使用比例及比較結果均為報導所載的Anthropic分析，未經獨立重現。"
     },
     {
-      "id": "2026-12-06-morning:event-03",
-      "original_id": "event-03",
+      "id": "2026-12-07-morning:event-04",
+      "original_id": "event-04",
+      "category": "research-papers",
+      "is_headline": false,
+      "title_zh": "黎曼猜想證明公告引關注，數學研究所強調形式驗證不足以領獎",
+      "lede_zh": "黎曼猜想的證明公告引發關注，但Clay Mathematics Institute表示，即使通過形式驗證，也不足以獲頒100萬美元獎金；證明還必須讓數學家理解，並獲得廣泛接受。研究所將這項公告形容為具有重大歷史意義的時刻，同時強調審查與理解仍不可省略。\n\nThe Decoder報導，這份由Anthropic數學家Levent Alpöge提出的證明已通過形式驗證。研究所的回應則將形式驗證與學界接受區分開來：電腦驗證並不直接等同於滿足獎項要求，數學家仍須建立對證明的嚴謹理解。\n\n研究所指出，千禧年獎項規則制定時，電腦運算能力與形式證明驗證技術都不如今日成熟；即使人工智慧能力大幅提高，仍會維持原有原則。研究所預期，理解這份證明將是艱辛的工作，但認為不急於求成的審查具有價值。\n\n這也延續研究所處理其他證明公告的態度。2026年9月，研究所曾回應納維－斯托克斯問題獲解的報導，該證明同樣仍在審查中。對黎曼猜想而言，形式驗證之後，如何形成可供人類理解並獲學界接受的論證，仍是接下來的關鍵。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+        "published_at": "2026-12-06T13:00:23+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "形式驗證、研究者理解與學界接受是不同的評核層次；判讀重大證明公告時，不宜將其中一項進展直接當成所有審查程序的終點。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依The Decoder已取得的報導節錄撰寫，未取得研究所聲明原文、證明文件或形式驗證紀錄，未獨立驗證證明及其驗證結果；不能據此認定黎曼猜想已獲學界定論，也無法判定證明是否由人工智慧產生。"
+    },
+    {
+      "id": "2026-12-07-morning:event-07",
+      "original_id": "event-07",
       "category": "tech-product",
       "is_headline": false,
-      "title_zh": "YouTube將全人工智慧歌曲排除訂閱分潤，新增歌聲模仿偵測工具",
-      "lede_zh": "YouTube宣布調整音樂訂閱收益分配，將完全由人工智慧生成的歌曲排除於分潤之外，並推出協助藝人偵測歌聲遭模仿的工具。這項措施並非全面下架人工智慧音樂，而是同時從訂閱收益、聲音權益與推薦機制著手調整平台規則。\n\n收益新規針對完全由人工智慧生成的音樂，與歌曲僅含部分人工智慧生成元素有所區別。YouTube表示，粉絲支付音樂訂閱費，應讓製作音樂的人受益。這次公告未宣布取消相關歌曲的廣告分潤，因此不能將訂閱收益排除解讀為所有營利管道都被關閉。\n\n在聲音保護方面，新工具將自動掃描平台上疑似以人工智慧模仿參與藝人歌聲的內容。偵測到相符內容後，受影響藝人可申請下架，也可選擇讓影片繼續留在線上；這類偵測先前只適用於臉部。工具提供的是辨識與處理管道，並非一經偵測就自動移除。\n\nYouTube也表示，將持續在推薦中優先呈現人類製作的高品質音樂，降低低品質人工智慧歌曲的推薦，並標示大量使用人工智慧製作的歌曲。Universal Music Group對分潤調整表示歡迎，認為這是重要一步。平台對人工智慧音樂的管理，因而不只涉及內容能否上架，也涉及收益分配與被推薦的機會。",
+      "title_zh": "Spotify Wrapped新增音樂品味配對、藝人收藏卡與歷年回顧",
+      "lede_zh": "Spotify推出今年的Wrapped年度回顧，除了整理過去一年的聆聽習慣，也加入音樂品味配對、藝人收藏卡，以及讓長期使用者回看歷年偏好變化的功能，將個人聆聽紀錄轉化為更多互動體驗。\n\n其中，「Audio Twin」會將使用者與音樂品味相近的人配對；藝人收藏卡則提供另一種呈現喜愛藝人的形式。「時光機」功能把回顧範圍拉長，讓長期使用Spotify的人查看自己的音樂偏好如何隨年份改變，不再只聚焦單一年度。\n\n年度回顧也是其他音樂串流服務經營個人化體驗的共同方向。Amazon Music的「Delivered」將聆聽紀錄製作成音樂祭海報，並依習慣賦予使用者不同角色；Apple Music的「Replay All Time」則讓訂閱者探索更長期的聆聽歷史。Deezer除了整理歌曲與藝人偏好，也提供可分享給親友的音樂測驗。\n\n這些功能呈現出不同的產品設計取向：有的強調長期紀錄，有的加入測驗與社交互動。Spotify此次更新則同時觸及品味配對與跨年回顧；這些設計是否能提升使用者參與程度，仍不能僅憑功能推出就判定。",
       "bullets_zh": [],
       "source": {
         "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-        "published_at": "2026-12-05T18:51:03+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "新規把是否允許上架、是否參與訂閱分潤，以及藝人能否要求移除模仿歌聲的內容分開處理。執行成效的關鍵，在於生成程度的判定與申訴機制，而不只是是否使用人工智慧。",
-      "supporting_sources": [
-        {
-          "source_name": "The Decoder",
-          "source_title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
-          "source_url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
-        }
-      ],
-      "source_evidence_note_zh": "已取得TechCrunch與The Decoder的報導節錄，並非兩篇報導全文；未直接取得YouTube公告或工具文件。現有資料未提供「完全由人工智慧生成」的具體判定標準，也未提供歌聲偵測工具的準確率或獨立驗證結果。"
-    },
-    {
-      "id": "2026-12-06-morning:event-09",
-      "original_id": "event-09",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Amazon Echo Time鎖定床邊使用，以觸控螢幕與睡眠感測區隔Echo Dot",
-      "lede_zh": "Amazon新款智慧鬧鐘Echo Time以Alexa+為核心，將產品定位集中在睡眠與起床情境。裝置配備3.2吋圓形觸控螢幕，可選擇數百種鐘面，且未搭載攝影機；標價為199.99美元，報導刊出時的促銷價為99.99美元，另有附一年Amazon Kids+訂閱的兒童版本。\n\n主要差異是可選用的智慧鬧鐘功能。依產品功能說明，Echo Time透過Omnisense感測技術，包括超音波，讀取呼吸模式、判斷較淺的睡眠階段，再於設定時間周邊10至60分鐘的範圍內喚醒使用者。這是裝置宣稱的判讀與喚醒機制，不能直接視為已證實能改善睡眠或起床感受。\n\n若只看智慧家庭連接能力，Echo Time與最新Echo Dot相近：兩者皆可作為Thread邊界路由器，連接Zigbee與Matter裝置，並配備1.73吋揚聲器。Echo Time增加床邊感測器與螢幕，但沒有Echo Dot的eero Wi-Fi延伸功能；其揚聲器朝後發聲，Echo Dot則朝前。\n\n因此，兩款裝置的選擇重點不是是否能控制智慧家庭，而是是否需要床邊螢幕與睡眠感測。Engadget指出，智慧鬧鐘的可靠性評價並不一致，使用者仍可改用一般鬧鐘。對不需要螢幕或智慧喚醒功能的人而言，這些額外功能未必構成升級理由。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2332037/what-makes-amazon-echo-time-different/",
-        "published_at": "2026-12-05T20:00:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "Echo Time的區隔在於特定使用情境，而非全面增加智慧家庭能力。評估其價值時，應將可確認的螢幕與連接規格，和仍有可靠性疑問的睡眠判讀功能分開看待。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "依Engadget於2026年12月5日刊出的報導節錄撰寫，未取得全文或Amazon產品文件原文。促銷價格為報導所載時點資訊；睡眠辨識與智慧喚醒功能未經本刊獨立測試。"
-    },
-    {
-      "id": "2026-12-06-morning:event-11",
-      "original_id": "event-11",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "XGIMI Elfin Flip 4K主打可攜設計，評測肯定暗室畫質、指出日間限制",
-      "lede_zh": "XGIMI Elfin Flip 4K雷射投影機以可折收機身與內建可調支架，提供不必固定安裝的居家大畫面選項。這款售價999美元的產品，結合4K解析度、RGB三色雷射與Google TV。TechCrunch作者使用數月後肯定其暗室畫質與搬動便利性，但認為它在明亮空間仍難取代一台好的電視。\n\n依報導列出的規格，Elfin Flip 4K解析度為3840 × 2160，亮度為1,600 ISO流明，支援HDR10與HLG，重量為3.4磅，並內建Harman-Kardon喇叭。連接介面包括兩組HDMI、兩組USB 2.0及3.5毫米音訊輸出，其中一組HDMI支援eARC，可連接聲霸或外部音響；無線連線則支援Wi-Fi 6與Bluetooth 5.2。\n\n可攜設計是這次評測的重點。作者表示，收起後的機身占用空間約相當於一本大書，可放在書架或抽屜；使用時展開內建支架，就能調整朝向牆面或天花板的投影角度，不必另外架設腳架。Google TV可直接存取Netflix、Prime Video與YouTube等服務，自動對焦與畫面調整功能也減少了手動設定步驟。\n\n觀看環境則明顯影響作者的評價。在昏暗房間觀賞電影與影集時，作者認為畫面清晰、色彩自然且平衡；日間觀看則不是其強項，尤其在明亮空間，不宜直接視為電視替代品。這篇評測較支持的使用情境，是以暗室觀影為主、希望能在不同房間移動設備，又不打算採用固定電視配置的使用者。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-        "published_at": "2026-12-05T17:00:00+00:00",
+        "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+        "published_at": "2026-12-06T16:00:00+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-article",
       "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "這款產品的取捨在於收納、移動便利與觀看環境，而不只是4K規格。對買家而言，是否主要在暗室使用，比單看解析度更能判斷這篇評測的結論是否適用。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得TechCrunch評測正文。畫質、操作與適用情境均為該文作者的使用觀察，非本刊實測；售價與硬體規格依報導整理，未另行驗證。"
+      "editorial_analysis_zh": "年度回顧的競爭不只是統計項目多寡，也包括如何將既有使用紀錄轉為可探索、可互動的產品體驗。",
+      "supporting_sources": []
     },
     {
-      "id": "2026-12-06-morning:event-06",
-      "original_id": "event-06",
+      "id": "2026-12-07-morning:event-01",
+      "original_id": "event-01",
       "category": "vc-business",
       "is_headline": false,
-      "title_zh": "輝達雲端合作夥伴審查受國會追問，黃仁勳稱不記得看過查核資料",
-      "lede_zh": "輝達執行長黃仁勳在美國眾議院外交委員會閉門作證時，遭追問公司核准Megaspeed成為雲端存取合作夥伴前的審查程序。他表示，輝達曾進行標準的客戶審查，但被問到自己是否看過盡職調查資料時，多次回答不記得。相關作證逐字稿現已公開。\n\nTechCrunch報導，Megaspeed是一家新加坡晶片公司。詢問者進一步追問，黃仁勳是否在此次作證前，查閱輝達與Megaspeed往來的商業紀錄；他先表示不記得，隨後在再次確認時回答，自己應該沒有。這段問答呈現的差別是：他主張公司做過客戶審查，卻未能確認自己是否看過相關資料。\n\n委員會聲明統計，黃仁勳在整場閉門作證中，138次表示不記得、122次表示不知道；這是整場作證的統計，並非全都針對Megaspeed。外交委員會主席Brian Mast批評他面對基本問題時反覆表示不知情，並指責他刻意視而不見。這些屬於委員會的批評，不能直接視為輝達審查程序失當的認定。\n\nMast與眾議員John Moolenaar也在聲明中呼籲，國會應在年底前通過出口管制立法。就這次客戶審查爭議而言，黃仁勳所述的標準程序、實際查核資料，以及主管是否參與審閱，仍是需要分開釐清的問題。",
+      "title_zh": "Anything將關閉人工智慧應用程式建構服務，12月11日停用編輯器",
+      "lede_zh": "人工智慧應用程式建構平台Anything宣布停止現有服務，將於12月11日停用編輯器，並在2027年1月4日終止託管，屆時仍在平台上運行的應用程式將下線。公司已透過電子郵件及網站通知使用者，並表示未來將轉往新方向，不再提供人工智慧應用程式建構服務。\n\n依公司公布的安排，使用者可在3月4日前匯出或遷移專案，之後程式碼、資料庫及其他資產將永久刪除。Anything建議使用者遷往競爭平台Replit，也提供另一條移轉路徑：將程式碼、資料庫、資產與機密資訊打包成單一ZIP檔案匯出，並將網域轉至其他註冊商。資料匯出期限晚於託管終止日，使用者須分別留意服務下線與資料刪除的時間。\n\nAnything所處的市場，主打讓使用者以自然語言描述需求來建立應用程式，競爭者包括Lovable與Replit。公司去年曾以1億美元估值募得1,100萬美元，當時並宣稱，平台推出兩週內，營收年化推算值已達200萬美元；這項數字是公司當時公布的業務指標。\n\n停服也延伸至Anything今年8月推出、供使用者建立及部署人工智慧代理的Skydive。該產品另行宣布，現有平台將於1月4日結束營運，並退還未使用的預付額度。Anything尚未說明關閉應用程式建構服務的具體原因，也未揭露財務限制是否影響決策，後續轉型方向仍不明朗。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "published_at": "2026-12-06T21:42:49+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "對依賴平台託管的使用者而言，保住資料與維持應用程式運作是兩項不同任務；即使尚未到匯出期限，也必須先處理託管終止後的服務銜接。",
+      "supporting_sources": []
+    },
+    {
+      "id": "2026-12-07-morning:event-09",
+      "original_id": "event-09",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "維吉尼亞資料中心密集布局，地方加強用電與設施設置規範",
+      "lede_zh": "資料中心是支撐人工智慧發展的重要基礎設施，但新設施落地也面臨社區對用水、噪音與電費的疑慮。美國維吉尼亞州長期聚集大量資料中心，如今正透過用電課稅、環境規範與設置審查，調整產業發展與地方需求之間的關係。\n\nEngadget報導所列的Data Center Map資料顯示，維吉尼亞州約有740座資料中心，服務多種用途，其中許多早於這波人工智慧熱潮。當地設施密集，不能直接解讀為全數供人工智慧使用。Loudoun郡的產業聚落則有長期基礎，包括早期網路交換設施的光纖線路、鄰近電力與光纖網路的土地，以及資料中心設備的銷售稅豁免。\n\n早期的開發制度也有助設施集中。Loudoun郡在2000年將資料中心視同辦公室，允許其在辦公園區興建，無須公開聽證或裁量審查；不過，郡方已於2025年投票終止這種直接核准方式，改要求取得特別許可，讓新案面臨更多審查。\n\n維吉尼亞州議員另於2026年通過資料中心用電新稅，年度上限為6億美元，預定實施至2028年6月，並制定用水與噪音相關新規。部分居民抱怨住家附近設施的柴油發電機與燃氣渦輪機帶來噪音。這些反映的是社區關切與居民陳述，不代表已證實所有資料中心造成相同損害；但相關制度變動顯示，即使在成熟產業聚落，新設施也不再只是土地與設備的投資問題。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2334329/state-with-most-data-centers-virginia/",
+        "published_at": "2026-12-06T19:30:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "人工智慧基礎建設的擴張，除了設備與網路條件，也需納入地方審查及資源使用規範。既有資料中心聚落的優勢，不代表新投資能沿用過去的開發條件。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依已取得的Engadget報導節錄撰寫；資料中心數量、地方政策與居民陳述均來自該節錄，未另取得Data Center Map原始資料或法規原文核對。"
+    },
+    {
+      "id": "2026-12-07-morning:event-02",
+      "original_id": "event-02",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "Pangram執行長承認偵測可能出錯，人機共同寫作成判讀難題",
+      "lede_zh": "人工智慧文字偵測工具Pangram的準確性再受質疑，執行長Max Spero公開提醒，使用者不應把工具視為不會出錯。他表示，完全由人工智慧生成的文字未必會得到百分之百人工智慧的評分；至於人類與人工智慧共同完成的文字，則是公司目前最需要改善的判讀情境。\n\n這類「混合文字」可能是人工智慧先起草、再由人類修改，也可能僅使用人工智慧協助措辭、整理重點，或經過多輪修訂。依Pangram自家測試，工具將這類文字正確歸為混合文字的比例為65.17%，近28%被判為人類撰寫，約7%被判為完全由人工智慧生成。這些是公司公布的測試結果，不能視為獨立驗證的準確率。\n\n爭議起於程式設計師Eric S. Raymond投給LessWrong的文章，被Pangram標示部分內容可能出自人工智慧。Raymond否認文章由人工智慧撰寫，但承認動筆前曾與Sol 6.2進行研究討論；他表示沒有直接採用產出的條列內容，只可能有大致相近的表述。Spero回應，工具可能從條列內容看到人工智慧訊號，進而高估整篇文章中人工智慧參與的程度。\n\nSpero表示，公司正集中改善混合文字的辨識，也希望收到使用者認為判讀錯誤的案例。隨著Substack已宣布整合Pangram，這項爭議不只涉及分數是否準確，也關係到平台如何據此判定作者的寫作方式。Raymond的質疑與公司的回應，凸顯「曾以人工智慧輔助研究」和「文字由人工智慧生成」之間，仍有需要釐清的判讀界線。",
       "bullets_zh": [],
       "source": {
         "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-        "published_at": "2026-12-05T16:45:11+00:00",
+        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "published_at": "2026-12-06T16:32:36+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-article",
       "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "企業聲稱已完成標準審查，與能否提出查核紀錄、說明主管責任，是不同層次的治理問題。國會質詢揭露了待釐清之處，但目前資料不足以判定Megaspeed審查程序是否合規。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得TechCrunch報導全文；作證問答、委員會統計與批評均依該報導整理，未另行取得作證逐字稿、委員會聲明原件或輝達的客戶審查文件。"
-    },
-    {
-      "id": "2026-12-06-morning:event-07",
-      "original_id": "event-07",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "Raspberry Pi 5高記憶體版本漲價，16GB售價已逾上市時三倍",
-      "lede_zh": "Raspberry Pi 5的記憶體容量，正成為各版本價格差距擴大的關鍵。16GB版本在2025年1月上市時售價為120美元，經過四次調漲，至2026年11月已達385美元，約為原價的3.2倍；主機板本身並未改變，成本壓力主要來自板上焊接的LPDDR4X記憶體。\n\n這波漲價並非一次到位。16GB版本先在2025年12月調至145美元，2026年2月升至205美元，4月再升至305美元，11月2日又增加80美元。Raspberry Pi表示，相關記憶體價格一年內漲至七倍，原因是記憶體廠將生產資源轉向人工智慧資料中心；公司將最近一次調價歸因於16GB記憶體的替代供應不足。\n\n容量較小的版本漲幅相對有限。1GB版本仍約45美元，2GB版本由50美元升至77.5美元，4GB版本由60美元升至110美元，8GB版本則從80美元漲至175美元。16GB版本上市時，比8GB版本貴40美元，如今差距擴大至210美元，已超過一台8GB版本的價格。\n\n對買方而言，容量選擇也無法留待日後補救：Pi 5的記憶體焊接於主機板，不能先買低容量版本再自行升級。Raspberry Pi在11月的部落格文章中建議，避免為超出需求的記憶體付費。公司執行長雖曾預期記憶體價格到2028年會趨於穩定，但這仍是公司預測，不代表售價屆時必然回落。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
-        "published_at": "2026-12-05T20:45:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這組價格變化顯示，人工智慧供應鏈的成本壓力可能透過共用的記憶體產能，傳導至其他硬體。對無法事後升級記憶體的產品，購買前的容量評估也因此更重要。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "依Engadget於2026年12月5日刊出的報導節錄撰寫，未取得全文或文中提及的公司公告原文。價格為報導所載時點的美元售價；記憶體成本、供應轉移原因與未來走勢均保留公司歸屬，未經獨立查核。"
-    },
-    {
-      "id": "2026-12-06-morning:event-01",
-      "original_id": "event-01",
-      "category": "security",
-      "is_headline": false,
-      "title_zh": "OpenAI與Anthropic稱發現加密弱點，將提前於2027年上半年轉換後量子標準",
-      "lede_zh": "OpenAI與Anthropic於12月5日發布聯合聲明，表示雙方研究人員分別利用尚未公開的人工智慧模型，在保護網際網路的部分密碼技術中發現數學弱點。兩家公司因此提前自身系統的後量子密碼標準導入計畫，預計於2027年上半年完成轉換，關鍵系統將更早切換。\n\n兩家公司強調，這些弱點存在於底層數學，而且一直存在，並非目前對大眾構成立即威脅。依其說法，研究發現不影響NIST的後量子密碼標準，也與Anthropic近期發表的格密碼學論文無關。聲明並未指明受影響的演算法，不能據此認定某一特定加密演算法已遭破解。\n\n這項聲明延續美國政府要求加快轉換的方向。美國ONCD、NSA與CISA於12月2日表示，目前沒有立即且廣泛的威脅，但仍呼籲迅速採用NIST的後量子標準。OpenAI、Anthropic及其他科技公司同日表態支持，並表示正與政府合作推動轉換。\n\n對於模型如何找到弱點，兩家公司尚未公開方法與確切發現時間，並已限制研究結果的存取、加強能力最強模型的安全措施。它們主張，後量子標準採用不同的數學原理，不具有此次發現的相同弱點；這仍是兩家公司對研究結果與風險的說明，而非公開技術細節後的獨立驗證結論。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
-        "published_at": "2026-12-05T19:44:38+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這次具體變化是兩家公司提前自身系統的遷移時程，而不是公開證明特定演算法已失守。評估事件時，應將可追蹤的轉換承諾與尚未公開驗證的研究主張分開。",
+      "editorial_analysis_zh": "若偵測分數被用作未揭露使用人工智慧的指控依據，混合文字的分類錯誤就可能影響作者權益。編輯判斷上，工具分數應與寫作過程的證據分開檢視，不能直接畫上等號。",
       "supporting_sources": [
         {
           "source_name": "The Decoder",
-          "source_title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
-          "source_url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
-        },
-        {
-          "source_name": "TechCrunch",
-          "source_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+          "source_title": "Pangram's own CEO says people trust the AI detector more than they should",
+          "source_url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
         }
       ],
-      "source_evidence_note_zh": "已取得TechCrunch報導全文，以及Engadget、The Decoder報導節錄；未直接取得聯合聲明與政府公告原文。弱點性質、安全判斷及轉換計畫依報導所載公司與政府說法整理，未取得可供獨立驗證的研究方法或技術細節。"
+      "source_evidence_note_zh": "已取得TechCrunch報導正文及The Decoder報導節錄，未取得後者全文。文中測試比例為Pangram自述，未取得原始測試資料或進行獨立驗證；投稿與寫作過程的爭議依當事人說法呈現。"
     },
     {
-      "id": "2026-12-06-morning:event-04",
-      "original_id": "event-04",
-      "category": "security",
+      "id": "2026-12-07-morning:event-08",
+      "original_id": "event-08",
+      "category": "enterprise-cases",
       "is_headline": false,
-      "title_zh": "部分中國AI開發者據報轉向蒸餾Gemini，Google封鎖可疑帳號",
-      "lede_zh": "部分中國AI開發者在Anthropic與OpenAI加強防範模型蒸餾後，據報轉向Google的Gemini 4 Carbon與Gemini 4 Neon，試圖利用模型輸出訓練其他模型、複製其能力。The Decoder報導，熟悉Google內部討論的人士透露，Google Deepmind近期發現異常存取模式，已封鎖可疑帳號，並準備增加防護措施。\n\nGoogle發言人表示，Deepmind持續監控蒸餾嘗試，一旦發現相關證據，即使是企業帳號也會封鎖。不過，嘗試不等於已成功複製能力；報導中的中國AI公司員工表示，目前蒸餾Gemini的成果仍有限。\n\n其他模型業者也在限制受保護推理內容遭擷取。Anthropic宣稱，已讓Claude內部推理token遭擷取的情況減少90%至99%，並封禁數萬個帳號。OpenAI則表示，在GPT-6.2 Astra與GPT-6.2 Sol強化防護後，內部推理變得更難擷取；其自動化內部測試顯示，原先使用的提示詞在GPT-6.2 Astra上成功擷取受保護推理的比例為0.2%，低於GPT-6 Astra的54%。\n\nGoogle先前也曾揭露大規模蒸餾活動。其威脅情報團隊在9月報告中表示，部分針對Gemini的協同行動，各自使用超過1億次提示，並運用代理基礎設施、遭入侵的憑證與假帳號。這些歷史案例與近期異常存取，仍須分別看待，不能據此認定所有嘗試皆由同一批開發者發動。",
+      "title_zh": "Google Maps結合歷史與即時資料預測路況，研究測試分流建議",
+      "lede_zh": "Google Maps運用歷史交通資料、機器學習與即時回報預測路況，支援路線選擇、途中改道與預估抵達時間。Google Research近期也測試調整路線建議演算法，在特定時段避開預先設定的壅塞路段，改提供理論抵達時間大致相同的替代路線。\n\n路況預測並非只依靠使用者當下的移動速度。系統還整合地方政府及Inrix等交通服務供應商的感測器、雷達與車載GPS資料，建立較完整的歷史交通圖像。在DeepMind協助下，Google利用這些資料形成基準預測，再依Maps使用者回報的即時速度、道路危險資訊，以及未來約一小時車流變化的預測加以調整。\n\nEngadget報導，Google Research刊於Nature Cities的實驗涵蓋美國十個主要都會區。Google研究結果顯示，採用新演算法後，目標道路的車速中位數提高2%；將分流路段一併計入後，整體路網的改善幅度中位數為0.35%。",
       "bullets_zh": [],
       "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
-        "published_at": "2026-12-05T16:07:52+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "模型蒸餾防護不只涉及輸出內容，也涉及帳號、憑證與異常存取管理。判讀這類事件時，必須區分蒸餾嘗試、推理內容擷取成功率與實際模型能力複製成果，三者不能互相替代。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得The Decoder報導全文；涉及開發者轉向、Google內部討論及蒸餾成果的內容，包含該報導轉述The Information的匿名消息，未另行取得後者全文。防護成效與測試數字為公司說法，未取得獨立驗證。"
-    },
-    {
-      "id": "2026-12-06-morning:event-05",
-      "original_id": "event-05",
-      "category": "security",
-      "is_headline": false,
-      "title_zh": "DoorDash通報用戶資料外洩，稱攻擊者使用AI工具",
-      "lede_zh": "DoorDash通報一起涉及用戶資料的資安事件，表示攻擊者使用AI工具存取資料，外洩內容包括姓名、電子郵件地址、電話號碼與送餐地址。公司稱，完整付款資料、銀行資訊與密碼未遭外洩；少數外送員的已完成配送紀錄及推薦獎金資料也受到影響。\n\n攻擊者在2026年10月22日至11月25日期間探查DoorDash系統。公司於11月發現攻擊後，已阻擋未經授權的存取並修補漏洞。DoorDash已通知美國、加拿大、澳洲與紐西蘭的用戶，旗下Deliveroo與Wolt品牌則未受影響。公司未透露受影響顧客人數，攻擊者身分仍不明。\n\nDoorDash表示，原本就使用AI尋找漏洞，並計畫擴大相關工作，同時提醒用戶留意網路釣魚，不要分享密碼。至於攻擊者使用何種AI工具，以及工具參與攻擊的具體環節，目前取得的資訊不足以判定，不能將這起事件描述為由AI自主完成的入侵。",
-      "bullets_zh": [],
-      "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
-        "published_at": "2026-12-05T15:36:48+00:00",
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
+        "published_at": "2026-12-06T21:15:00+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "即使完整付款資料與密碼未外洩，聯絡方式及送餐地址遭曝光，仍值得用戶留意後續釣魚風險。AI在這次攻擊中的作用，則需要更多技術細節才能評估。",
+      "editorial_analysis_zh": "企業人工智慧的應用不只在於預測是否準確，也在於建議如何影響實際行為。這項測試將導航的應用從個別旅程規劃延伸到路網分流；評估成效時，需同時檢視目標道路與替代路段，不能將目標道路2%的增幅視為整個路網的效果，也不能直接推論其他城市採用後會得到相同改善。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "已取得The Decoder報導節錄，並非全文。AI工具參與攻擊、未外洩完整付款資料及修補措施等內容為DoorDash說法；通知地區資訊由該節錄轉述Bloomberg，未另行取得Bloomberg原文。"
+      "source_evidence_note_zh": "本則依已取得的Engadget報導節錄撰寫，節錄包含實驗設計與結果；未取得Nature Cities論文原文，也未獨立驗證研究成效。"
     },
     {
-      "id": "2026-12-06-morning:event-10",
-      "original_id": "event-10",
-      "category": "dev",
+      "id": "2026-12-07-morning:event-05",
+      "original_id": "event-05",
+      "category": "science",
       "is_headline": false,
-      "title_zh": "Apple稱iPhone Duo最佳化App達40萬款，摺疊介面延伸辦公與閱讀用途",
-      "lede_zh": "iPhone Duo的應用程式正從支援摺疊螢幕，進一步發展出配合不同擺放姿態的介面。Apple全球行銷資深副總裁Greg Joswiak表示，針對這款手機最佳化的應用程式已達40萬款，約為11月中旬的兩倍。獨立開發者的設計則呈現具體用途：外螢幕可以是會議狀態看板，攤開的內螢幕也能並列行程與時間軸。\n\nCallsign把手機變成桌面上的狀態標示。它整合Google與Outlook行事曆，顯示使用者正在通話、即將結束或目前有空；當Duo以帳篷姿態立在桌上，外螢幕便能讓面前的人看見狀態，並隨會議開始與結束自動切換。搭配Mac端應用程式，還可辨識使用者加入Zoom、Google Meet或Teams通話，再通知手機更新。\n\n行程管理工具Finalist則依手機姿態調整資訊配置。像書本般展開時，議程與時間軸會並排呈現；以筆電姿態半開時，介面轉為桌面時鐘，倒數下一項行程；帳篷模式則可顯示當日概覽。應用程式也整合待辦事項、筆記、習慣與日誌，並使用Apple Intelligence排列及標示重要任務。\n\n閱讀應用程式展現了另一種內外螢幕分工。Actually Read可在使用者閱讀時，於外螢幕展示書籍封面；Glimshelf則利用展開後的畫面同時呈現漫畫雙頁，加入中央書脊與翻頁效果。這些案例顯示，開發者不只是把內容放大，也在利用螢幕朝向、摺疊姿態與雙頁配置，重新安排資訊的呈現方式。",
+      "title_zh": "諾貝爾醫學獎得主談人工智慧：能開啟研究方向，答案仍須人類查證",
+      "lede_zh": "兩位2026年諾貝爾醫學獎得主戴瑟羅斯與內格爾表示，人工智慧可以為科學探索開啟新方向、促成新發現，但前提是研究人員將它當作工具，而非完全依賴它。兩人在諾貝爾週揭幕之際提出看法，均強調人類理解仍不可省略。\n\n戴瑟羅斯認為，人工智慧能協助研究者看見哪些事情可能做到，以及哪些推理與探究方法原則上可行。一旦知道某件事可以被理解，研究者便能投入時間深入探索，從而開闢前進道路。不過，他也強調，自己仍須透過語言與文字建立概念，形成對事物的理解。\n\n內格爾則把重點放在答案產生之後的工作：人工智慧給出的結果，仍須由人類解讀，並查證是否確實成立。依他的說法，這些答案只是新的起點，而不是研究工作的終點。\n\n戴瑟羅斯、內格爾與赫吉曼因光遺傳學領域的開創性研究，共同獲頒2026年諾貝爾醫學獎。兩人這次談論人工智慧，著重的是研究工具如何協助探索，以及研究者如何保有查證與建立理解的責任，而非宣告某個模型已完成特定科學突破。",
       "bullets_zh": [],
       "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
-        "published_at": "2026-12-05T15:18:36+00:00",
+        "name": "中央社科技",
+        "url": "https://www.cna.com.tw/news/aopl/202612070006.aspx",
+        "published_at": "2026-12-07T03:49:00+08:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "最佳化應用程式的數量是生態系規模指標，但具體介面設計更能看出摺疊形態的用途。這批案例的共同方向，是讓同一支手機依姿態切換角色，而非只增加可顯示的內容面積。",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這些發言區分了人工智慧提出探索方向的能力，以及研究者確認答案、形成理解的責任；前者的進展不能直接取代後者。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "已取得TechCrunch報導正文。應用程式數量與成長幅度為報導所載Apple主管說法，未取得獨立統計；功能案例依該報導整理，非本刊實測。"
-    },
-    {
-      "id": "2026-12-06-morning:event-08",
-      "original_id": "event-08",
-      "category": "ai-tools",
-      "is_headline": false,
-      "title_zh": "Pebble Index 01以按鍵錄音做筆記，75美元戒指採不可充電設計",
-      "lede_zh": "Pebble的Index 01戒指將語音筆記濃縮成一個動作：按住按鍵、對著麥克風說話，再由軟體處理筆記或提醒。這款售價75美元、重量約5公克的裝置，沒有追蹤用感測器，主要硬體是橡膠按鍵、指示燈與麥克風，也沒有充電接點、連接埠或充電盒。\n\n不可充電是它最鮮明的設計取捨。Pebble在支援頁面表示，戒指可支援累計12至15小時錄音；若每天只錄幾分鐘，預估可使用數年，之後再購買新裝置。這項使用年限建立在短時間記錄的假設上，並非持續錄音的續航表現。公司另稱產品可承受洗手與輕微潑水，但未提供耐用等級。\n\n軟體操作則圍繞筆記、提醒與行事曆。使用者可在口述時指定建立提醒或行程，筆記可存入Index、Notion或Obsidian，也能指定資料夾。資料傳輸需要連接手機，但戒指可離線暫存最多五分鐘錄音；靠近手機時會自動連線。語音引擎可由使用者選擇，也有本機執行的模型選項，公司的雲端語音辨識則採用Wispr Flow。\n\nTechCrunch作者表示，使用數月後認為其操作簡單、記錄動作自然，語音辨識大致良好，但偶爾仍會出錯。這些是該作者的使用評價，而非本刊實測。Index 01僅在按住按鍵時錄音，產品重點是讓短筆記隨手可得，而非持續收集周遭對話。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-        "published_at": "2026-12-05T16:15:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "Index 01把人工智慧工具的入口縮小為按鍵與語音，降低操作步驟；代價則是不可充電，使用壽命必須連同累計錄音需求一起評估。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "依已取得的TechCrunch報導正文撰寫。使用感受來自該報導作者；錄音時數、預估使用年限與耐水能力為文中記載的公司說明，未經本刊獨立測試。"
+      "source_evidence_note_zh": "本則依中央社已取得的報導節錄撰寫，未取得完整訪談或發言紀錄。內容為兩位得主對人工智慧研究用途的看法，不是特定模型效能或科學突破的驗證資料。"
     }
   ],
   "breaking_news": [],
   "meta": {
-    "generated_at": "2026-12-06T07:11:07.459086+08:00",
-    "total_articles": 11,
+    "generated_at": "2026-12-07T07:11:09.751861+08:00",
+    "total_articles": 8,
     "schema_version": "2.0",
     "edition": "morning",
     "model": "gpt-6.1-sol",
     "source_mode": "publisher-articles",
     "reading_time_estimated": true
   },
-  "window_start": "2026-12-05T19:00:00+08:00",
-  "window_end": "2026-12-06T07:00:00+08:00",
+  "window_start": "2026-12-06T19:00:00+08:00",
+  "window_end": "2026-12-07T07:00:00+08:00",
   "publication": {
-    "published_at": "2026-12-06T08:01:01.614989+08:00",
-    "issue_sha256": "85ab86ca3500f27f0afa631be2d5cb3259e3265517096095cc8be523f71af572",
-    "identity": "2026-12-06-morning",
+    "published_at": "2026-12-07T08:00:03.693188+08:00",
+    "issue_sha256": "a66220aa83632d706dd04c56dea2e5303906705f013f390c8c7586aa6b6278ac",
+    "identity": "2026-12-07-morning",
     "legacy_archive_untouched": true
   }
 }
