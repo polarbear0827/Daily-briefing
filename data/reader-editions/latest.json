@@ -1,229 +1,129 @@
 {
   "schema_version": 2,
-  "issue_number": "2026-12-07-morning",
-  "issue_label_zh": "2026-12-07 科技早報",
+  "issue_number": "2026-12-07-evening",
+  "issue_label_zh": "2026-12-07 科技晚報",
   "date": "2026-12-07",
-  "edition": "morning",
-  "edition_label_zh": "科技早報",
-  "date_display_zh": "2026年12月7日·星期一·科技早報",
+  "edition": "evening",
+  "edition_label_zh": "科技晚報",
+  "date_display_zh": "2026年12月7日·星期一·科技晚報",
   "weather_locations": [],
   "tagline_zh": "由 AI 為你策展，掌握科技與時事",
   "categories": [
     {
-      "id": "research-papers",
-      "name_zh": "論文／評測"
-    },
-    {
       "id": "tech-product",
       "name_zh": "產品發布／平台戰爭"
-    },
-    {
-      "id": "vc-business",
-      "name_zh": "產業深度／商業應用"
     },
     {
       "id": "security",
       "name_zh": "技術風險"
     },
     {
-      "id": "enterprise-cases",
-      "name_zh": "企業人工智慧案例"
-    },
-    {
-      "id": "science",
-      "name_zh": "人工智慧研究趨勢"
+      "id": "dev",
+      "name_zh": "社群熱度／開發者"
     }
   ],
   "articles": [
     {
-      "id": "2026-12-07-morning:event-03",
-      "original_id": "event-03",
-      "category": "research-papers",
-      "is_headline": true,
-      "title_zh": "Anthropic分析選舉期間Claude使用情形：司法選舉對話更常尋求決策協助",
-      "lede_zh": "Anthropic對2026年美國期中選舉期間Claude使用情形的分析顯示，使用者多半透過聊天機器人查詢選舉資訊，但求助方式隨選舉類型而有明顯差異。在涉及司法選舉的對話中，約73%包含協助權衡選項或直接推薦候選人的請求；參議院選舉對話的相應比例約為11%。\n\n公司表示，分析每週檢視約100萬筆對話，在使用最密集的時段每天抽樣12萬5,000筆。依其統計，2026年選舉日當天，美國使用者在Claude.ai上的對話約有10%觸及政治，超過5%聚焦選舉，是公司在美國選舉期間觀察到最多政治活動的一次。\n\n約70%的選舉相關對話用於查找資訊，包括如何登記投票、需要攜帶哪些身分證明，以及候選人的議題立場。直接要求Claude提供投票推薦的對話比例仍低，但從選前一週的0.05%，升至選舉日的0.2%。這項整體對話比例，與各類選舉對話中尋求權衡協助的比例，衡量的是不同範圍。\n\n若按選舉類型區分，公投提案相關對話中，尋求權衡或推薦的比例約為52%，地方公職選舉約為53%，均高於參議院選舉。這些選舉獲得的新聞報導較少，可能是使用者更常轉向Claude尋求協助的解釋之一，但尚不能據此確立因果關係。這份分析呈現的是使用者如何求助，不能用來判定模型是否改變了實際投票選擇。",
-      "bullets_zh": [],
-      "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
-        "published_at": "2026-12-06T14:01:43+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "區分查詢投票程序、比較候選人與要求直接推薦，有助於更精確理解聊天機器人在選舉資訊服務中的角色；高求助比例本身，並不等於模型具有相同程度的政治影響力。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依已取得的The Decoder報導節錄撰寫，未取得報導全文、Anthropic原始研究全文或原始對話資料。抽樣規模、使用比例及比較結果均為報導所載的Anthropic分析，未經獨立重現。"
-    },
-    {
-      "id": "2026-12-07-morning:event-04",
+      "id": "2026-12-07-evening:event-04",
       "original_id": "event-04",
-      "category": "research-papers",
-      "is_headline": false,
-      "title_zh": "黎曼猜想證明公告引關注，數學研究所強調形式驗證不足以領獎",
-      "lede_zh": "黎曼猜想的證明公告引發關注，但Clay Mathematics Institute表示，即使通過形式驗證，也不足以獲頒100萬美元獎金；證明還必須讓數學家理解，並獲得廣泛接受。研究所將這項公告形容為具有重大歷史意義的時刻，同時強調審查與理解仍不可省略。\n\nThe Decoder報導，這份由Anthropic數學家Levent Alpöge提出的證明已通過形式驗證。研究所的回應則將形式驗證與學界接受區分開來：電腦驗證並不直接等同於滿足獎項要求，數學家仍須建立對證明的嚴謹理解。\n\n研究所指出，千禧年獎項規則制定時，電腦運算能力與形式證明驗證技術都不如今日成熟；即使人工智慧能力大幅提高，仍會維持原有原則。研究所預期，理解這份證明將是艱辛的工作，但認為不急於求成的審查具有價值。\n\n這也延續研究所處理其他證明公告的態度。2026年9月，研究所曾回應納維－斯托克斯問題獲解的報導，該證明同樣仍在審查中。對黎曼猜想而言，形式驗證之後，如何形成可供人類理解並獲學界接受的論證，仍是接下來的關鍵。",
-      "bullets_zh": [],
-      "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
-        "published_at": "2026-12-06T13:00:23+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "形式驗證、研究者理解與學界接受是不同的評核層次；判讀重大證明公告時，不宜將其中一項進展直接當成所有審查程序的終點。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依The Decoder已取得的報導節錄撰寫，未取得研究所聲明原文、證明文件或形式驗證紀錄，未獨立驗證證明及其驗證結果；不能據此認定黎曼猜想已獲學界定論，也無法判定證明是否由人工智慧產生。"
-    },
-    {
-      "id": "2026-12-07-morning:event-07",
-      "original_id": "event-07",
       "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Spotify Wrapped新增音樂品味配對、藝人收藏卡與歷年回顧",
-      "lede_zh": "Spotify推出今年的Wrapped年度回顧，除了整理過去一年的聆聽習慣，也加入音樂品味配對、藝人收藏卡，以及讓長期使用者回看歷年偏好變化的功能，將個人聆聽紀錄轉化為更多互動體驗。\n\n其中，「Audio Twin」會將使用者與音樂品味相近的人配對；藝人收藏卡則提供另一種呈現喜愛藝人的形式。「時光機」功能把回顧範圍拉長，讓長期使用Spotify的人查看自己的音樂偏好如何隨年份改變，不再只聚焦單一年度。\n\n年度回顧也是其他音樂串流服務經營個人化體驗的共同方向。Amazon Music的「Delivered」將聆聽紀錄製作成音樂祭海報，並依習慣賦予使用者不同角色；Apple Music的「Replay All Time」則讓訂閱者探索更長期的聆聽歷史。Deezer除了整理歌曲與藝人偏好，也提供可分享給親友的音樂測驗。\n\n這些功能呈現出不同的產品設計取向：有的強調長期紀錄，有的加入測驗與社交互動。Spotify此次更新則同時觸及品味配對與跨年回顧；這些設計是否能提升使用者參與程度，仍不能僅憑功能推出就判定。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-        "published_at": "2026-12-06T16:00:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "年度回顧的競爭不只是統計項目多寡，也包括如何將既有使用紀錄轉為可探索、可互動的產品體驗。",
-      "supporting_sources": []
-    },
-    {
-      "id": "2026-12-07-morning:event-01",
-      "original_id": "event-01",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "Anything將關閉人工智慧應用程式建構服務，12月11日停用編輯器",
-      "lede_zh": "人工智慧應用程式建構平台Anything宣布停止現有服務，將於12月11日停用編輯器，並在2027年1月4日終止託管，屆時仍在平台上運行的應用程式將下線。公司已透過電子郵件及網站通知使用者，並表示未來將轉往新方向，不再提供人工智慧應用程式建構服務。\n\n依公司公布的安排，使用者可在3月4日前匯出或遷移專案，之後程式碼、資料庫及其他資產將永久刪除。Anything建議使用者遷往競爭平台Replit，也提供另一條移轉路徑：將程式碼、資料庫、資產與機密資訊打包成單一ZIP檔案匯出，並將網域轉至其他註冊商。資料匯出期限晚於託管終止日，使用者須分別留意服務下線與資料刪除的時間。\n\nAnything所處的市場，主打讓使用者以自然語言描述需求來建立應用程式，競爭者包括Lovable與Replit。公司去年曾以1億美元估值募得1,100萬美元，當時並宣稱，平台推出兩週內，營收年化推算值已達200萬美元；這項數字是公司當時公布的業務指標。\n\n停服也延伸至Anything今年8月推出、供使用者建立及部署人工智慧代理的Skydive。該產品另行宣布，現有平台將於1月4日結束營運，並退還未使用的預付額度。Anything尚未說明關閉應用程式建構服務的具體原因，也未揭露財務限制是否影響決策，後續轉型方向仍不明朗。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-        "published_at": "2026-12-06T21:42:49+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "對依賴平台託管的使用者而言，保住資料與維持應用程式運作是兩項不同任務；即使尚未到匯出期限，也必須先處理託管終止後的服務銜接。",
-      "supporting_sources": []
-    },
-    {
-      "id": "2026-12-07-morning:event-09",
-      "original_id": "event-09",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "維吉尼亞資料中心密集布局，地方加強用電與設施設置規範",
-      "lede_zh": "資料中心是支撐人工智慧發展的重要基礎設施，但新設施落地也面臨社區對用水、噪音與電費的疑慮。美國維吉尼亞州長期聚集大量資料中心，如今正透過用電課稅、環境規範與設置審查，調整產業發展與地方需求之間的關係。\n\nEngadget報導所列的Data Center Map資料顯示，維吉尼亞州約有740座資料中心，服務多種用途，其中許多早於這波人工智慧熱潮。當地設施密集，不能直接解讀為全數供人工智慧使用。Loudoun郡的產業聚落則有長期基礎，包括早期網路交換設施的光纖線路、鄰近電力與光纖網路的土地，以及資料中心設備的銷售稅豁免。\n\n早期的開發制度也有助設施集中。Loudoun郡在2000年將資料中心視同辦公室，允許其在辦公園區興建，無須公開聽證或裁量審查；不過，郡方已於2025年投票終止這種直接核准方式，改要求取得特別許可，讓新案面臨更多審查。\n\n維吉尼亞州議員另於2026年通過資料中心用電新稅，年度上限為6億美元，預定實施至2028年6月，並制定用水與噪音相關新規。部分居民抱怨住家附近設施的柴油發電機與燃氣渦輪機帶來噪音。這些反映的是社區關切與居民陳述，不代表已證實所有資料中心造成相同損害；但相關制度變動顯示，即使在成熟產業聚落，新設施也不再只是土地與設備的投資問題。",
+      "is_headline": true,
+      "title_zh": "One UI 9 擴大推送，部分 Galaxy 使用者回報變慢與續航下滑",
+      "lede_zh": "以 Android 17 為基礎的三星 One UI 9 正擴大推送至 Galaxy 手機，帶來對話中建議、影片重新取景等人工智慧功能，以及快捷面板自訂與即時安全警示。不過，部分使用者更新後回報手機變慢，另有較舊機型出現電池續航下滑、切換應用程式不順等情況。更新時程依地區與電信業者而異，S26 系列已開始接收穩定版。\n\n更新初期的效能下降，須與持續異常分開看待。系統會重新最佳化應用程式並重建內部快取，過程可能提高處理器負載。使用者可先觀察一至兩天並重新啟動手機；若安裝後超過24至48小時仍持續變慢，可嘗試設定中的裝置維護工具，以「立即最佳化」關閉不必要、耗用電力與記憶體的背景應用程式。\n\n其他可嘗試的處理方式，包括透過 Google Play Store 與 Galaxy Store 更新應用程式，以及在個別應用程式的儲存空間設定中清除快取。舊版應用程式可能與 One UI 9 相容不佳，但更新或清除快取並不代表一定能排除所有問題。此次更新估計需要約4 GB空間，已安裝大量應用程式的使用者也須留意可用容量。\n\n另有少數 Galaxy S26 Ultra 裝置被回報在更新後恢復原廠設定，隨即出現無法使用的問題。三星在社群論壇建議，遇到相關設定問題時，可將行動數據改為 Wi-Fi，並登出三星帳號後再嘗試設定。這類異常與更新初期的暫時變慢不同，不能一概以等待最佳化處理，也不能據此認定所有 Galaxy 裝置都受影響。",
       "bullets_zh": [],
       "source": {
         "name": "Engadget",
-        "url": "https://www.engadget.com/2334329/state-with-most-data-centers-virginia/",
-        "published_at": "2026-12-06T19:30:00+00:00",
+        "url": "https://www.engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix/",
+        "published_at": "2026-12-06T23:00:00+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "人工智慧基礎建設的擴張，除了設備與網路條件，也需納入地方審查及資源使用規範。既有資料中心聚落的優勢，不代表新投資能沿用過去的開發條件。",
+      "editorial_analysis_zh": "",
       "supporting_sources": [],
-      "source_evidence_note_zh": "本則依已取得的Engadget報導節錄撰寫；資料中心數量、地方政策與居民陳述均來自該節錄，未另取得Data Center Map原始資料或法規原文核對。"
+      "source_evidence_note_zh": "本則依已取得的 Engadget 報導節錄撰寫，未取得全文；涉及其他媒體的裝置異常回報及三星社群論壇建議，未另取得其原始內容。文中處理方式未經獨立實測，不能視為保證修復。"
     },
     {
-      "id": "2026-12-07-morning:event-02",
-      "original_id": "event-02",
+      "id": "2026-12-07-evening:event-01",
+      "original_id": "event-01",
       "category": "security",
       "is_headline": false,
-      "title_zh": "Pangram執行長承認偵測可能出錯，人機共同寫作成判讀難題",
-      "lede_zh": "人工智慧文字偵測工具Pangram的準確性再受質疑，執行長Max Spero公開提醒，使用者不應把工具視為不會出錯。他表示，完全由人工智慧生成的文字未必會得到百分之百人工智慧的評分；至於人類與人工智慧共同完成的文字，則是公司目前最需要改善的判讀情境。\n\n這類「混合文字」可能是人工智慧先起草、再由人類修改，也可能僅使用人工智慧協助措辭、整理重點，或經過多輪修訂。依Pangram自家測試，工具將這類文字正確歸為混合文字的比例為65.17%，近28%被判為人類撰寫，約7%被判為完全由人工智慧生成。這些是公司公布的測試結果，不能視為獨立驗證的準確率。\n\n爭議起於程式設計師Eric S. Raymond投給LessWrong的文章，被Pangram標示部分內容可能出自人工智慧。Raymond否認文章由人工智慧撰寫，但承認動筆前曾與Sol 6.2進行研究討論；他表示沒有直接採用產出的條列內容，只可能有大致相近的表述。Spero回應，工具可能從條列內容看到人工智慧訊號，進而高估整篇文章中人工智慧參與的程度。\n\nSpero表示，公司正集中改善混合文字的辨識，也希望收到使用者認為判讀錯誤的案例。隨著Substack已宣布整合Pangram，這項爭議不只涉及分數是否準確，也關係到平台如何據此判定作者的寫作方式。Raymond的質疑與公司的回應，凸顯「曾以人工智慧輔助研究」和「文字由人工智慧生成」之間，仍有需要釐清的判讀界線。",
+      "title_zh": "美國國家安全局研議限制人工智慧加密研究，措施可能涵蓋成果預審",
+      "lede_zh": "美國國家安全局正考慮對人工智慧輔助的密碼學研究設限，可能措施包括對人工智慧產業員工進行安全審查，以及預先審閱重大研究成果。這些措施仍處於研議階段，尚不能視為已上路的研究規範。\n\nThe Decoder 報導，美國政府與主要人工智慧實驗室自夏季起就此進行保密磋商。Anthropic、OpenAI 與 Google 據報曾向美國國家安全局及人工智慧標準與創新中心表示，可能有助於破解加密的數學方法，研究進展比預期更快。這不代表加密已遭破解；依報導所述，相關公司認為，若有足夠運算能力，未來可能做到。\n\n報導並指出，政府曾要求實驗室暫停相關工作，但目前不清楚是否所有實驗室都已配合。美國國家安全局也已發布公開警告，並提出轉向抗量子加密的具體建議。\n\nOpenAI 與 Anthropic 近期在聯合聲明中表示，雙方各自發現了部分網路加密系統的數學弱點。兩家公司同時強調，這些弱點不影響為抵禦量子電腦攻擊而設計的新標準，目前也不構成立即威脅。",
       "bullets_zh": [],
       "source": {
-        "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-        "published_at": "2026-12-06T16:32:36+00:00",
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+        "published_at": "2026-12-07T09:37:20+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "若偵測分數被用作未揭露使用人工智慧的指控依據，混合文字的分類錯誤就可能影響作者權益。編輯判斷上，工具分數應與寫作過程的證據分開檢視，不能直接畫上等號。",
-      "supporting_sources": [
-        {
-          "source_name": "The Decoder",
-          "source_title": "Pangram's own CEO says people trust the AI detector more than they should",
-          "source_url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
-        }
-      ],
-      "source_evidence_note_zh": "已取得TechCrunch報導正文及The Decoder報導節錄，未取得後者全文。文中測試比例為Pangram自述，未取得原始測試資料或進行獨立驗證；投稿與寫作過程的爭議依當事人說法呈現。"
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這起事件的核心是研究治理與加密轉型，而非網路加密已遭攻破。後續應區分研究能力的推進、政府擬議的管制，以及實際可利用的安全威脅。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "僅取得 The Decoder 的報導節錄，未取得其提及的路透社、Axios 原文或公司聯合聲明；研究進展與破解可能性未經獨立驗證。"
     },
     {
-      "id": "2026-12-07-morning:event-08",
-      "original_id": "event-08",
-      "category": "enterprise-cases",
+      "id": "2026-12-07-evening:event-03",
+      "original_id": "event-03",
+      "category": "security",
       "is_headline": false,
-      "title_zh": "Google Maps結合歷史與即時資料預測路況，研究測試分流建議",
-      "lede_zh": "Google Maps運用歷史交通資料、機器學習與即時回報預測路況，支援路線選擇、途中改道與預估抵達時間。Google Research近期也測試調整路線建議演算法，在特定時段避開預先設定的壅塞路段，改提供理論抵達時間大致相同的替代路線。\n\n路況預測並非只依靠使用者當下的移動速度。系統還整合地方政府及Inrix等交通服務供應商的感測器、雷達與車載GPS資料，建立較完整的歷史交通圖像。在DeepMind協助下，Google利用這些資料形成基準預測，再依Maps使用者回報的即時速度、道路危險資訊，以及未來約一小時車流變化的預測加以調整。\n\nEngadget報導，Google Research刊於Nature Cities的實驗涵蓋美國十個主要都會區。Google研究結果顯示，採用新演算法後，目標道路的車速中位數提高2%；將分流路段一併計入後，整體路網的改善幅度中位數為0.35%。",
+      "title_zh": "MySupport 被指以測速為名散布間諜軟體，可追蹤 iPhone 位置、啟動麥克風",
+      "lede_zh": "一款名為 MySupport 的應用程式，被發現以網路測速與通話品質測試為名，實際具備追蹤手機位置及啟動麥克風的能力。Engadget 報導，這款程式在 2026 年約六個月期間，透過 App Store 向義大利 iPhone 使用者提供服務；發現此事的義大利數位權利研究人員將這款間諜軟體命名為 UltraMob。\n\n這起事件涉及的不是從其他網站下載的程式，而是通過 App Store 審查、出現在商店內的應用程式。Apple 對 App Store 提交的程式採取自動化檢查與人工審查，但 MySupport 的案例顯示，這套流程仍可能讓間諜軟體通過。\n\nApple 同時掌握 iPhone 處理器設計、iOS 開發、App Store 營運及系統更新發布，形成集中管理的模式。不過，集中管理與商店審查並不代表每款上架程式都沒有隱私風險；這起個案也不足以據此判定 iOS 或 Android 整體上何者較安全。",
       "bullets_zh": [],
       "source": {
         "name": "Engadget",
-        "url": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
-        "published_at": "2026-12-06T21:15:00+00:00",
+        "url": "https://www.engadget.com/2335031/ios-vs-android-security-differences/",
+        "published_at": "2026-12-06T23:30:00+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "企業人工智慧的應用不只在於預測是否準確，也在於建議如何影響實際行為。這項測試將導航的應用從個別旅程規劃延伸到路網分流；評估成效時，需同時檢視目標道路與替代路段，不能將目標道路2%的增幅視為整個路網的效果，也不能直接推論其他城市採用後會得到相同改善。",
+      "editorial_analysis_zh": "此案凸顯，應用程式宣稱的用途、實際存取的敏感功能，以及商店審查能否辨識兩者落差，是不同層次的安全問題；上架本身不能取代對程式行為的檢驗。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "本則依已取得的Engadget報導節錄撰寫，節錄包含實驗設計與結果；未取得Nature Cities論文原文，也未獨立驗證研究成效。"
+      "source_evidence_note_zh": "僅取得 Engadget 報導節錄，未取得研究人員的原始分析、應用程式樣本或 Apple 對此個案的回應；未獨立驗證程式行為。"
     },
     {
-      "id": "2026-12-07-morning:event-05",
-      "original_id": "event-05",
-      "category": "science",
+      "id": "2026-12-07-evening:event-02",
+      "original_id": "event-02",
+      "category": "dev",
       "is_headline": false,
-      "title_zh": "諾貝爾醫學獎得主談人工智慧：能開啟研究方向，答案仍須人類查證",
-      "lede_zh": "兩位2026年諾貝爾醫學獎得主戴瑟羅斯與內格爾表示，人工智慧可以為科學探索開啟新方向、促成新發現，但前提是研究人員將它當作工具，而非完全依賴它。兩人在諾貝爾週揭幕之際提出看法，均強調人類理解仍不可省略。\n\n戴瑟羅斯認為，人工智慧能協助研究者看見哪些事情可能做到，以及哪些推理與探究方法原則上可行。一旦知道某件事可以被理解，研究者便能投入時間深入探索，從而開闢前進道路。不過，他也強調，自己仍須透過語言與文字建立概念，形成對事物的理解。\n\n內格爾則把重點放在答案產生之後的工作：人工智慧給出的結果，仍須由人類解讀，並查證是否確實成立。依他的說法，這些答案只是新的起點，而不是研究工作的終點。\n\n戴瑟羅斯、內格爾與赫吉曼因光遺傳學領域的開創性研究，共同獲頒2026年諾貝爾醫學獎。兩人這次談論人工智慧，著重的是研究工具如何協助探索，以及研究者如何保有查證與建立理解的責任，而非宣告某個模型已完成特定科學突破。",
+      "title_zh": "Apex 釋出畫格生成測試版，透過 OptiScaler 提供跨廠牌選項",
+      "lede_zh": "Apex Compute 已在 GitHub 釋出 Apex Neural Rendering（ANR）的畫格生成測試版，透過 OptiScaler 運作，讓相容 DLSS 的遊戲使用替代的影像升頻與畫格生成方案。這次已公開的是畫格生成測試版，並非整套繪圖技術都已完成發布。\n\n跨廠牌支援是這項工具的主要特色。依 Apex 公布的範圍，支援硬體包括 NVIDIA GTX 16 系列、RTX 20 系列及更新產品；AMD RX 5000 起的繪圖晶片與 Steam Deck 的繪圖晶片；Intel Arc A、B 系列，以及 Apple M1 與更新晶片。這些是公司的支援說明，不等於各種硬體與遊戲組合都已獲得一致的效能驗證。\n\nApex 另計畫推出完整開源套件，涵蓋影像升頻、畫格生成與光線重建，並以不綁定特定硬體廠牌為方向。不過，依目前報導，升頻與光線重建功能仍未推出，不能將未來套件的規劃視為現有測試版已具備的能力。\n\nApex 宣稱 ANR 能提供更好的影像品質，效能可達 NVIDIA DLSS 的兩倍；這仍是公司主張。Engadget 報導所整理的第三方比較則呈現較混合的結果：不同遊戲的畫格率各有高低，部分情境也出現較多殘影與影像瑕疵，尚不足以支持全面勝過 DLSS 的結論。",
       "bullets_zh": [],
       "source": {
-        "name": "中央社科技",
-        "url": "https://www.cna.com.tw/news/aopl/202612070006.aspx",
-        "published_at": "2026-12-07T03:49:00+08:00",
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+        "published_at": "2026-12-07T00:00:00+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這些發言區分了人工智慧提出探索方向的能力，以及研究者確認答案、形成理解的責任；前者的進展不能直接取代後者。",
+      "editorial_analysis_zh": "ANR 值得關注之處是為不同廠牌、不同世代的硬體增加畫格生成選項；現階段仍應把可用功能、硬體相容性與實際畫質分開評估，不能只以公司宣稱的倍數判斷優劣。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "本則依中央社已取得的報導節錄撰寫，未取得完整訪談或發言紀錄。內容為兩位得主對人工智慧研究用途的看法，不是特定模型效能或科學突破的驗證資料。"
+      "source_evidence_note_zh": "僅取得 Engadget 報導節錄，未取得 GitHub 專案內容、公司完整技術文件或文中提及的第三方評測原文；未進行獨立實測。"
     }
   ],
   "breaking_news": [],
   "meta": {
-    "generated_at": "2026-12-07T07:11:09.751861+08:00",
-    "total_articles": 8,
+    "generated_at": "2026-12-07T19:05:27.877514+08:00",
+    "total_articles": 4,
     "schema_version": "2.0",
-    "edition": "morning",
+    "edition": "evening",
     "model": "gpt-6.1-sol",
     "source_mode": "publisher-articles",
     "reading_time_estimated": true
   },
-  "window_start": "2026-12-06T19:00:00+08:00",
-  "window_end": "2026-12-07T07:00:00+08:00",
+  "window_start": "2026-12-07T07:00:00+08:00",
+  "window_end": "2026-12-07T19:00:00+08:00",
   "publication": {
-    "published_at": "2026-12-07T08:00:03.693188+08:00",
-    "issue_sha256": "a66220aa83632d706dd04c56dea2e5303906705f013f390c8c7586aa6b6278ac",
-    "identity": "2026-12-07-morning",
+    "published_at": "2026-12-07T20:00:56.768567+08:00",
+    "issue_sha256": "ed841990e89e714dc497b2389fc009d37ea54c641d36dd67edec33e0baf8d628",
+    "identity": "2026-12-07-evening",
     "legacy_archive_untouched": true
   }
 }
