@@ -1,18 +1,14 @@
 {
   "schema_version": 2,
-  "issue_number": "2026-12-13-morning",
-  "issue_label_zh": "2026-12-13 科技早報",
-  "date": "2026-12-13",
+  "issue_number": "2026-12-14-morning",
+  "issue_label_zh": "2026-12-14 科技早報",
+  "date": "2026-12-14",
   "edition": "morning",
   "edition_label_zh": "科技早報",
-  "date_display_zh": "2026年12月13日·星期日·科技早報",
+  "date_display_zh": "2026年12月14日·星期一·科技早報",
   "weather_locations": [],
   "tagline_zh": "由 AI 為你策展，掌握科技與時事",
   "categories": [
-    {
-      "id": "ai-ml",
-      "name_zh": "一手模型消息"
-    },
     {
       "id": "robotics",
       "name_zh": "機器人／具身智慧"
@@ -26,161 +22,132 @@
       "name_zh": "產品發布／平台戰爭"
     },
     {
-      "id": "vc-business",
-      "name_zh": "產業深度／商業應用"
-    },
-    {
       "id": "security",
       "name_zh": "技術風險"
     },
     {
-      "id": "ai-tools",
-      "name_zh": "人工智慧工具"
-    },
-    {
-      "id": "taiwan",
-      "name_zh": "中文科技"
+      "id": "science",
+      "name_zh": "人工智慧研究趨勢"
     }
   ],
   "articles": [
     {
-      "id": "2026-12-13-morning:event-01",
-      "original_id": "event-01",
-      "category": "ai-ml",
+      "id": "2026-12-14-morning:event-04",
+      "original_id": "event-04",
+      "category": "robotics",
       "is_headline": true,
-      "title_zh": "Ai2發布Molmo 3，開放權重與訓練資料、強化影像空間理解",
-      "lede_zh": "Ai2發布視覺模型Molmo 3，提供40億與80億參數版本，並公開模型權重、程式碼及訓練資料。模型聚焦影像中的空間關係，除了辨識物體，也能估算距離、判斷表面朝向，以及找出同一個點在不同攝影角度下的位置。\n\nMolmo 3可用公尺估算距離，辨識某個點是否在另一視角中遭到遮蔽，並依要求標記物體、描繪輪廓或畫出三維邊界框。另一項稱為DoPoints的功能，則直接在照片上標示裝置操作步驟，以點位、箭頭或圖示說明要按壓、滑動或拉動的部位。這部分訓練資料先由語言模型草擬步驟，再由552人標記影像中的位置與動作。\n\n依Ai2技術報告，Molmo 3在影像單點距離估算中，有83%的結果接近真值，對照的Gemini 4 Argon為62%。不過，優勢並未涵蓋所有任務：Gemini 4 Argon在物體標記與影像分割上仍較佳，多個商用模型的空間關係問答分數也高於Molmo 3；在NYUv2等既有評測中，專用模型仍居領先。這些比較屬於Ai2報告中的結果，不能視為獨立實測結論。\n\n模型權重與訓練資料已放上Hugging Face，程式碼則在GitHub公開，80億參數版可透過Ai2 Playground試用。相較於只釋出權重，這次也公開訓練資料，讓開發者能取得模型之外的訓練素材。",
+      "title_zh": "Rivian預定推送Point to Point駕駛輔助，2027年中擴大發布",
+      "lede_zh": "Rivian預定近期向早期使用者推送Point to Point駕駛輔助功能，並計畫於2027年中擴大發布。依公布的功能規劃，駕駛輸入目的地後，車輛可沿途處理轉彎、交通號誌與複雜路口；這仍是駕駛輔助功能，不能與無人駕駛畫上等號。\n\n在Rivian第二屆Autonomy & AI Day活動中，TechCrunch記者參與約30分鐘的示範乘坐，形容行車表現平順但謹慎。報導也指出，現場人士對這種謹慎有不同解讀，有人視為系統成熟的正面訊號，也有人認為是弱點。這些觀察來自示範行程，並非完整的安全性評測。\n\n這次推送延續Rivian以人工智慧為核心的技術路線。公司約五年前放棄以規則為基礎的駕駛輔助開發方式，改以數千輛客戶車輛，以及特定城市中由專業駕駛操作的車隊資料，訓練大型駕駛模型。\n\nRivian希望模型持續改進，逐步支援更複雜的駕駛輔助功能，最終走向完全自動駕駛。不過，從可放開雙手的輔助功能跨越到不需要駕駛的服務，仍是尚待證明的目標；近期推送與2027年的擴大發布，也必須分開看待。",
       "bullets_zh": [],
       "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
-        "published_at": "2026-12-12T12:41:15+00:00",
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+        "published_at": "2026-12-13T17:05:00+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "",
+      "editorial_analysis_zh": "這次進展的重點是駕駛輔助功能進入使用者推送階段，而不是完全自動駕駛已經實現。評估後續進度時，應區分示範表現、實際發布範圍與公司長期目標。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "來源為The Decoder報導節錄，非全文；未另行取得Ai2技術報告、模型或資料集進行核對與實測，效能比較依節錄所載的Ai2報告結果呈現。"
+      "source_evidence_note_zh": "依據TechCrunch於2026年12月13日刊出的報導節錄，未取得全文。原文將早期使用者推送時間列為報導發布後的下一週；示範乘坐觀察屬該媒體記者經驗，本刊未實測或獨立驗證系統能力。"
     },
     {
-      "id": "2026-12-13-morning:event-12",
-      "original_id": "event-12",
+      "id": "2026-12-14-morning:event-05",
+      "original_id": "event-05",
       "category": "robotics",
       "is_headline": false,
-      "title_zh": "Rivian公布自駕車D2，規畫2028年加入Uber叫車平台",
-      "lede_zh": "Rivian本週公布專為自動駕駛用途設計的D2，規畫於2028年加入Uber叫車平台。這款車讓Rivian跨入自動駕駛計程車市場，也將產品用途從強調戶外冒險與個人駕駛，延伸至都市共享乘車服務。\n\nD2沿用R2的基本設計，但設計重點轉向日常乘車的實用性。Rivian執行長RJ Scaringe在發表活動上表示，團隊希望把感測設備深入整合進車輛設計，而不是讓設備看起來像事後加裝的大型附件。\n\n乘客辨識與遺失物處理，是D2公布的具體設計內容。車頭、車尾燈條可改變顏色，協助乘客找到預約車輛；後側車窗上的Uber發光標誌則顯示乘客姓名縮寫。車內移除手套箱與部分置物袋，以減少物品被遺留的機會，並設計由車內攝影機偵測遺留物，再透過Uber應用程式通知乘客；杯架則予以保留。\n\nTechCrunch的分析將D2視為Rivian的品牌轉型考驗：原本圍繞戶外活動、冒險與個人自主建立的形象，如何延伸到都市共乘情境。該文認為，細緻且以使用者為中心的設計，可能成為兩類產品之間的連結；這是品牌定位分析，不代表D2的自駕效能或安全性已獲驗證。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
-        "published_at": "2026-12-12T18:06:17+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "D2呈現自駕車產品設計的另一個面向：除了行駛能力，找車、辨識車輛及遺失物通知，也是共享乘車體驗的一部分；這些設計仍不能替代對自駕能力的驗證。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依TechCrunch已取得的報導節錄撰寫，未取得完整技術規格、測試資料或部署文件，也未實測車輛。2028年加入Uber屬規畫時程，車輛功能依報導所述設計整理。"
-    },
-    {
-      "id": "2026-12-13-morning:event-06",
-      "original_id": "event-06",
-      "category": "research-papers",
-      "is_headline": false,
-      "title_zh": "研究梳理1,950項供應關係：主要AI開發商共用少數資料供應商",
-      "lede_zh": "一項刊登於arXiv的研究指出，OpenAI、Google與Anthropic等主要人工智慧開發商，仰賴同一小群公司供應及處理訓練資料。研究團隊根據公開報導、公司揭露與技術文件，分析1,386家公司之間的1,950項供應關係，發現供應商重疊程度高於研究者預期。\n\n這份研究關注的不只是個別開發商向誰採購，也包括競爭者之間是否存在共同依賴。研究者警告，共用供應商一旦停擺，或其資料遭到竄改，可能同時影響多家開發商；若使用錯誤資料訓練的模型再被重複利用，錯誤還可能進一步擴散。這些是研究提出的風險情境，並非已發生事故的紀錄。\n\n研究者也提出，使用相同訓練資料，可能是不同人工智慧模型愈來愈相似的原因之一。這項解釋仍屬研究提出的可能性，不能直接視為模型表現趨同的確定因果。\n\n供應網絡同時呈現以美國與中國企業為中心的分布。研究發現，中國企業較依賴境內人力、內部或部分持股的供應商；美國開發商則較常使用獨立業者與海外人力。兩群企業之間的直接交易較少，美國企業主要向中國買方提供模型存取服務，中國供應商則主要向美國買方提供資料或資料處理服務。",
+      "title_zh": "歷史學者測試GPT-6.3 Astra操作微縮底片掃描器，退片仍需人工協助",
+      "lede_zh": "歷史學者Mark Humphries測試以GPT-6.3 Astra操作ScanPro 3000微縮底片掃描器，讓人工智慧代理透過電腦軟體控制實體設備。他表示，模型約花20分鐘學會操作，能前後捲動底片，並調整焦距、縮放、亮度與對比。\n\n依Humphries描述，模型使用Computer Use操作掃描軟體，接著自行撰寫控制腳本，改善操作流程，並建立可重複使用的「技能」，讓後續工作不必重新學習。代理的工作也涵蓋檔案整理，包括依內容命名影像，以及建立對應的資料夾。\n\nHumphries表示，系統平均每頁約需3.7秒，一般一卷底片可在兩小時內完成；他並稱測試結果沒有錯誤，影像均完成適當對焦與調整。不過，流程仍不是全程無人介入：掃描至卷尾時，系統會請他拉回底片承載架，才能安全回捲。\n\n成本方面，Humphries的Codex紀錄顯示，每卷掃描使用約500萬個詞元，在OpenAI提供補貼的訂閱條件下，約相當於0.5美元。這個數字反映特定訂閱方案下的使用成本，不能直接視為一般商業部署的完整成本。他希望學生能將時間投入史料分析，而非重複掃描，也認為這類代理可能讓更多檔案數位化計畫在財務上可行；這仍是測試者對後續應用的判斷。",
       "bullets_zh": [],
       "source": {
         "name": "The Decoder",
-        "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
-        "published_at": "2026-12-12T12:20:45+00:00",
+        "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+        "published_at": "2026-12-13T14:35:39+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "供應商重疊意味著，選用不同模型品牌未必等於分散了上游資料依賴；評估供應鏈風險時，值得把共同資料來源納入考量。",
+      "editorial_analysis_zh": "這個案例呈現人工智慧代理透過既有軟體介面操作實體設備的可能性，但人工協助與訂閱補貼也是流程的一部分。判斷能否擴大應用，不能只看單次測試的速度與費用。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "本次僅取得The Decoder的報導節錄，未取得arXiv論文全文、供應關係資料集或分析程式，因此無法獨立核對樣本、關係定義與研究方法。研究結果及風險推論均保留研究者歸屬。"
+      "source_evidence_note_zh": "依據The Decoder報導節錄，未取得全文或直接檢視Humphries的測試紀錄。學習時間、掃描速度、無錯誤結果與成本均為測試者說法，未經本刊獨立驗證；成本包含來源明示的訂閱補貼條件。"
     },
     {
-      "id": "2026-12-13-morning:event-14",
-      "original_id": "event-14",
+      "id": "2026-12-14-morning:event-01",
+      "original_id": "event-01",
+      "category": "research-papers",
+      "is_headline": false,
+      "title_zh": "OpenAI提出擴展黎曼猜想證明，外部Lean檢查通過仍待核對論文主張",
+      "lede_zh": "OpenAI發布12份新的數學稿件，其中一篇提出擴展黎曼猜想的證明。外部數學家已著手檢查機器可讀版本，但目前的檢查結果，仍不能等同於論文中的猜想主張已獲完整驗證。\n\n這篇稿件約150頁。數學教授Abhishek Saha指出，它大量依賴另外兩篇由人工智慧生成的論文，篇幅分別超過200頁與100頁。他認為，這套論證與人類熟悉的數學表述差異甚大，似乎運用了模型在處理其他計算複雜度論文時發展出的新理論；這是他對論證方式的判讀，並非證明成立與否的結論。\n\nMIT數學家Andrew Sutherland則使用Claude Code，獨立檢查OpenAI提供的機器可讀Lean證明。他表示，擴展黎曼猜想的證明通過了他執行的所有測試；數個版本的abc猜想，包括經典形式及帶有明確界限的變體，也通過檢查。另有一項陳述因輔助引理不同，未通過比對測試。\n\nSutherland同時在驗證紀錄中提醒，這些測試檢查的是Lean中實際寫出的陳述。形式化陳述是否精確對應OpenAI在稿件中的主張，是另一個需要核對的問題。因此，這次進展是外部檢查已有具體結果，而不是可以據此宣布擴展黎曼猜想已獲證明。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+        "published_at": "2026-12-13T11:22:52+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "形式化檢查與論文主張的對應關係，是判讀這類人工智慧數學成果的關鍵；檢查通過的範圍必須與尚待確認的部分分開。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "取得來源為The Decoder報導節錄，非全文；未直接取得OpenAI稿件、Lean檔案或Sutherland驗證紀錄。檢查結果與數學家評論均依該節錄呈現。"
+    },
+    {
+      "id": "2026-12-14-morning:event-08",
+      "original_id": "event-08",
       "category": "tech-product",
       "is_headline": false,
-      "title_zh": "One UI 9升級接近收尾，Samsung Gallery改與Google Photos直接同步",
-      "lede_zh": "Samsung的One UI 9年度系統升級接近完成，隨Android 17更新，Galaxy手機與平板的內建應用也加入新功能。其中，Samsung Gallery改為直接與Google Photos同步，取代先前與Microsoft OneDrive整合的備份方案，讓照片管理與雲端備份更直接銜接。\n\n使用者可將Gallery連結至Google帳號，再從其他Galaxy裝置，或可使用Google Photos的地方存取已備份照片。Gallery另新增My FanCam，利用AI追蹤影片中的人物，製作直式版本；既有的照片、影片管理與編輯工具則持續保留。這些變化讓使用者能在Samsung的相片管理介面操作，同時透過Google服務跨裝置存取備份。\n\n檔案管理方面，My Files的Storage Share可遠端存取其他Galaxy裝置的檔案系統，並支援Google Drive、Microsoft OneDrive與網路儲存空間。近期加入的檔案描述功能，則以本機AI辨識文字文件的大致內容，也提供自然語言搜尋。不過，Engadget作者測試發現，描述通常不夠詳細，而且並非每個檔案都能產生描述。\n\n不同應用的跨平台整合仍有落差。Samsung Notes雖可匯入Word等文件，並將筆記匯出為Word、PowerPoint、PDF等格式，但先前將筆記送入OneNote的整合已停止，報導刊出時尚無替代方案。對需要在手機與Windows電腦之間同步筆記的使用者而言，檔案匯出能力不能直接等同於跨平台同步。",
+      "title_zh": "Android Auto最低需求升至Android 11，部分舊手機用戶收到停用預告",
+      "lede_zh": "Google已將Android Auto的最低作業系統需求提高至Android 11。部分使用者將手機連上汽車後，開始收到服務「即將」停止支援其裝置的通知；這表示舊手機正面臨相容性門檻調整，但不能視為所有不符資格的裝置都已同步停用。\n\n對已停止取得軟體更新、無法升級至Android 11的手機而言，這項變更將使它們失去Android Auto支援。Engadget列舉的機型包括初代Galaxy Fold、OnePlus 5、初代Pixel，以及Galaxy S9與更早的Galaxy S系列機型。Google前一年才將最低需求調整為Android 9，如今門檻再度提高。\n\n使用者若希望繼續使用Android Auto，需要確認手機能否執行Android 11或更新版本，也要確認車輛本身是否支援這項服務；只滿足手機端條件，並不保證車端相容。另一方面，Google已預告下一代Android Auto介面，但尚未正式公布推出日期，不能將這次支援門檻調整視為新介面已經上線。",
       "bullets_zh": [],
       "source": {
         "name": "Engadget",
-        "url": "https://www.engadget.com/2338466/most-useful-samsung-galaxy-one-ui-apps/",
-        "published_at": "2026-12-12T21:30:00+00:00",
+        "url": "https://www.engadget.com/2338817/android-auto-privileges-lost-older-phones/",
+        "published_at": "2026-12-13T18:15:00+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這次更新值得注意的不只是新增AI功能，也包括內建應用如何接上其他平台。照片同步更緊密，不代表筆記與檔案服務已有相同程度的整合，使用者仍須依工作流程分別評估。",
+      "editorial_analysis_zh": "",
       "supporting_sources": [],
-      "source_evidence_note_zh": "已取得Engadget報導節錄，來源標示為publisher-excerpt，並非全文。功能描述與檔案描述的測試結果來自該報導，未另行實測；節錄未提供完整支援機型與地區清單。"
+      "source_evidence_note_zh": "本則依據已取得的Engadget報導節錄撰寫，未取得Google支援文件或停用通知原文，亦未實測各機型狀態。所提供資料未列出所有舊裝置統一停用的日期。"
     },
     {
-      "id": "2026-12-13-morning:event-15",
-      "original_id": "event-15",
+      "id": "2026-12-14-morning:event-09",
+      "original_id": "event-09",
       "category": "tech-product",
       "is_headline": false,
-      "title_zh": "Spotify年度回顧加入品味配對，音樂平台競逐個人化與歷年紀錄",
-      "lede_zh": "Spotify新一輪Wrapped年度回顧加入音樂品味配對、藝人卡片與歷年偏好回顧，不再只整理一年內最常聽的歌曲。Amazon Music、Apple Music與SoundCloud也以不同方式呈現收聽紀錄，年度回顧的產品設計正從統計排行延伸至社交互動與長期使用歷程。\n\nSpotify新增的Audio Twin，會將使用者與音樂品味相近的人配對；藝人卡片則以卡片形式呈現內容。另一項「時光機」功能，讓長期使用者查看自己的音樂偏好如何隨年份改變，把回顧範圍從單一年度拉長至多年。\n\nAmazon Music的年度回顧已由My Year in Review更名為Delivered，整理使用者常聽的藝人、歌曲、Podcast與有聲書等內容。它延續音樂祭主題，將收聽歷史轉為音樂祭海報，並依習慣賦予不同的音樂祭角色，透過視覺化與角色設定包裝個人紀錄。\n\n其他平台也有相近但不完全相同的做法。SoundCloud的Playback 2026提供熱門藝人、專輯、曲目、曲風、總收聽時間及個人歌單；其Taste Twin則分析使用者追蹤的帳號，找出品味最接近的人。Apple Music的Replay All Time著重歷史紀錄，讓訂閱者探索自開始使用服務以來的收聽歷程。這些功能分別強調配對、年度整理與長期回顧，不能僅因呈現形式相似，就視為使用相同資料或配對方式。",
+      "title_zh": "Apple傳規畫2027年推智慧眼鏡與多款iPhone，並擴充AI伺服器",
+      "lede_zh": "Apple的2027年產品布局傳出將同時涵蓋智慧眼鏡、多款iPhone與AI服務基礎設施。TechCrunch報導Mark Gurman披露的規畫指出，Apple可能在2027年全球開發者大會推出首款智慧眼鏡，但能否妥善處理隱私疑慮仍是待觀察問題，並非已確定的上市安排。\n\n手機方面，這份規畫指向同一年推出六款iPhone：年初先有iPhone 18與18e，定位為已上市iPhone 18 Pro的較平價版本，之後接續iPhone Air 2；秋季則可能推出iPhone 20 Pro、iPhone 20 Pro Max與iPhone Duo 2。報導也提醒，這些產品名稱仍可能變動。\n\n其他傳聞中的更新涵蓋MacBook Air、MacBook Neo、iPad Air及Macbook Pro，以及新的M7晶片系列與Apple Watch產品線全面改版。路線圖另列有機器人版本的HomeView智慧家庭裝置，以及配備攝影機的AirPods；這些都屬於報導中的規畫，而非Apple正式發布的產品資訊。\n\n報導將Siri視為串聯這批產品的共同主軸，並指出Apple計畫推出新伺服器，以改善Apple Intelligence的效能。這使傳聞中的布局不只涉及終端硬體，也包含支撐AI服務的基礎設施；不過，實際推出時程與效能改善幅度仍無法由目前資料確認。",
       "bullets_zh": [],
       "source": {
         "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-        "published_at": "2026-12-12T20:00:00+00:00",
+        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "published_at": "2026-12-13T21:51:05+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-article",
       "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "年度回顧的差異，已不只是排行項目多寡，也在於平台如何把使用紀錄轉為可互動、可辨識的個人敘事。不過，功能推出本身並不能證明使用者黏著度或付費意願因此提升。",
+      "editorial_analysis_zh": "",
       "supporting_sources": [],
-      "source_evidence_note_zh": "已取得TechCrunch報導正文，來源標示為publisher-article。各平台功能依該報導整理，未另取得產品公告或進行操作驗證。"
+      "source_evidence_note_zh": "本則取得TechCrunch報導正文，內容涉及Mark Gurman披露的產品路線；未取得其原始報導或Apple確認資訊。各項產品、名稱與時程均按未正式發布的規畫處理，伺服器效能改善亦非獨立測試結果。"
     },
     {
-      "id": "2026-12-13-morning:event-16",
-      "original_id": "event-16",
-      "category": "tech-product",
+      "id": "2026-12-14-morning:event-07",
+      "original_id": "event-07",
+      "category": "security",
       "is_headline": false,
-      "title_zh": "Skylight推出兒童作息裝置Buddy，任務獎勵功能須訂閱",
-      "lede_zh": "Skylight推出面向四歲以上兒童的觸控裝置Buddy，將日常作息、家事清單與遊戲化回饋整合在一起。這款可放在桌面或床邊的裝置，也提供鬧鐘、夜燈、助眠音效與天氣資訊，產品設計聚焦於協助孩子完成生活任務。\n\n家長可透過Skylight應用程式設定早晨、下午及睡前的例行活動，任務會以圖示和文字呈現。孩子完成活動後，可點選螢幕勾選，觸發動畫與表情符號回饋；也能選擇不同顏色，建立自己的數位角色。\n\n功能是否需要付費，是選購時的重要區別。例行活動、家事、鬧鐘、夜燈及助眠音效不需訂閱，但以星星兌換獎品的獎勵系統須使用Buddy Plus。家長可設定各項任務的星星數，以及兌換獎品的門檻。訂閱另提供家長錄音或內建語音的定時提醒，以及協助掌握刷牙、洗手時間的視覺計時器。\n\nBuddy單機售價為159.99美元，Buddy Plus年費為39美元；已有Skylight Calendar Plus訂閱的家庭，可使用Buddy Plus功能。另一項限制是每台裝置設計供一名孩子使用，多名子女的家庭可能需要添購裝置，因此除了訂閱費，也須一併考量硬體支出。",
+      "title_zh": "蓋茲警告AI恐助長網攻，籲重建數位系統並監管先進模型",
+      "lede_zh": "微軟共同創辦人比爾．蓋茲11日警告，隨著人工智慧模型日益精密，駭客可能利用這些工具發動更多網路攻擊。他預測，未來一年恐每週都有攻擊事件，並提醒資安事故可能讓企業遺失資料，甚至導致業務完全停擺；這是他對風險的判斷，並非已發生的攻擊統計。\n\n蓋茲在接受CNBC節目Squawk Box訪問時表示，他已於上週致函美國國會，提出AI監管建議。他認為，華府對AI的使用及能力認知需要大幅改變，數位系統也必須運用AI工具徹底重建。他估計，完成所有程式的重新編寫可能需要五年。\n\n在先進模型管理方面，蓋茲主張建立不會只鞏固少數人利益的監管制度。他預期，未來監管機關將檢視能力強大的模型，要求內建無法移除的防護與監控機制。他以模型面對製造天花病毒的要求為例，說明其設想不只是拒絕危險指令，也要記錄試圖提出這類要求的人；這屬於他的監管構想，並非現有模型已全面具備的能力。",
       "bullets_zh": [],
       "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
-        "published_at": "2026-12-12T16:12:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "Buddy把兒童裝置的重心放在生活流程，而非單純提供娛樂。對家長而言，評估重點是免費功能是否已足夠，以及獎勵、語音提醒等訂閱功能能否符合家庭需求，不能僅由遊戲化設計推定它能改善孩子的習慣。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得TechCrunch報導全文。產品功能、售價與訂閱條件依該報導整理，未另行實測；原作者的使用心得不視為本文的測試結果。"
-    },
-    {
-      "id": "2026-12-13-morning:event-20",
-      "original_id": "event-20",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Googlebook十二月更新讓Glowbar燈效可在背景持續運作",
-      "lede_zh": "Googlebook的十二月更新改善了燈條控制程式Glowbar Disco的使用限制：使用者切換到其他應用程式後，燈效不再因程式失去焦點而立即停止，可讓它留在背景運作。使用這項變更前，裝置須更新至最新版本。\n\nGlowbar Disco並不顯眼，使用者可從設定中的應用程式清單，開啟右上角選單、選擇顯示系統應用程式，再找到Glowbar Disco，透過應用程式資訊頁右上角的開啟圖示啟動。程式提供三類控制：燈條主題可選七種顏色，搭配單色或漸層呈現；預設動畫則有六種樣式。\n\n另一項功能是讓燈條跟隨正在播放的音訊變化，提供音量表、頻譜與迪斯可三種模式。不過，音樂同步仍標示為實驗功能，效果可能有所差異。Google另有未來讓開發者存取Glowbar的規畫，但目前不能將這項規畫視為已開放的能力；這次更新可確認的改變，仍是讓現有燈效在切換應用程式時繼續運作。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2337999/how-to-find-and-launch-googlebooks-hidden-glowbar-disco-app/",
-        "published_at": "2026-12-12T19:15:00+00:00",
+        "name": "中央社科技",
+        "url": "https://www.cna.com.tw/news/ait/202612130157.aspx",
+        "published_at": "2026-12-13T20:51:01+08:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
@@ -188,325 +155,52 @@
       "evidence_note_zh": "依來源可讀節錄整理。",
       "editorial_analysis_zh": "",
       "supporting_sources": [],
-      "source_evidence_note_zh": "本則依Engadget報導節錄撰寫，未取得Google官方更新紀錄或開發者文件，也未獨立實測燈效與音樂同步功能。"
+      "source_evidence_note_zh": "本則依據已取得的中央社報導節錄撰寫，未取得CNBC訪談全文或致美國國會信函原文。網攻頻率、系統重建年限及未來監管安排均為蓋茲的預測、估計或主張，未經獨立驗證。"
     },
     {
-      "id": "2026-12-13-morning:event-21",
-      "original_id": "event-21",
-      "category": "tech-product",
+      "id": "2026-12-14-morning:event-02",
+      "original_id": "event-02",
+      "category": "science",
       "is_headline": false,
-      "title_zh": "Apple Watch新增Readiness分數，須至少配戴七晚才能使用",
-      "lede_zh": "Apple Watch Series 12與Ultra 4新增Readiness分數，將活動、睡眠與生理數據整合為零至十分的指標。Apple將這項功能定位為協助使用者理解何時可能適合增加活動強度、何時應休息的參考，而不是運動安全的最終判定。\n\n使用前，須先在健身應用程式的健康詳細資料中填妥身高、體重與年齡，並完成活動、夜間生理指標及睡眠相關設定。手錶至少須配戴七晚，且前一晚也要戴著入睡，才能使用這項功能。計算採用的資料包括睡眠分數、活動程度，以及心率、血氧等生理數據。\n\n分數分成四個區間：零至一分代表需要恢復，二至四分建議放慢步調，五至七分表示已準備好，八至十分則鼓勵積極活動。活動資料中的運動用力程度評分、訓練負荷與活動熱量，都可能影響結果。Apple也表示，運動或高強度活動當天，分數可能隨活動量增加而下降，因此低分不宜脫離組成數據單獨解讀。\n\n這項分數未將潛在疾病或持續使用的藥物納入考量，也不能作為是否適合運動的唯一依據。即使顯示高分，仍應留意身體感受；分數的用途是提供活動與恢復狀態的參考，不能據此認定已具備醫療診斷或預防運動傷害的效果。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2337968/apple-watch-readiness-feature-explained/",
-        "published_at": "2026-12-12T18:45:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依Engadget報導節錄撰寫，Apple對功能用途的描述亦來自該報導；未取得官方完整說明或獨立驗證資料，未實測分數準確度與健康效果。"
-    },
-    {
-      "id": "2026-12-13-morning:event-03",
-      "original_id": "event-03",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "AMD技術長預期消費端需求下滑，稱將釋出更多記憶體供伺服器使用",
-      "lede_zh": "AMD技術長Mark Papermaster表示，記憶體供應吃緊將壓抑消費端市場，但消費端需求減弱，也會釋出更多記憶體供伺服器使用。他在UBS科技與人工智慧會議上預測，消費端市場將出現季減，2027年的銷售數量也會下降；這是公司對後續市場的判斷，並非已發生的全年結果。\n\n人工智慧帶動的記憶體與儲存需求推升價格，使購買或組裝個人電腦的成本承壓。對AMD而言，同一項供應限制卻牽動不同業務的資源配置。Papermaster稱，公司仍高度重視消費端市場，並表示消費端硬體營收年增7%，不能將其對伺服器供應的說法直接解讀為退出消費市場。\n\n伺服器業務則呈現另一種走勢。Papermaster表示，AMD上一季伺服器營收較去年同期翻倍，並預期2027年再翻倍。前者是他對已發生營運表現的說明，後者仍屬成長預測。AMD執行長Lisa Su也在第三季財報電話會議表示，公司已與供應鏈合作，確保晶圓、載板、先進封裝、記憶體等關鍵零組件，以支應下一年的成長需求。\n\n另一方面，AMD最新財報顯示，遊戲業務營收年減40%，涉及繪圖產品及半客製化晶片收入減少。消費端硬體、遊戲與伺服器的數據並非同一業務口徑；目前可見的是各業務表現分歧，而非所有消費產品同步衰退。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2340479/people-buying-fewer-pcs-amd-memory-servers-ram-prices/",
-        "published_at": "2026-12-12T18:00:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "來源為Engadget報導節錄，非全文；未另行取得會議逐字稿或AMD財報原文。主管發言、營運數據與2027年預測依節錄呈現，預測未經獨立驗證。"
-    },
-    {
-      "id": "2026-12-13-morning:event-04",
-      "original_id": "event-04",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "OpenAI十一月企業營收據報低於目標42%，成長速度放緩",
-      "lede_zh": "OpenAI十一月多項營收表現據報未達內部目標，成長速度也較夏季與初秋放緩。《TechCrunch》與《The Decoder》報導，企業業務營收比目標低42%，消費者訂閱收入也未達預期。這項落差指的是實際收入與公司目標之間的差距，並非營收較前一個月衰退42%。\n\n報導列出的數據顯示，OpenAI十一月整體營收較十月增加約3%，其中企業客戶銷售額月增約1%，消費者業務則成長6%。公司仍有成長，但企業端增幅較小，且大型廣告客戶支出的拓展也遇到困難，反映不同收入來源同時面臨達標壓力。\n\n大型客戶的支出變化也是觀察重點。報導提到，GitHub、Jane Street與OpenRouter等重要客戶對OpenAI的支出明顯下降；十一月底年化營收約為500億美元，近幾個月的成長呈現停滯跡象。另一方面，《The Decoder》指出，OpenAI仍希望於2027年上半年上市，營收成長與籌資規畫因此成為並行的商業課題。",
+      "title_zh": "Anthropic近49萬人調查：安全居首要訴求，過度依賴成使用者疑慮",
+      "lede_zh": "Anthropic公布一項涵蓋490,074名Claude與Claude Code使用者的調查，回覆來自180個國家。公司表示，當受訪者被問及希望Anthropic做什麼、應改變什麼時，最常見的訴求是更安全地開發人工智慧，占32%；其次是改善取得與使用人工智慧的機會，占27%。\n\n安全與使用門檻的關注程度，也隨受訪者所在國家的財富程度而不同。Anthropic指出，較富裕國家的受訪者更常要求安全的人工智慧，較不富裕國家的受訪者則更常反映價格過高。這些結果呈現出同一批平台使用者之間，對技術風險與負擔能力的不同需求。\n\n過度依賴則是另一項未經直接提問、卻由受訪者主動提出的議題。共有215,038人談及人工智慧依賴問題；在這個子群體中，62%表示已在自己或他人身上看見過度依賴的跡象，其中30%只在自己身上觀察到、22%只在他人身上觀察到，10%兩者皆有。其餘38%擔心未來可能發生。這些比例的分母不是全體受訪者。\n\nAnthropic表示，許多受訪者擔心失去獨立思考的能力，也有人憂慮人際關係受到影響。不過，這些內容屬於使用者自述與觀察，不能當成人工智慧已造成認知能力退化的因果證據。\n\n調查的代表性同樣有限。Anthropic承認，樣本只來自自家平台，使用者可能較容易認為人工智慧有幫助，或曾有正面經驗；參與者也必須自願接受15分鐘訪談，存在自我選擇偏差。因此，即使樣本接近49萬人，結果仍不宜直接推論至一般人口，也不能視為所有人工智慧使用者的共同態度。",
       "bullets_zh": [],
       "source": {
         "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-        "published_at": "2026-12-12T17:27:55+00:00",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "published_at": "2026-12-13T19:33:17+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "判讀這組數據時，應區分「低於內部目標」與「收入衰退」；企業與消費者業務的成長差異，也比單一總營收數字更能呈現商業化進度。",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這項調查同時呈現安全、可負擔性與自主思考的需求；解讀時，樣本如何形成、依賴比例以誰為分母，比受訪人數本身更重要。",
       "supporting_sources": [
         {
           "source_name": "The Decoder",
-          "source_title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
-          "source_url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
+          "source_title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+          "source_url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/"
         }
       ],
-      "source_evidence_note_zh": "已取得TechCrunch與The Decoder的報導正文；兩篇營收報導均以《華爾街日報》資訊為主要依據，不構成兩組獨立財務查證。本次未取得《華爾街日報》原文或OpenAI財務文件；上市規畫為The Decoder轉述的消息，並非已確認時程。"
-    },
-    {
-      "id": "2026-12-13-morning:event-05",
-      "original_id": "event-05",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "Google據報暫停與Mercor合作，中國業務爭議另受關注",
-      "lede_zh": "Google據報已暫停與人工智慧資料標註新創Mercor合作，可能牽動這家資料供應商的重要客戶關係。Google是Mercor最大客戶之一，但Google發言人拒絕評論這項消息；報導中的消息人士則稱，暫停合作的決定與Mercor在中國的業務無關。\n\nMercor近期另面臨競爭對手對資料供應方式的質疑。Micro1先在部落格主張，中國人工智慧業者透過蒸餾美國模型，以及向相同美國供應商購買專家製作的後訓練資料，縮小與美國業者的差距。該文未點名特定供應商，其後一個自稱Mercor員工的匿名X帳號，指控公司容許中國業者利用美國模型的輸出訓練模型。\n\nMercor執行長Brendan Foody否認指控，表示公司有嚴格禁止模型蒸餾的政策，並稱中國銷售額占公司營收不到1%。這些是公司的回應與自述，不能據此將匿名指控視為已獲證實。\n\nMercor其後表示，正在逐步結束中國業務。這項業務調整與Google據報暫停合作，是目前可分別辨識的兩項進展；現有消息並不支持將客戶合作變化直接歸因於中國業務爭議。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-        "published_at": "2026-12-12T20:50:56+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "資料供應商的客戶關係與資料使用政策值得分開檢視；商業合作異動本身，不能作為爭議指控成立的證據。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本次僅取得TechCrunch報導節錄，並非全文。暫停合作的消息由該文轉述Forbes報導，結束中國業務則轉述Mercor向《經濟學人》的說法；本次未取得這兩篇原文、匿名帳號身分證明或相關商業文件。"
-    },
-    {
-      "id": "2026-12-13-morning:event-08",
-      "original_id": "event-08",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "SpaceXSI資料中心供電廠噪音惹訴訟，規畫興建19.5公尺隔音牆",
-      "lede_zh": "SpaceXSI規畫在供應資料中心用電的發電廠周圍，興建約19.5公尺、相當於6層樓高的隔音屏障，以處理當地居民長期反映的噪音問題。公司因噪音至少面臨兩起居民訴訟，隔音牆目前仍屬規畫中的改善措施。\n\nSpaceX的人工智慧部門SpaceXSI興建的資料中心園區占地逾243公頃，橫跨田納西州曼菲斯與密西西比州紹斯海文。相關資料中心是AI聊天機器人Grok的運作基地。主要噪音來源為供電的發電廠，位置在兩州交界的紹斯海文一側。\n\n住在資料中心附近、也是其中一名原告的海利表示，過去一年多來，幾乎不停歇的噪音讓他飽受困擾，並形容這種情況是「折磨」。其中一起訴訟的居民陳述，噪音類似噴射機發動機聲，並稱自己出現睡眠不足及耳鳴等症狀；這些是居民提出的說法。\n\n紹斯海文市政府表示，隔音屏障將設在連接「巨像」資料中心的發電廠周圍。市長穆索懷特預期，圍牆可在2027年1月底前發揮功能，但目前尚無隔音成效可供判定。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社財經",
-        "url": "https://www.cna.com.tw/news/aopl/202612120169.aspx",
-        "published_at": "2026-12-12T21:01:07+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "編輯分析：AI基礎設施的營運考量不只在運算設備與供電容量，也包括供電設施對周邊居民的影響。這起事件呈現噪音治理與居民訴訟如何成為資料中心營運必須處理的課題。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得中央社報導節錄，並非全文。居民陳述、市政府說明及預期時程均依該節錄整理；提供資料未包含噪音量測、法院認定或隔音措施完成後的成效。"
-    },
-    {
-      "id": "2026-12-13-morning:event-09",
-      "original_id": "event-09",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "AI資料中心預購硬碟產能，氦氣供應再添高容量產品壓力",
-      "lede_zh": "AI與雲端業者提前預購硬碟產能，讓儲存市場供應承受壓力。Engadget報導，Seagate與Western Digital已有相當部分產出提前數年售出；在需求之外，氦氣供應短缺也為高容量硬碟增加成本與供應不確定性，但不能直接視為目前零售硬碟漲價的原因。\n\n價格方面，報導援引PCPartPicker資料指出，4TB、3.5吋SATA硬碟的平均價格較一年前接近翻倍。另一個例子是WD Elements 20TB外接硬碟，2024年7月售價為324美元，報導所列目前售價則為700美元。這些數字反映特定規格與產品的價格變化，並非所有硬碟都以相同比例上漲。\n\n高容量產品與氦氣的關聯在於硬碟內部設計。報導指出，充氦機種通常從10TB至14TB容量級距開始；氦氣密度約為空氣的七分之一，可降低碟片旋轉時的阻力，讓製造商在同一外殼內配置更多碟片。因此，氦氣供應問題主要牽動採用這類設計的高容量硬碟。\n\n不過，Engadget也明確指出，Seagate與Western Digital並未公開將供應短缺歸咎於氦氣，不能據此認定消費者眼前的漲價就是氦氣造成。報導將氦氣問題定位為額外壓力：在AI與雲端業者大量採購、產能已吃緊之際，高容量產品又面臨材料供應的不確定性。Western Digital則表示，消費性產品目前占其營收5%。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2337963/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/",
-        "published_at": "2026-12-12T18:30:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "編輯分析：判讀硬碟供應壓力時，應區分資料中心預購產能、不同容量產品的價格，以及充氦設計的材料需求，避免用單一材料短缺解釋整體零售市場。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得Engadget報導節錄，並非全文。價格、產能預購及氦氣供應影響均依該報導整理，未另行取得PCPartPicker原始資料或兩家硬碟公司的公告，也未獨立查核零售價格。"
-    },
-    {
-      "id": "2026-12-13-morning:event-11",
-      "original_id": "event-11",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "Umbra從出售衛星影像延伸至整套太空雷達系統",
-      "lede_zh": "雷達衛星公司Umbra將業務從出售影像與分析，延伸至為外國政府提供整套太空雷達系統。公司主管表示，自2021年發射首枚商用衛星後，各國政府便持續詢問能否購買完整系統，而不只是取得觀測資料，促使公司開拓新的業務。\n\nUmbra策略長Todd Master表示，公司起初只想向外國政府銷售旗下衛星取得的雷達影像與分析。遙測部門副總裁Joe Morrison則說，海外客戶反覆提出需求後，公司開始提供客製化衛星星系，讓客戶不必與其他使用者共用觀測時段，並可依自身需求安排用途。\n\n雷達觀測是這項服務的技術基礎。衛星向地面發射無線電波，再接收反射訊號，軟體依訊號變化重建地表影像。這種方式能穿透雲層，也能在黑暗中觀測，不必依賴晴朗天候或日照。Umbra除了出售影像，也讓政府購買專用的衛星使用時段。\n\n需要自有雷達衛星系統的國家，可與Umbra共同設計，或選擇其產品線中的既有方案。這使交易標的從單次資料，擴大到觀測資源與整套系統。報導同時指出，美國近年的法規調整，已為部分商業衛星影像及硬體出口提供較大空間，但對俄羅斯、中國等對象的相關出口，仍有嚴格限制。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Ars Technica",
-        "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-        "published_at": "2026-12-12T12:11:14+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這項轉向反映衛星商業模式的差異：客戶購買的不再只是影像，也可能是專屬觀測時段或自有系統。對買方而言，採購選擇涉及所需自主程度，而非單純比較資料價格。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依Ars Technica刊載的報導節錄撰寫，來源註明文章原刊於Undark；未另行取得Undark原頁、公司合約或技術驗證資料。業務需求與服務安排涉及公司主管說法，並非獨立實測結果。"
-    },
-    {
-      "id": "2026-12-13-morning:event-19",
-      "original_id": "event-19",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "美方：G20將談AI採用，川習會不預期重大宣布",
-      "lede_zh": "美方在G20峰會前表示，促進創新與加速採用人工智慧將列入領袖討論議題；至於川普與習近平預定於12月15日晚間舉行的雙邊晚宴，美方預期以盤點現有貿易協議進展為主，不預期有重大宣布。\n\n白宮副新聞秘書凱利表示，川普將於12月14日至15日在佛羅里達州多羅主持峰會，與各國領袖討論經濟成長、解除管制、能源及創新倡議，鼓勵各國制定促進創新的政策。川普政府以「超級智慧」稱呼人工智慧；一名美國資深官員表示，預期這項概括性議題也會在川習會談及，但會晤沒有預先設定腳本。\n\n科技競爭與出口管制則是美方說明中的另一重點。官員表示，希望在理解雙方於科技等領域存在競爭的同時，維持非敏感且互利領域的貿易合作。對於美國國會關注加強出口管制，官員稱不認為這會影響川習會，並主張出口管制屬於美國國內事務，而非與中方談判的事項。這些均為會前立場與議程預期，並非雙方已達成的科技或貿易協議。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社國際",
-        "url": "https://www.cna.com.tw/news/aopl/202612130004.aspx",
-        "published_at": "2026-12-13T01:57:14+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依中央社報導節錄撰寫，未取得白宮簡報逐字稿或會後文件；會議安排與政策立場均依報導所載美方說明。"
-    },
-    {
-      "id": "2026-12-13-morning:event-02",
-      "original_id": "event-02",
-      "category": "security",
-      "is_headline": false,
-      "title_zh": "英國AISI提出前沿模型安全指引草案，要求風險紀錄與可驗證主張",
-      "lede_zh": "英國AISI發布首批前沿人工智慧系統安全開發技術指引，三份討論草案分別聚焦高風險內部用途的監控、自動化人工智慧研究的透明度，以及專案進入關鍵階段前的風險紀錄。文件尚未定案，重點是把安全承諾轉化為可檢查的開發流程。\n\nAISI主張，開發者應提出明確、可測試的安全主張，以證據支持，並交由獨立專家及政府審查。草案也提出具體監督措施，包括在系統試圖規避監督時仍能及時阻止有害行為、一致地回報開發進度，以及在重大訓練作業開始前，指定負責的高階主管。\n\n這些措施涵蓋內部使用、研究自動化與重大訓練前的責任安排，但AISI強調，僅遵循指引仍不足以認定一家開發商安全。Anthropic、Google DeepMind與OpenAI等公司曾就較早版本提供意見；AISI也明確區分，參與回饋不代表對技術最佳實務或文件內容背書。",
-      "bullets_zh": [],
-      "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-        "published_at": "2026-12-12T17:18:55+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "來源為The Decoder報導節錄，非全文；未另行取得AISI三份草案原文。草案狀態、措施內容及參與回饋者均依已取得節錄呈現。"
-    },
-    {
-      "id": "2026-12-13-morning:event-13",
-      "original_id": "event-13",
-      "category": "security",
-      "is_headline": false,
-      "title_zh": "前OpenAI、Anthropic安全人員加入Encode，推動以立法約束AI開發節奏",
-      "lede_zh": "兩名前AI公司安全人員轉向政策倡議，加入推動負責任AI開發的非營利組織Encode。離開Anthropic的Gavin Weinberg與前OpenAI員工Jasmine Wang，將就AI政策中的技術問題提供建議，主張不能只靠開發商自律確保安全。\n\n兩人認為，AI實驗室的競爭與商業壓力正在擠壓安全工作的優先順序。Weinberg向TechCrunch表示，AI能力正逼近超人類水準，但確保安全的方法仍落後；兩人都主張，在頂尖專家有信心能安全進行之前，不應追求遞迴自我改進。這些是兩人對技術進展與公司決策的判斷，並非已獲獨立驗證的結論。\n\nEncode目前共同推動加州SB 27法案，構想是賦予州政府逐步介入、要求開發降速的權力，包括限制前沿AI研發所用算力。法案也擬要求開發商在最後一次調整模型權重後，等待一段時間，才能用該模型推進前沿AI開發；等待期長度仍在研議，並非已定案的規範。\n\n另一項加州提案AB 1，則著重外部監督：要求大型前沿AI開發商接納由州政府指派的獨立安全評估人員，並賦予政府緊急停止模型訓練、部署或使用的權力。兩項提案分別從研發投入與開發節奏、獨立評估與緊急干預切入。\n\n對於安全讓位於競爭的批評，OpenAI反駁稱，管理層曾兩度暫停前沿模型訓練，也曾因未達安全標準延後模型發布。Anthropic執行長Dario Amodei則表示，公司已對使用能力顯著提升的模型推進後續研發設置14天等待期，並將下一款模型的預訓練延後至少六週。這些措施均為公司方面的說法；兩家公司都表達支持強制性前沿AI安全監管，但OpenAI未表明是否支持以法律限制開發節奏。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-        "published_at": "2026-12-12T18:00:00+00:00",
-        "reading_time_min": 2
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這場爭論的核心，是安全措施應由公司自行決定，還是轉為政府可強制執行的研發限制。算力上限、模型使用等待期與獨立評估，是不同的治理工具，不能將提案內容視為已生效的義務。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得TechCrunch報導節錄，來源標示為publisher-excerpt，並非全文。受訪者對公司內部決策的描述及公司所述安全措施，未另行獨立驗證；未取得所涉法案原文。"
-    },
-    {
-      "id": "2026-12-13-morning:event-17",
-      "original_id": "event-17",
-      "category": "security",
-      "is_headline": false,
-      "title_zh": "行事曆邀請成釣魚管道，陌生通知與假客服連結須留意",
-      "lede_zh": "行事曆邀請也可能成為竊取帳號或誘導下載惡意程式的入口。資安公司Sublime的資料顯示，2026年7月至8月，透過行事曆進行的網路釣魚攻擊增加逾十倍。這類威脅並非只出現在Apple裝置，連結至裝置的Outlook或Google行事曆也可能帶入垃圾邀請。\n\n常見警訊包括陌生寄件者、催繳款項或安全警告等製造急迫感的標題，以及假客服電話、免費獎品與可疑連結；一次湧入大量不明活動也是辨識線索。攻擊者可將釣魚內容藏在邀請的說明、地點或附件等欄位，誘使用戶前往假網站輸入帳密，或下載惡意程式。\n\n處理可疑邀請時，不應點擊其中的連結，也不要回覆接受、拒絕或可能參加。Apple行事曆使用者可透過垃圾邀請回報功能刪除事件，並檢查已訂閱的行事曆與行事曆帳號，移除不認識或不需要的項目。若已點擊連結或提供個人資料，應更改重要帳號密碼、啟用雙因素驗證，並進行安全檢查。\n\n另一道防線是減少邀請自動進入行事曆的機會。將iCloud行事曆邀請改由電子郵件接收，可先經過郵件垃圾訊息篩選，再由使用者手動確認；關閉Siri在行事曆內顯示建議，也能減少從垃圾郵件帶入活動的情況，但同時會失去部分原本有用的活動提醒。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2338551/how-recognize-stop-spam-calendar-invites-apple-devices/",
-        "published_at": "2026-12-12T22:30:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這類攻擊利用的是日常邀請流程與使用者對通知的信任。防護不只在刪除單一事件，也包括檢查訂閱來源、帳號與自動加入活動的設定。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得Engadget報導節錄，並非全文。攻擊增幅為報導所載Sublime統計，未取得其原始資料或另行驗證；現有資料不構成已確認Apple系統出現新漏洞的證據。"
-    },
-    {
-      "id": "2026-12-13-morning:event-07",
-      "original_id": "event-07",
-      "category": "ai-tools",
-      "is_headline": false,
-      "title_zh": "Codex持續模式支援多步驟任務，OpenAI提醒詞元用量可能增加",
-      "lede_zh": "OpenAI進一步說明Codex的Persistent Mode（持續模式）：使用者設定目標後，系統可持續推進多步驟工作，不必每完成一步就等待新的提示。OpenAI表示，這項隨Astra 6.3推出的功能會在發現改善空間時繼續迭代，但部分任務可能消耗顯著更多詞元，使使用者更快碰到用量上限。\n\n這項功能預設關閉。使用者須先在ChatGPT桌面版的「設定」進入「一般」啟用，再於對話中選擇GPT-6.3 Astra，點選推理滑桿旁的無限符號，並描述希望達成的結果。模式啟用後，選單會顯示「Persistent」，推理強度則維持固定。\n\nOpenAI以應用程式遷移為例，說明Codex可參照既有React Native應用程式，逐項將功能轉為Android的Kotlin版本與iOS的Swift版本。公司稱，使用者中途針對某項功能提出回饋後，Codex可在同一次執行中處理意見，再繼續尚未完成的遷移；原有權限與核准機制仍然適用。\n\n持續模式也能讓任務在等待外部回饋時保持開啟。使用者須指定檢查內容、變更後的應對方式與停止條件。OpenAI表示，兩次檢查之間的「Resting」休息狀態不消耗模型詞元，但重新檢查或採取行動時仍會計入用量。\n\n在操作上，OpenAI建議提示應交代預期成果、工具與相容性限制，並提供測試或指標作為完成標準。若目標尚未清楚，可先用／plan釐清需求，再啟動任務，讓長時間執行有明確的驗收依據。",
-      "bullets_zh": [],
-      "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-        "published_at": "2026-12-12T18:41:18+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "編輯分析：持續執行減少了逐步下指令的需求，但不代表可以省略驗收。明確的停止條件、權限設定與用量管理，仍是採用這類工具時的重要考量。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得The Decoder報導正文。功能、操作方式與自主執行能力依報導中的OpenAI說明整理，未另行取得官方文件，也未進行功能實測或詞元用量驗證。"
-    },
-    {
-      "id": "2026-12-13-morning:event-10",
-      "original_id": "event-10",
-      "category": "taiwan",
-      "is_headline": false,
-      "title_zh": "Megaspeed晶片流向調查：路透指黃樂卸任後仍參與業務數月",
-      "lede_zh": "新加坡雲端運算公司Megaspeed涉及的高階人工智慧晶片流向調查，出現關於實際經營權的新資訊。路透社調查指出，黃樂於2025年8月卸下高階主管職務後，仍深度參與公司業務數月。美國調查人員正追查她與Megaspeed是否涉嫌違反出口管制，將輝達高階AI晶片走私至中國。\n\n根據兩名知情人士及路透社檢視的公司紀錄，黃樂卸任後在上海經營與Megaspeed關係密切的「上海瓏騰智算數據集團」。其中一名人士表示，該公司負責處理Megaspeed伺服器與雲端運算服務的客戶及訂單；兩名消息人士另稱，黃樂雖無正式職稱，仍實際掌控瓏騰，直到2026年5月遭逼退。\n\n正式職務與實際參與程度，是這次揭露的主要差異。Megaspeed於11月表示，黃樂已在2025年8月30日離職，目前沒有擔任任何職務，但未說明她卸下的職位。兩名消息人士則稱，據他們了解，黃樂遭逼退前也掌控Megaspeed及其他中國關聯企業。\n\n另一條調查線涉及中國籍商人邵書偉。美國檢方12月8日起訴邵書偉，指控他代表Megaspeed，將採用輝達技術的伺服器轉運至中國；Megaspeed否認與他有關聯。路透社則發現，Megaspeed曾與邵書偉掌控的一家中國企業旗下子公司往來。上述轉運行為仍屬檢方指控，不能與已證實違法畫上等號。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社財經",
-        "url": "https://www.cna.com.tw/news/aopl/202612120177.aspx",
-        "published_at": "2026-12-12T21:46:27+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這起調查凸顯，判斷AI運算設備交易關係，不能只看主管名冊；實際接單、關聯企業與控制權也是重要查核線索，但仍須區分調查發現與司法認定。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依中央社已取得的報導節錄撰寫，內容轉述路透社調查；未取得路透社原文、公司紀錄或司法文件，亦未獨立查核相關指控及消息人士說法。"
-    },
-    {
-      "id": "2026-12-13-morning:event-18",
-      "original_id": "event-18",
-      "category": "taiwan",
-      "is_headline": false,
-      "title_zh": "育秀AI論文競賽揭曉，五封包觀測下的入侵偵測研究獲特優",
-      "lede_zh": "第2屆育秀AI數位科技研創論文競賽12月12日舉行決賽，由Reddy Ibrachim、Yu-Chih Lin、Hung-Chang三人團隊獲得特優，獎金為新台幣10萬元。獲獎論文聚焦五封包觀測邊界下的早期多模態入侵偵測，題目並涵蓋資料洩漏控制、可解釋人工智慧及CIC-IDS2017。\n\n競賽由育秀教育基金會贊助，與中華民國資訊管理學會合辦，並結合學會大型研討會同步進行。這次研討會共有150餘篇論文發表，其中52篇AI數位科技相關論文進入競賽初審，經複審選出8篇參加決賽，再透過現場簡報會審，評出特優1名、優等2名及佳作3名。\n\n研討會以「智慧永續：AI驅動的數位轉型新典範」為主題，討論資訊管理與數位韌性相關議題，並安排專題演講及產學論壇，涵蓋人工智慧、區塊鏈與機器學習等領域。資訊管理學會理事長蕭瑞祥表示，活動希望透過相關成果與觀點交流，促進資訊管理的跨領域研究。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社財經",
-        "url": "https://www.cna.com.tw/news/afe/202612120175.aspx",
-        "published_at": "2026-12-12T21:34:23+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "獲獎題目呈現人工智慧入侵偵測研究對有限觀測、資料洩漏控制與可解釋性的關注；競賽獎項與模型實際效能仍是不同層次的資訊，後者須有論文與實驗證據才能評估。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得中央社財經報導節錄，未取得獲獎論文全文、實驗方法或評測數據。研究內容僅依報導所列題目介紹，不能據此判定偵測成效或技術突破。"
+      "source_evidence_note_zh": "取得來源為TechCrunch AI與The Decoder兩篇報導節錄，非全文；未直接取得Anthropic調查原始報告或資料。安全訴求、依賴比例與研究限制均依已取得節錄整理。"
     }
   ],
   "breaking_news": [],
   "meta": {
-    "generated_at": "2026-12-13T07:16:34.802937+08:00",
-    "total_articles": 21,
+    "generated_at": "2026-12-14T07:10:08.332854+08:00",
+    "total_articles": 7,
     "schema_version": "2.0",
     "edition": "morning",
     "model": "gpt-6.1-sol",
     "source_mode": "publisher-articles",
     "reading_time_estimated": true
   },
-  "window_start": "2026-12-12T19:00:00+08:00",
-  "window_end": "2026-12-13T07:00:00+08:00",
+  "window_start": "2026-12-13T19:00:00+08:00",
+  "window_end": "2026-12-14T07:00:00+08:00",
   "publication": {
-    "published_at": "2026-12-13T08:00:54.850430+08:00",
-    "issue_sha256": "44b41e69edcc201f39e3ac56cb79eb47e2badd966be3007bcda63967f0385997",
-    "identity": "2026-12-13-morning",
+    "published_at": "2026-12-14T08:00:57.489995+08:00",
+    "issue_sha256": "aae0aa1386e82c503677193141709ff0efe762e9c1dd9f64c07eaecf7dbdd4b4",
+    "identity": "2026-12-14-morning",
     "legacy_archive_untouched": true
   }
 }
