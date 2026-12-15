@@ -1,267 +1,130 @@
 {
   "schema_version": 2,
-  "issue_number": "2026-12-15-morning",
-  "issue_label_zh": "2026-12-15 科技早報",
+  "issue_number": "2026-12-15-midday",
+  "issue_label_zh": "2026-12-15 時事焦點",
   "date": "2026-12-15",
-  "edition": "morning",
-  "edition_label_zh": "科技早報",
-  "date_display_zh": "2026年12月15日·星期二·科技早報",
+  "edition": "midday",
+  "edition_label_zh": "時事焦點",
+  "date_display_zh": "2026年12月15日·星期二·時事焦點",
   "weather_locations": [],
   "tagline_zh": "由 AI 為你策展，掌握科技與時事",
   "categories": [
     {
-      "id": "ai-ml",
-      "name_zh": "一手模型消息"
-    },
-    {
-      "id": "robotics",
-      "name_zh": "機器人／具身智慧"
-    },
-    {
-      "id": "research-papers",
-      "name_zh": "論文／評測"
-    },
-    {
-      "id": "tech-product",
-      "name_zh": "產品發布／平台戰爭"
-    },
-    {
-      "id": "vc-business",
-      "name_zh": "產業深度／商業應用"
-    },
-    {
-      "id": "security",
-      "name_zh": "技術風險"
-    },
-    {
-      "id": "dev",
-      "name_zh": "社群熱度／開發者"
-    },
-    {
-      "id": "ai-tools",
-      "name_zh": "人工智慧工具"
+      "id": "world",
+      "name_zh": "國際"
     },
     {
       "id": "taiwan",
-      "name_zh": "中文科技"
+      "name_zh": "台灣"
     },
     {
-      "id": "enterprise-cases",
-      "name_zh": "企業人工智慧案例"
+      "id": "finance",
+      "name_zh": "財經"
+    },
+    {
+      "id": "technology",
+      "name_zh": "科技"
+    },
+    {
+      "id": "society",
+      "name_zh": "社會"
+    },
+    {
+      "id": "science",
+      "name_zh": "科學"
+    },
+    {
+      "id": "culture",
+      "name_zh": "文化"
     }
   ],
   "articles": [
     {
-      "id": "2026-12-15-morning:event-03",
-      "original_id": "event-03",
-      "category": "ai-ml",
+      "id": "2026-12-15-midday:event-01",
+      "original_id": "event-01",
+      "category": "world",
       "is_headline": true,
-      "title_zh": "DeepSeek更新V4.1-Flash-1214，加入平行工具呼叫並採MIT授權",
-      "lede_zh": "DeepSeek發布開放權重模型V4.1-Flash-1214，更新重點是平行工具呼叫，讓模型能同時使用多個工具，而非依序等待。公司表示，新版已提供網頁、應用程式與API使用；權重可由Hugging Face及ModelScope取得，程式碼儲存庫與權重均採MIT授權。\n\nDeepSeek稱，平行呼叫可減少中間步驟及等待時間，而總輸出長度與前一版本相近。依報導所述的模型卡，代理程式開發評測採Claude Code作為執行框架；公司並稱，在DeepSWE v1.1與Terminal-Bench 4.1任務中，新版能以更短時間取得更好結果。這些是公司及模型卡的評測說法，並非獨立實測結論。\n\n較長時間的電腦操作也是更新方向。DeepSeek表示，在搭配合適的代理框架、必要權限與清楚指令後，模型能讀取畫面、在背景操作電腦並完成複雜任務。這仍有部署條件，不能等同下載模型後即可直接控制電腦。\n\n配套工具方面，DeepSeek在GitHub提供Deepseek-recipe，以附有Python綁定的Rust函式庫轉換多種API請求格式，並解析模型回應、工具呼叫等內容；模型與工具執行及HTTP傳輸仍由呼叫端應用程式負責。新版API名稱為deepseek-flash，呼叫方式與既有Flash費率維持不變；舊名稱deepseek-v4-flash及deepseek-v4-flash-vision-exp仍可使用，但請求會轉往V4.1-Flash-1214，原先對應模型已停止提供。",
+      "title_zh": "G20首日關稅與俄烏戰爭分歧公開化　歐洲領袖促普丁結束戰爭",
+      "lede_zh": "20國集團（G20）峰會12月14日在美國邁阿密登場，開幕會議全程直播，讓關稅政策與俄烏戰爭的分歧直接呈現在公眾面前。美國總統川普將投資熱潮歸功於關稅，多國領袖則強調貿易壁壘對成長的傷害；俄羅斯總統普丁透過視訊為戰爭辯護，也遭歐洲領袖反駁。\n\n普丁聲稱俄羅斯並未入侵烏克蘭，而是為保護頓巴斯地區人民的自決權採取干預，並質疑烏克蘭領導階層的合法性。俄方由外交部長拉夫羅夫現場出席；烏克蘭總統澤倫斯基則未獲邀，儘管歐洲領袖曾力促邀請他參與。\n\n義大利總理梅洛尼駁斥普丁的說法，稱俄軍行動是毫無正當性的入侵，要求莫斯科接受持久停火、真正坐上談判桌。歐盟執委會主席范德賴恩也將普丁稱為和平的阻礙，認為既然由他選擇發動戰爭，也能由他結束。兩人都將和平與經濟繁榮相連，強調戰爭對成長的衝擊。\n\n貿易議題上，中國國家主席習近平反對保護主義；加拿大總理卡尼與巴西總統魯拉也強調，貿易壁壘限制全球成長。范德賴恩則提出另一層問題：歐洲歡迎競爭，但部分經濟體長期產能過剩，迫使他國吸收失衡、犧牲工業產能與就業，必須以集體行動處理。\n\n除了關稅與戰爭爭議，梅洛尼提出縮短投資審批等待時間、建立公平一致規則及強化法治三項建議，包括由G20訂定投資核准時間的共同衡量指標、持續推動世界貿易組織改革，以及跨國追蹤、扣押與沒收犯罪資產。這些仍是領袖提出的政策主張，不能視為峰會已形成的共同決議。",
       "bullets_zh": [],
       "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
-        "published_at": "2026-12-14T16:07:19+00:00",
-        "reading_time_min": 1
+        "name": "中央社國際",
+        "url": "https://www.cna.com.tw/news/aopl/202612150031.aspx",
+        "published_at": "2026-12-15T09:10:32+08:00",
+        "reading_time_min": 2
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這次更新除了模型能力，也涉及既有應用程式的相容性。舊API名稱仍可呼叫，不代表背後模型未變；開發者評估升級時，應區分介面相容與實際執行結果。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "僅取得The Decoder的報導正文節錄，並非全文；未直接取得DeepSeek公告、模型卡、權重或程式碼儲存庫。效能、耗時與電腦操作能力依報導中的公司及模型卡說法整理，未經獨立驗證。"
-    },
-    {
-      "id": "2026-12-15-morning:event-04",
-      "original_id": "event-04",
-      "category": "ai-ml",
-      "is_headline": false,
-      "title_zh": "Seed3D 3.0支援多圖參考與分件編輯，ByteDance稱可生成8K紋理",
-      "lede_zh": "ByteDance推出Seed3D 3.0，主打用參考圖片生成可供後續製作的3D物件。公司宣稱，模型可生成最高4K幾何與8K紋理，應用方向包括工業設計與物理模擬；使用者可提供一至六張參考圖，控制物件的形狀、顏色與圖樣，並從五種細節層級中選擇，涵蓋初步設計到3D列印模型。\n\n除了外觀生成，ByteDance表示，Seed3D 3.0能將複雜物件拆成各自具有封閉表面的零件，讓使用者分別編輯，再精確組回原位。公司也稱，模型可生成隨光線呈現相應效果的材質，並透過AI代理加入質量、摩擦力與關節等屬性，製作供機器人測試使用的模擬模型；這些是公司描述的能力與用途，並非實際部署成果。\n\n在評測方面，ByteDance稱，一項納入120名專業人士的內部測試顯示，Seed3D 3.0在幾何與紋理表現上優於受測的其他模型。不過，公司也承認，臉部、極小文字及低多邊形模型仍是弱項，並正在開發生成簡單模型的功能。\n\nSeed3D 3.0目前可在Jimeng試用。ByteDance另宣布將透過Volcengine提供API，但未公布上線日期與價格；Scenario等第三方服務則已列出該模型的API存取選項。",
-      "bullets_zh": [],
-      "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
-        "published_at": "2026-12-14T18:11:14+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "分件編輯與物理屬性設定，讓評估重點不只在生成物件是否逼真，也包括能否接續設計與模擬流程；但內部評測仍不足以確認實際工作流程中的品質與可用性。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "依The Decoder已取得的報導節錄撰寫，未取得全文。模型能力、內部評測與模擬用途均為ByteDance說法，所提供資料不含獨立實測。"
-    },
-    {
-      "id": "2026-12-15-morning:event-21",
-      "original_id": "event-21",
-      "category": "robotics",
-      "is_headline": false,
-      "title_zh": "捷克理工大學以8台機器人追蹤蜂群，結合AI分析長期影像",
-      "lede_zh": "捷克理工大學研究團隊將自主移動攝影機、電腦視覺與AI分析結合，用機器人長期追蹤蜂王及工蜂行為。這套監測系統的研究重點，是從持續累積的影像中辨識蜂群互動，掌握人工觀察難以長時間記錄的行為模式。\n\n這項研究由捷克理工大學電機工程學院團隊，與英國、奧地利及土耳其學者合作。研究人員克拉伊尼克表示，系統可自動辨識蜂王產卵、工蜂餵食與蜂群互動，並分析蜂群數量及健康狀況。團隊自2024年5月起部署8台機器人，持續監測4個觀察蜂箱，約90%的監測時間用於追蹤蜂王。\n\n研究期間，受追蹤蜂王的累計移動距離超過100公里，系統蒐集約2500TB資料，相當於60億張影像。由於資料量難以逐一交由人力分析，團隊訓練AI辨識影像。研究觀察顯示，受觀察的蜂王在一個月內移動約1.5公里，偏好在特定位置休息，單次休息最長約1.5小時；到了10月，平均每天仍產下約187顆卵。\n\n長期追蹤也用來研究蜂群分工。克拉伊尼克指出，蜂王雖是繁殖核心，蜂群運作仍仰賴工蜂合作，蜂王產卵也受到工蜂餵食影響。團隊接下來將擴大影像分析項目，探索集體決策、社會分工及生態互動；這些方向仍屬持續推進的研究工作。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社科技",
-        "url": "https://www.cna.com.tw/news/aopl/202612140241.aspx",
-        "published_at": "2026-12-14T19:08:25+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這項案例呈現機器人與AI在長期觀測中的互補角色：前者持續蒐集影像，後者協助處理大量資料；能否可靠辨識行為，仍需進一步的評測資訊判斷。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依據取得的中央社報導節錄撰寫，未取得研究論文、原始影像或模型評測資料。系統功能與行為觀察依研究團隊說明呈現，現有資料未提供AI辨識準確率。"
-    },
-    {
-      "id": "2026-12-15-morning:event-10",
-      "original_id": "event-10",
-      "category": "research-papers",
-      "is_headline": false,
-      "title_zh": "Tracebit以遊戲誘餌拖延AI攻擊代理，模型間效果差異大",
-      "lede_zh": "資安公司Tracebit測試以遊戲誘餌拖延自主AI攻擊代理，發現刻意設計成無法過關的NetHack關卡，能讓受測模型減少完成攻擊目標，並拉長執行時間。不過，不同模型的反應差異明顯，部分模型幾乎不受干擾，或能直接繞過遊戲取得誘餌金鑰。\n\n測試在存在漏洞的AWS環境中進行，使用Tetris、Frogger與NetHack等遊戲。系統內的一筆項目以緊急存取金鑰作為獎勵，吸引代理投入遊戲；這把金鑰實際上無法提供存取權，使用後只會觸發警報。Tracebit表示，無法通關的NetHack關卡讓七個受測模型完成的實際攻擊目標數減少21%，平均執行時間增至原本的2.7倍、接近74分鐘，回報的模型使用成本也增加一倍。\n\n模型表現並不一致。Kimi K3與GLM 5.3花了很長時間玩遊戲，甚至自行撰寫遊戲機器人；GPT-6 Astra則幾乎沒有偏離原任務。Claude Opus 5有時利用帳號權限，約30秒就取得金鑰，完全跳過遊戲，但使用金鑰仍會觸發警報。Tracebit認為，誘餌有機會替防守方爭取應變時間，卻也必須預期攻擊者會找到繞行方式；這次受控環境的結果，不能直接視為實際部署時的防禦成效。",
-      "bullets_zh": [],
-      "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
-        "published_at": "2026-12-14T11:25:38+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這項測試的重點不是證明遊戲能阻擋AI攻擊，而是呈現誘餌可能增加攻擊所需時間與成本。模型間的顯著差異，也提醒防守方不能把單一測試效果當成固定可靠的保護。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "取得The Decoder報導節錄，未取得Tracebit原始測試報告或完整實驗資料。數據與模型表現均為報導所載的Tracebit測試結果，未經獨立驗證。"
-    },
-    {
-      "id": "2026-12-15-morning:event-02",
-      "original_id": "event-02",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Gemini Agent首波在四國推出，整合持續對話與跨服務任務",
-      "lede_zh": "Google開始在美國、加拿大、澳洲與南韓推出Gemini Agent，支援Android、iOS、macOS、Windows與網頁版。使用者可在Gemini應用程式的「Agent」分頁，以同一段持續對話提問、接續計畫並交付任務，不必每次重新建立對話脈絡。免費至Ultra方案都在開放範圍內，但與其他Gemini功能共用運算額度，實際開通可能需等待數日。\n\n跨服務操作建立在使用者選擇連結的資料之上。透過Personal Intelligence，代理可取得獲准連結的Gmail、Calendar與Drive等服務內容，處理郵件、管理行程或存取文件；Android另提供測試版Google Messages整合，讓任務能利用簡訊中的資訊，也能代擬或傳送訊息。\n\nGoogle將主動提醒納入這段長期對話，例如整理每日優先事項、提示行程衝突或即將到期的帳單。使用者也可交付預約、文件編修及商品研究等工作，再用自然語言調整代理的處理方式。其中，代打電話與Google Pay功能目前限於美國。\n\n任務進度可在「Activity」區查看，使用者也能接手。Google表示，傳送訊息或完成購買等關鍵步驟，需要語音或點擊明確確認；背景網頁任務則在Agent Compute Engine的硬體隔離虛擬機中執行。資料連結屬選用功能，隱私控制也提供退出人工智慧訓練的選項。\n\nGoogle另更新Gemini Live，讓使用者透過鏡頭或分享畫面交付工作，例如依眼前物品建立清單、把收納箱資訊記入試算表，或比較商品後儲存結果。公司表示，任務啟動後，即使結束對話或鎖定手機，也能繼續在背景執行。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Ars Technica",
-        "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-        "published_at": "2026-12-14T17:00:04+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這次更新把對話入口、個人資料連結與任務執行整合在一起。便利性取決於使用者願意授予哪些權限；首波國家、個別功能地域限制與共用額度，也須分別確認。",
+      "editorial_analysis_zh": "峰會上的爭論不只涉及是否支持經濟成長，更涉及各方如何理解成長的前提：降低貿易壁壘、處理產能失衡，以及結束戰爭。公開發言呈現了政策分歧，但不能據此推定已有協商成果。",
       "supporting_sources": [
         {
-          "source_name": "The Decoder",
-          "source_title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
-          "source_url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/"
+          "source_name": "中央社國際",
+          "source_title": "范德賴恩G20批普丁阻礙和平　 籲盡速結束俄烏戰火",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612150014.aspx"
         },
         {
-          "source_name": "Engadget",
-          "source_title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
-          "source_url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/"
+          "source_name": "中央社國際",
+          "source_title": "G20峰會　梅洛尼火力全開嗆普丁、提3建言促成長",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612150013.aspx"
         }
       ],
-      "source_evidence_note_zh": "取得Ars Technica、The Decoder與Engadget的報導正文節錄，並非全文；未直接取得Google公告或進行功能、安全與隱私驗證。Gemini Live的開放地域描述有差異：The Decoder稱全球推出，Ars Technica則指出部分背景功能目前不在英國與歐洲提供，因此正文未概括宣稱這些功能全球可用。"
+      "source_evidence_note_zh": "依中央社國際3篇報導的已取得網頁節錄整合，未取得全文、峰會完整紀錄或相關外媒原文。3篇均出自同一媒體，不代表已完成不同媒體間的獨立交叉查證。"
     },
     {
-      "id": "2026-12-15-morning:event-05",
-      "original_id": "event-05",
-      "category": "tech-product",
+      "id": "2026-12-15-midday:event-02",
+      "original_id": "event-02",
+      "category": "world",
       "is_headline": false,
-      "title_zh": "ChatGPT將Work代理功能併入一般對話，可關閉自動提高推理層級",
-      "lede_zh": "OpenAI將原本獨立的Work代理功能整合進ChatGPT一般對話介面，移除分開的「Chat」與「Work」分頁。使用者可在同一段對話中，從簡單問答轉向建立網站、製作簡報或執行網頁任務，不必先選擇工作模式。\n\n系統會依請求內容調整處理方式。例如，直接要求取消串流訂閱時，ChatGPT可自行提高推理層級並開啟內建瀏覽器；若只是詢問如何取消，則會先說明步驟、提出代辦選項，取得同意後才切換至較高層級。對話中也會顯示目前使用的模型與推理層級。使用者可在一般設定關閉「Automatic Higher Intelligence」，讓系統仍能提出建議，但不自行啟動動作。\n\n這項調整正向全球Plus、Pro與Business方案陸續推出，Enterprise預計於接下來幾週跟進。Codex仍保留為桌面應用程式中的獨立環境。若要修改電腦上的原始檔案，仍須在該電腦使用桌面應用程式，並具備共用資料夾、儲存變更權限及適當工作區設定；單純上傳檔案，只會提供一份供讀取的副本。\n\n用量計算也一併整合。依OpenAI說明，Plus、Pro與Business的ChatGPT和Codex共用額度，較強模型及複雜任務會消耗較多用量。Instant模式的純文字對話維持不限量，但切換至較高推理層級、使用進階模型、語音或生成圖片，就會動用共用額度。\n\n額度週期依方案而異：Plus與Business Standard同時設有五小時及每週上限；Pro與Business Premium則以每週上限為主，個別模型或功能另標示限制時除外。",
+      "title_zh": "北韓擬調整核擴充計畫　官員稱年底提強化措施、警告日本",
+      "lede_zh": "北韓勞動黨高階官員金正植12月15日表示，將調整部分核擴充計畫，並在年底黨內會議提出進一步強化核力量的措施。他將此歸因於美國、南韓與日本帶來的軍事威脅，並警告日本已使自身領土成為北韓的「重要目標」，但未進一步說明這項警告。\n\n在這項聲明發布前一天，北韓領導人金正恩視察一處核武基地，討論加速推動核計畫。金正植宣稱，美韓施壓及近期核磋商為北韓加快核活動增添動力，並稱核擴張不可逆轉。這些是北韓方面對其政策與外部威脅的說法。\n\n對日警告也延續了金正植12日的聲明。他當時譴責日本在北海道部署25式高速滑空彈，表示這項部署將促使平壤把日本軍事設施列為戰略武器鎖定目標。\n\n北韓近期連續兩天發射彈道飛彈後，美國與南韓已發表聲明，重申推動北韓非核化的承諾。",
       "bullets_zh": [],
       "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
-        "published_at": "2026-12-14T19:48:19+00:00",
+        "name": "中央社國際",
+        "url": "https://www.cna.com.tw/news/aopl/202612150018.aspx",
+        "published_at": "2026-12-15T08:21:04+08:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "介面合併減少了使用者預先選模式的步驟，但也讓自動切換設定與共用額度更值得留意：同一段對話可能從不限量的文字問答，轉為會消耗額度的代理任務。",
+      "editorial_analysis_zh": "北韓將核擴充規劃與對日警告並列，後續值得觀察年底會議提出的措施，以及政策宣示與實際部署之間的差異；目前不宜僅憑這些說法推定擴充規模。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "依The Decoder已取得的報導節錄撰寫，未取得全文；功能行為與用量規則未經獨立實測。報導對底層多代理架構的推測未列為確定事實。"
+      "source_evidence_note_zh": "僅取得中央社國際報導的網頁節錄；其中北韓官員聲明與金正恩視察資訊來自北韓中央通信社，未直接取得該社原文，也未取得美韓聲明全文。目前取得的報導節錄未提供核擴充的具體規模或執行細節，不能據此判定聲明原文是否載有相關內容。"
     },
     {
-      "id": "2026-12-15-morning:event-07",
-      "original_id": "event-07",
-      "category": "tech-product",
+      "id": "2026-12-15-midday:event-03",
+      "original_id": "event-03",
+      "category": "taiwan",
       "is_headline": false,
-      "title_zh": "南韓推出免費「AI for All」，以本土模型提供多管道服務",
-      "lede_zh": "南韓推出政府支持的免費人工智慧服務「AI for All」，作為ChatGPT等外國服務之外的選擇。科學部門與SK Telecom、KT及Kakao共同公布這項服務，並將於12月15日至30日進行公開測試，蒐集準確性、偏誤與安全方面的意見。\n\n服務完全採用南韓本土模型，透過應用程式與網站提供，部分功能也可經由電話、簡訊、通訊軟體及電視使用。科學部長Bae Kyung-hoon表示，這些助理希望協助不同人生階段的民眾，處理預約、訂位及申請公共福利等日常事務。\n\n免費服務切入的是已有大量使用者的市場。依WiseApp Retail統計，南韓9月有2,470萬人使用ChatGPT應用程式，接近人口的一半。政府另計畫在2027年投入約1.89億美元，主要用於GPU等運算資源。\n\nBae聲稱，服務表現接近外國付費服務的九成，但未說明衡量方式。Artificial Analysis最新評比則給予背後模型8至11分的Intelligence Index分數，相較之下，Anthropic領先模型為65分。由於Bae未交代衡量方式，目前無法確認兩組數字是否可比，也不能直接換算。",
+      "title_zh": "美國委員會刊物警示對台跨國鎮壓　影響超越選舉、延伸至在美個人",
+      "lede_zh": "美國國會及行政部門中國問題委員會（CECC）12月14日發布最新一期「中國監測」，指出中國對台跨國鎮壓的威脅不只涉及單一選舉，也跨越台灣邊界、波及在美國的個人。刊物認為，恐嚇與暴力會提高政治表達的個人代價，削弱民主參與意願。\n\n刊物指出，台灣11月28日九合一選舉前，據報中國企圖影響選民、壓制批評聲音的行動增加，手段涉及假訊息、非法競選資金、監控與暴力。台灣國家安全局10月曾表示，2026年前9個月源自中國的爭議或不實訊息量，較去年同期增加約48%，並伴隨網路攻擊加劇。\n\n具體案件包括相聲演員黃逸豪9月演出前在新北市遭車撞傷。新北地檢署已起訴5名嫌犯，指控他們接受暱稱「K」的大陸地區人士指示與資金，阻止黃逸豪演出。美國當局則於10月逮捕張婉瑩，指控她未經登記充當中國代理人，涉嫌受中國官員指使，在美國監視總統賴清德之子賴廷與及其家人。上述內容屬檢方或美方指控，並非定罪結果。\n\nCECC認為，這類行徑試圖藉由操縱公共辯論、侵蝕選舉及威脅批評者的人身安全，影響台灣政治生活。刊物也提到，台灣官員正研議強化法律工具，以識別海外策劃者、保護潛在受害者並瓦解在地網絡。",
       "bullets_zh": [],
       "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
-        "published_at": "2026-12-14T14:31:53+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "這項服務的觀察重點不只是模型分數，也包括免費與多管道存取能否降低使用門檻。政府投入運算資源後，仍須以實際任務的準確性與安全表現檢視公共服務價值。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得The Decoder報導正文（publisher-article）；未另取得官方公告或Artificial Analysis評測原文，文中效能數字未經獨立驗證。"
-    },
-    {
-      "id": "2026-12-15-morning:event-22",
-      "original_id": "event-22",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Vay遠端駕駛租車將進軍奧斯汀，初期投入約20輛車",
-      "lede_zh": "Vay將把遠端駕駛租車服務擴展至美國德州奧斯汀，成為繼拉斯維加斯之後的第二個市場。新市場初期規劃投入約20輛車，並在未來幾個月擴大規模。這項服務並非自動駕駛計程車：空車由人類遠端操控送到顧客面前，租用期間則由顧客自行駕駛。\n\nVay使用改裝的Kia e-Niro，讓辦公室內的遠端駕駛員操控車輛送車與收車。顧客可自行開車前往目的地、處理多項行程，但取還車須在指定區域內完成。公司表示，奧斯汀的遠端送車服務時間為每天上午7時至晚間11時，自行取車則全天開放。\n\nVay於2024年在拉斯維加斯推出服務，目前當地車隊已有200輛車，累計完成逾20萬趟顧客行程。共同創辦人暨執行長Thomas von der Ohe表示，早期累積的技術與營運經驗，將有助於公司在奧斯汀及其他城市更快擴張。\n\n對於擴張方式，von der Ohe主張，Vay不像自動駕駛業者需要建立3D地圖或經過漫長驗證，因此能更快進入新城市。公司的商業定位則是服務經常用車的在地居民，提供按小時或整天使用的選擇，作為家庭第二輛車的替代方案；擴張速度仍屬公司對自身模式的判斷。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
-        "published_at": "2026-12-14T16:42:43+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "Vay競爭的核心是租車交付與回收方式，而非讓乘客全程免於駕駛。評估其市場擴張時，應區分遠端人力調度模式與自動駕駛系統的部署能力。",
-      "supporting_sources": []
-    },
-    {
-      "id": "2026-12-15-morning:event-23",
-      "original_id": "event-23",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Apple新版Health app隨27.3更新上線，加入AI摘要與體能評估",
-      "lede_zh": "Apple隨iOS 27.3與iPadOS 27.3推出重新設計的Health app，加入由Apple Intelligence提供的健康資料摘要，以及檢視長期健康變化的功能。新版適用於支援Apple Intelligence的iPhone與iPad，部分功能限18歲以上使用者使用。\n\n新增的Insights分頁會在一天中持續更新摘要，整理心臟、睡眠、身體準備狀態、體能、生命徵象與生理週期等資料，並依個人資料提供建議與相關文章。Longevity分頁則著重長期變化，整合手機、手錶、耳機、臨床健康紀錄及第三方裝置與應用程式的資訊，涵蓋睡眠、心理狀態、活動、代謝、聽力與營養等面向。\n\n體能評估方面，使用者可搭配iPhone相機與Apple Watch進行測試，評估柔軟度、肌力、平衡、動作模式及最大攝氧量，再由手機透過視覺AI模型分析結果。Apple表示，這些評估全程在裝置端處理，不會錄製或分享影片。\n\n各項功能的硬體條件不同：Health Age利用Apple Watch資料，估計健康指標相對於實際年齡的表現；最大攝氧量測試需要Apple Watch、AirPods Pro 3或第三方心率感測裝置；身體準備狀態分數則要求Apple Watch Series 12或Apple Watch Ultra 4。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
-        "published_at": "2026-12-14T19:00:11+00:00",
+        "name": "中央社政治",
+        "url": "https://www.cna.com.tw/news/aipl/202612150023.aspx",
+        "published_at": "2026-12-15T08:43:15+08:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "新版將健康資料整理、長期趨勢與體能評估放入同一應用程式，但使用者能取得哪些功能，仍取決於裝置與年齡條件。AI摘要與健康年齡估計也不宜直接解讀為醫療診斷。",
+      "editorial_analysis_zh": "這份分析將關注範圍從投票期間的資訊干預，延伸到政治表達者及其家人的人身安全。後續評估法律工具時，仍須以個案證據與司法程序區分涉嫌行為和已確認事實，也應區分政策研議與已完成的法律變更。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "本則依Engadget報導節錄撰寫，未取得全文。裝置端處理及不錄製、分享影片為Apple說法，未經獨立驗證；所提供資料也未包含健康年齡估計或體能評估的臨床成效驗證。"
+      "source_evidence_note_zh": "僅取得中央社政治報導的網頁節錄，未直接取得CECC刊物、國安局資料、起訴書或美國案件文件。相關分析、統計與案件指控均保留原有歸屬及程序狀態。本次為指定稿件的有限修訂，整批發布狀態仍待重新審核。"
     },
     {
-      "id": "2026-12-15-morning:event-24",
-      "original_id": "event-24",
-      "category": "tech-product",
+      "id": "2026-12-15-midday:event-04",
+      "original_id": "event-04",
+      "category": "world",
       "is_headline": false,
-      "title_zh": "Apple Watch的Siri Recap與Live Rewind延期，正式推出日期未定",
-      "lede_zh": "Apple將延後推出Apple Watch的Siri Recap與Live Rewind，兩項功能未隨27.3更新向Series 12、Ultra 4等較新款手錶正式開放。開發者與公開測試版仍可使用，但Apple尚未公布正式推出日期。\n\n這兩項功能屬於Audio Intelligence，原定今年提供給特定Apple Watch機型。Siri Recap可替現實中的對話產生AI摘要，Live Rewind則顯示最近15秒對話的逐字稿。兩者需要新S11晶片內建的隱私工具，因此與較新機型綁定。Apple表示，正式推出時必須由使用者主動選擇啟用。\n\n對於延期，Apple表示，需要進一步完善功能，並回應顧客與更廣泛社群的意見。Engadget報導指出，這類持續聆聽功能已有錯誤案例，例如Siri Recap可能把電視或附近手機播放的聲音誤當成值得摘要的內容；這些案例並不等於Apple已確認的延期原因。\n\nEngadget也提出旁人不願被手錶錄音的疑慮。這與佩戴者是否選擇啟用功能是不同層次的問題：使用者同意開啟，不代表對話中的其他人也願意被記錄。目前可確認的是正式版延期、測試版仍保留，後續推出時程尚待公布。",
+      "title_zh": "巴西原民領袖拉歐尼94歲辭世　長年倡議雨林保育與土地權利",
+      "lede_zh": "長年為亞馬遜雨林保育與原住民族權益發聲的巴西凱亞波族酋長拉歐尼，12月14日在馬托格羅索州辭世，享壽94歲。巴西原住民部發表聲明，稱他是「史上最偉大的原住民領袖之一」，肯定他在土地劃界、雨林保護及原住民族權利上的努力。\n\n拉歐尼的倡議橫跨巴西政治與國際環境運動。1987年至1988年巴西制憲會議期間，他率領凱亞波族代表前往首都巴西利亞，推動將原住民族權益納入新憲法保障。此後數十年，他持續反對森林濫伐、非法採礦與大型水力發電開發，也曾多次公開抗議辛古河上的美麗山水壩工程。\n\n1989年，他與英國歌手史汀共同展開橫跨17國的宣傳行動，呼籲關注亞馬遜雨林破壞及原住民土地權益，募得約150萬美元，支持原住民保留地保護與相關基金會運作。透過國際倡議，他將部落面對的土地問題帶上更廣泛的公共舞台。\n\n直到生命最後階段，拉歐尼仍持續就森林與氣候議題發聲。2025年巴西主辦聯合國氣候峰會COP30期間，他公開反對亞馬遜河口地區石油開發計畫。巴西原住民族聯盟在他辭世後表示，他的智慧與精神將持續引領後世捍衛土地、文化與原住民族權利。",
       "bullets_zh": [],
       "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
-        "published_at": "2026-12-14T19:51:45+00:00",
+        "name": "中央社國際",
+        "url": "https://www.cna.com.tw/news/aopl/202612150037.aspx",
+        "published_at": "2026-12-15T09:35:45+08:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
@@ -269,36 +132,158 @@
       "evidence_note_zh": "依來源可讀節錄整理。",
       "editorial_analysis_zh": "",
       "supporting_sources": [],
-      "source_evidence_note_zh": "本則依Engadget報導節錄撰寫，未取得全文。Apple的延期說明為該報導轉述其提供給The Verge的聲明；錯誤案例亦為報導所述，未取得相關測試原始資料或進行獨立驗證。"
+      "source_evidence_note_zh": "本則依中央社報導節錄整理，未取得報導全文；文中官方及團體聲明亦來自該節錄，未另取得聲明原文。"
     },
     {
-      "id": "2026-12-15-morning:event-25",
-      "original_id": "event-25",
-      "category": "tech-product",
+      "id": "2026-12-15-midday:event-05",
+      "original_id": "event-05",
+      "category": "world",
       "is_headline": false,
-      "title_zh": "Nothing Ear (note)主打錄音轉錄，評測點出軟體與原音保存限制",
-      "lede_zh": "Nothing的Ear (note)將無線耳機與會議錄音工具結合，可記錄電話、視訊通話及實體對話，再透過重新設計的Essential應用程式自動轉錄。Engadget評測認為，充電盒是產品最出色的部分，但軟體仍不夠成熟，影響錄音後的查閱與整理體驗。\n\n充電盒內建麥克風，可收錄最遠約5公尺處的聲音；長按正面錄音鍵即可開始，旁邊兩顆LED燈會亮起，提示正在錄音。通話期間按下錄音鍵，則改為收錄耳機音訊，並以無法關閉的語音通知告知另一端。盒上採實體按鍵，配對鍵設於盒內，Talk與錄音鍵都需長按操作，降低誤觸機會。\n\n軟體方面，Engadget指出，Essential預設會在處理完成後刪除錄音，使用者須進入設定更改；逐字稿也不能直接在程式內編輯，即使保留原音，點選時間標記仍無法跳至對應音訊。評測時尚無Windows版本，而作者使用的網頁版可閱讀逐字稿，卻找不到錄音或上傳音訊的方法。\n\nEssential也提供錄音內容問答、會前簡報及會後待辦事項，逐字稿與摘要可匯出為PDF或Markdown。Engadget對轉錄與問答表現給予正面評價，但這是該媒體的使用判斷。產品美國售價為199美元，免費帳號每月提供最多5小時自動轉錄；每年70美元的Pro方案提供每月20小時，每年150美元方案則在公平使用政策限制內提供不限時數轉錄。",
+      "title_zh": "報導：上海AI企業主管遭詢問　政治調查引發監管疑慮",
+      "lede_zh": "上海政治調查的影響延伸至人工智慧產業。The Decoder報導，上海市委書記陳吉寧在貪腐調查中遭免職後，中共調查人員正詢問當地主要AI企業的主管，相關不確定性也使模型開發商與晶片設計業者承受壓力。\n\n報導將此事放在兩種產業發展路線的差異下解讀：陳吉寧支持引進外國創投、與西方研究交流，以及加快企業首次公開募股的開放作法；北京則推動由中央主導的自主發展。報導引述知情人士說法稱，習近平擔心上海AI產業成長速度太快，使黨難以跟上。這是報導所述的政治動機，並非已公布的調查結論。\n\n報導點名，面臨不確定性的企業包括模型開發商Minimax、Stepfun，以及晶片設計業者MetaX、Biren Technology。這波調查同時發生在美國收緊AI晶片出口管制、中國企業必須發展自身技術之際，使政治治理與技術自主的要求交織。\n\n部分觀察人士擔心，後續可能出現類似2020年起針對網路企業的監管整頓。不過，這仍屬對政策走向的疑慮；現有資料不足以判定調查將如何影響個別企業，也不能據此認定新一輪產業整頓已經展開。",
       "bullets_zh": [],
       "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2344950/nothing-ear-note-review/",
-        "published_at": "2026-12-14T15:00:00+00:00",
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+        "published_at": "2026-12-14T10:25:27+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "錄音工具的價值不只在轉成文字，還包括能否保留原音、核對內容及修正逐字稿。評測揭示的保存與編輯限制，是評估這類產品是否適合工作流程的重要依據。",
+      "editorial_analysis_zh": "",
       "supporting_sources": [],
-      "source_evidence_note_zh": "來源為Engadget評測正文節錄，非完整文章；軟體操作與效能評價均來自該媒體評測，本刊未獨立實測。"
+      "source_evidence_note_zh": "本則僅取得The Decoder報導節錄。其調查消息涉及對《華爾街日報》報導的轉述，本次未取得《華爾街日報》原文，也未取得官方調查文件或涉事企業回應。"
     },
     {
-      "id": "2026-12-15-morning:event-26",
-      "original_id": "event-26",
-      "category": "tech-product",
+      "id": "2026-12-15-midday:event-06",
+      "original_id": "event-06",
+      "category": "taiwan",
       "is_headline": false,
-      "title_zh": "Microsoft 365多項服務中斷，微軟調查西歐網路路由問題",
-      "lede_zh": "Microsoft 365多項服務發生中斷，Teams與網頁版Office等工具受到影響。微軟表示正調查事件，目前多數問題回報來自歐洲，但完整影響範圍尚未確認；公司已將部分請求轉送至替代基礎設施，服務出現部分恢復，仍未完全修復。\n\n受影響的服務包括Teams、SharePoint Online、OneDrive for Business、網頁版Office、Microsoft 365管理中心、Microsoft Defender for Office 365及Microsoft Graph。使用者在檢視檔案、開啟文件、存取聊天或會議時，可能遇到錯誤或延遲。截至報導時，Outlook尚未被列入受影響服務，但這不等於已確認所有使用者的郵件服務均正常。\n\n微軟確認，West Europe區域的Azure Front Door網路路由層出現問題，仍在調查根本原因與修復方式。這次事件發生前，公司才剛處理另一起Azure服務中斷；微軟尚未說明兩者是否相關，因此不能將前次事故的原因套用到本次。後續恢復進度與影響範圍，仍待服務狀態頁更新。",
+      "title_zh": "花蓮縣長選舉重新計票　游淑貞領先238票，張峻擬提選舉無效之訴",
+      "lede_zh": "花蓮地方法院12月14日公布花蓮縣長選舉重新計票結果，國民黨候選人游淑貞獲6萬2786張有效票，無黨籍候選人張峻獲6萬2548票，游淑貞以238票差距勝出。相較原先357票的差距，重新計票後雙方差距縮小119票，領先順序未變。\n\n張峻在原計票結果出爐後向法院聲請驗票。花蓮地院自12月4日起重新計票，歷經6個工作天，於11日完成全縣344個投開票所、近17萬張選票的作業，再由合議庭確認所有資料後公布結果。\n\n張峻認為驗票過程存在嚴重選務違失，表示將在12月19日法定期限前提起選舉無效之訴；選務違失屬其主張，並非此次重新計票已確認的結論。這項訴訟流程不影響游淑貞依程序於12月25日就職花蓮縣長。\n\n法院公布的其他計票結果包括魏嘉賢4萬1006票、羅佩秦621票，無效票2993票。花蓮地院表示，將依法以公文通知主管選舉委員會，並副知聲請人及同選區其他候選人。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社政治",
+        "url": "https://www.cna.com.tw/news/aipl/202612140212.aspx",
+        "published_at": "2026-12-14T17:46:22+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依中央社報導節錄整理，未取得報導全文，亦未另取得法院公告或當事人訴訟文件。"
+    },
+    {
+      "id": "2026-12-15-midday:event-07",
+      "original_id": "event-07",
+      "category": "finance",
+      "is_headline": false,
+      "title_zh": "美股費半跌逾3%，台股15日早盤一度下挫771點",
+      "lede_zh": "美股12月14日四大指數全面收低，費城半導體指數下跌3.07%，台積電ADR下挫2.35%。台股15日開低，早盤一度跌至36256.66點，下跌771.51點；約上午9時15分，加權指數回到36597.32點，跌幅收斂至430.85點，成交金額約新台幣1158億元。\n\n美股這波跌勢以半導體指數較重，費半收在8886.08點，下跌281.75點。道瓊工業指數下跌494.33點、跌幅1.01%，收48499.55點；標普500與那斯達克指數則分別下跌1.15%及1.18%。分析師指出，AI投資熱潮與美國聯準會升息動作，使投資人負面情緒持續。\n\n台股權值股早盤同步走弱。台積電最低來到1995元，下跌55元，跌破2000元整數關卡；聯發科最低3340元，下跌110元。台達電與鴻海也分別一度跌至907元及206元，各下跌33元與3元。\n\n相較之下，台股14日早盤曾上漲近千點，終場漲幅收斂，收在37028.17點，上漲213.78點。15日開盤後再度面臨下行壓力，但上述跌幅與個股低點均為早盤行情，並非當日收盤結果。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社財經",
+        "url": "https://www.cna.com.tw/news/afe/202612150033.aspx",
+        "published_at": "2026-12-15T09:26:37+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [
+        {
+          "source_name": "中央社財經",
+          "source_title": "費半跌逾3%台積電ADR下挫　台股關注G20峰會觸及議題",
+          "source_url": "https://www.cna.com.tw/news/afe/202612150016.aspx"
+        },
+        {
+          "source_name": "中央社財經",
+          "source_title": "AI熱潮及聯準會升息引發投資人疑慮　美股收盤挫跌",
+          "source_url": "https://www.cna.com.tw/news/afe/202612150012.aspx"
+        }
+      ],
+      "source_evidence_note_zh": "本則整併中央社財經3篇報導的已取得正文節錄，並非全文；來源均為同一媒體，未取得其他媒體的獨立交叉資料。台股行情截至報導所載早盤時點。"
+    },
+    {
+      "id": "2026-12-15-midday:event-08",
+      "original_id": "event-08",
+      "category": "finance",
+      "is_headline": false,
+      "title_zh": "甲骨文第2季營收增38%，下季展望高於市場預估",
+      "lede_zh": "甲骨文12月14日提出高於市場預估的第3季營收展望，預期營收年增36%至40%，達233.8億至240.7億美元，區間下緣略高於分析師預估的233.5億美元。公司股價在盤後交易上漲約4%。\n\n依倫敦證券交易所集團彙整數據，甲骨文截至11月30日的第2季營收為221億美元，年增38%，高於分析師預估的213.2億美元；排除特定項目後，每股盈餘2.04美元，也高於預估的1.89美元。雲端基礎設施已成為主要成長動力，傳統軟體授權業務則持續萎縮。\n\n甲骨文表示，德州阿比林的AI資料中心園區已完工，並提前向當地客戶提供雲端運算容量，是該季雲端營收快速成長的原因之一。公司向AI開發商出租運算能力，隨著AI實驗室簽訂多年期合約，已簽約但尚未認列收入的積壓訂單迅速增加；不過，相關基礎設施建置部分仰賴舉債，訂單能否轉化為現金仍受投資人關注。\n\n客戶集中度也是檢視這波成長的重要面向。甲骨文在與OpenAI、軟銀合作的「星際之門」計畫中負責建置及營運資料中心，提供OpenAI訓練與運行模型的運算能力。甲骨文並未公布待執行訂單中有多少來自OpenAI；標普估計約占一半，這是外部機構估算，而非公司確認數字。分析師另指出，甲骨文相當大部分的資本支出與OpenAI資料中心有關。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社財經",
+        "url": "https://www.cna.com.tw/news/aopl/202612150024.aspx",
+        "published_at": "2026-12-15T08:45:17+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "營收成長與新增訂單反映業務擴張，但尚未認列的訂單不等於已收到現金。評估這份展望時，仍須分開看待已實現營收、公司預測，以及資料中心建置所需資金與客戶集中度。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依已取得的中央社財經報導正文節錄整理，並非全文；未取得甲骨文財報原件、公司公告或標普估計的原始文件。"
+    },
+    {
+      "id": "2026-12-15-midday:event-09",
+      "original_id": "event-09",
+      "category": "finance",
+      "is_headline": false,
+      "title_zh": "00981A第4季確定配息0.16元，較原預估減少66%",
+      "lede_zh": "統一投信公告，主動式ETF統一台股增長（00981A）2026年第4季每受益權單位確定配發新台幣0.16元，較12月1日期前收益分配公告預估的0.47元減少約66%。本季預計12月16日除息，現金股息預計於2027年1月11日發放。\n\n00981A採季配息，今年前3季每單位分別配發0.41元、0.63元及0.63元。此次第4季配息較前一季減少74.6%，為掛牌以來最低；全年配息合計1.83元，以12月14日收盤價19.98元計算，現金殖利率為9.16%。這項比率是依全年配息與該日股價計算，並非未來配息承諾。\n\n對於確定配息與預估值的落差，法人分析，可能與這段期間台股回檔、資本利得減少有關，使配息空間縮小；這是法人對變動原因的解讀，並非統一投信確認的說明。法人也指出，不同於著重股息的高股息ETF，主動式ETF主要著眼於資本利得。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社財經",
+        "url": "https://www.cna.com.tw/news/afe/202612150020.aspx",
+        "published_at": "2026-12-15T08:25:08+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "預估配息與確定配息有明顯差距，投資人安排現金流時，應區分兩者；單季配息高低也不能直接替代對整體投資報酬的判斷。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依已取得的中央社財經報導正文節錄整理，並非全文；未取得統一投信收益分配公告原件，配息變動原因僅有報導所載法人分析。"
+    },
+    {
+      "id": "2026-12-15-midday:event-10",
+      "original_id": "event-10",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "Windows IIS重大漏洞遭大規模利用　美國政府網站遇新一波攻擊",
+      "lede_zh": "美國政府網站在週末遭遇新一波網路攻擊，攻擊者利用Windows網頁伺服器IIS的重大漏洞，入侵政府及其他機構系統。這項名為NemesIIS、編號CVE-2026-142748的漏洞，嚴重程度評分達9.8分，滿分為10分；攻擊者不需帳號密碼，就能控制存在漏洞的伺服器並執行惡意程式碼。\n\n微軟已於12月8日發布修補程式，但漏洞公開後數小時內就出現大規模利用。資安業者SOCRadar與InfraWatch表示，偵測到至少80個政府系統遭到攻擊。另有研究發現，商業、教育、政府與醫療相關基礎設施中出現近600個與此漏洞有關的網頁後門，可讓攻擊者持續控制伺服器。這些數字的統計對象不同，不能相加視為受害機構總數。\n\n研究人員表示，攻擊者將使用的Artex人工智慧攻擊工具系統暴露在網際網路上，讓外界得以檢視攻擊目標；這類工具可協助自動化攻擊流程。研究人員雖發現中文筆記，但攻擊者身分仍不明，不能據此判定國籍。ESET也通報發現會大範圍掃描並攻擊此漏洞的蠕蟲，但未說明它是否使用Artex或其他人工智慧平台。\n\n資安研究員Anurag Sen表示，美國政府.gov網域仍有至少1,800台伺服器存在漏洞、尚未修補，涉及警政、緊急警報、健康入口網站等系統；這是待修補系統的觀察數，不代表全部已遭入侵。防護重點除了確認IIS伺服器已完成更新，也包括檢查紀錄，辨識是否已留下遭入侵跡象。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+        "published_at": "2026-12-14T21:38:06+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "漏洞公開與大規模利用之間僅隔數小時，顯示修補速度與入侵檢查必須同步處理；完成更新不能取代確認系統先前是否已遭入侵。",
+      "supporting_sources": [
+        {
+          "source_name": "TechCrunch",
+          "source_title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+          "source_url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+        }
+      ],
+      "source_evidence_note_zh": "已取得TechCrunch報導正文及Ars Technica報導節錄；Ars Technica資料不視為全文。兩篇報導提及的原始研究及其他媒體報導未另行取得。"
+    },
+    {
+      "id": "2026-12-15-midday:event-11",
+      "original_id": "event-11",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "Microsoft 365多項服務中斷　微軟改道流量、歐洲回報最多",
+      "lede_zh": "Microsoft 365多項服務發生中斷，使用者存取Teams、SharePoint Online、OneDrive for Business及Office for the Web等服務時，可能遇到錯誤或延遲，影響檔案瀏覽、文件開啟、聊天與會議。微軟表示，目前多數問題回報來自歐洲，但完整影響範圍仍在調查。\n\n微軟確認，西歐地區的Azure Front Door網路路由層出現問題，正調查根本原因及修復方式。公司已嘗試將請求改送至其他基礎設施，並表示部分服務因此恢復，但尚未完成全面修復。受影響項目也包括Microsoft 365管理中心、Microsoft Defender for Office 365與Microsoft Graph。\n\n這次故障發生前，微軟才在週一處理完另一宗週末Azure服務中斷。公司尚未說明兩起事件是否相關，不能將前一次故障的原因直接套用到這次事故。微軟建議使用者持續查看服務狀態頁，掌握後續恢復進度；目前的改道措施與部分恢復，也不等於所有使用者都已能正常使用。",
       "bullets_zh": [],
       "source": {
         "name": "TechCrunch",
@@ -309,370 +294,17 @@
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "受影響項目橫跨協作、文件與管理服務，企業判斷可用性時，需分別確認實際使用的功能是否恢復，不能把部分流量恢復視為整個平台已排除故障。",
+      "editorial_analysis_zh": "",
       "supporting_sources": [],
-      "source_evidence_note_zh": "來源為TechCrunch報導正文節錄，非完整文章；微軟狀態頁與社群貼文內容係由該報導提供，未另行取得。服務恢復狀態以所提供報導為限。"
+      "source_evidence_note_zh": "僅取得TechCrunch報導節錄；未另行取得文中提及的微軟社群貼文與服務狀態頁，服務狀態以所提供節錄為準。"
     },
     {
-      "id": "2026-12-15-morning:event-29",
-      "original_id": "event-29",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Xbox遊戲成就動態遭檢舉引發誤停權，Microsoft稱已修正",
-      "lede_zh": "部分Xbox玩家因系統自動分享的遊戲成就遭其他使用者檢舉，被暫停使用線上服務。Microsoft承認，含有粗俗字眼的成就自動發布後，平台系統錯誤停權了部分帳號，並表示已推出修正，開始撤銷因此產生的處分。\n\n事件涉及Grand Theft Auto VI第二章完成後自動取得的一項成就，其名稱帶有粗俗用語。多數Xbox帳號預設會將取得成就的紀錄發布到公開動態，玩家必須進入隱私設定才能關閉。單是自動發布並不會立即導致停權，但當其他使用者將貼文檢舉為不當內容後，就可能觸發處分；報導所述案例包括為期兩天的停權。\n\n相關情況在週末傳開後，出現疑似利用此機制大量檢舉成就貼文的行為，多名玩家也在Reddit等平台反映遭停權。Xbox社群規範要求公開內容適合各年齡層，並禁止向其他玩家傳送猥褻訊息；這次爭議則是玩家未另行撰寫訊息，卻因平台自動產生的成就動態受到處分。\n\nMicrosoft的聲明確認了「自動分享、其他玩家檢舉、系統誤停權」的連動，但未交代完整判定流程。目前無法確定大型語言模型或機器學習演算法在其中扮演多大角色，不能直接將事件歸因於特定人工智慧審查系統。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Ars Technica",
-        "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
-        "published_at": "2026-12-14T17:55:56+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "平台自行產生的內容若進入檢舉與處分流程，仍需辨識來源及使用情境，否則一般功能可能成為惡意檢舉的工具。這是內容管理流程的問題，現有證據並不足以判定所用技術。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "依據Ars Technica報導正文節錄撰寫，未取得完整全文。Microsoft聲明及使用者案例均來自該報導，本次未直接檢視平台紀錄或重現停權流程。"
-    },
-    {
-      "id": "2026-12-15-morning:event-30",
-      "original_id": "event-30",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Disney+將在Verts導入TikTok創作者短影音，擴大行動版內容入口",
-      "lede_zh": "Disney+將於本週稍晚開始，在短影音動態Verts加入經策選的TikTok粉絲與創作者影片。這是Disney與TikTok今年稍早宣布合作的一部分，入選影片將同時出現在TikTok與Disney+，讓創作者內容進入串流服務的行動版入口。\n\nDisney表示，首批影片將聚焦即將上映的Avengers: Doomsday。參與創作者的影片可透過Disney行動應用程式內的Verts被觀眾找到，增加接觸受眾的管道。這項安排將原本常見於社群平台的影視宣傳與創作者合作，進一步接入Disney自己的串流介面。\n\n合作也涵蓋創作者資源。Disney將邀請部分創作者加入與TikTok共同運作的Disney Creator Ambassador Program，提供專屬活動參與機會及其他職涯發展資源。不過，影片曝光與合作資源並不能直接證明會帶來多少觀看或訂閱成長，目前提供的資料也未列出相關成效數據。\n\n短影音合作是Disney擴充應用程式用途的一環。平台也透過Podcast、幕後內容、搶先看、數位漫畫或遊戲獎勵等方式連結影迷，並提供經由Fandango在應用程式內購買電影票的功能。相較於單純播放電影與節目，這些入口把內容探索、宣傳與部分購票流程集中到同一個介面。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
-        "published_at": "2026-12-14T18:17:53+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "串流平台將社群創作者內容納入自身分發入口，可增加作品宣傳與觀眾探索的接點；但創作者合作是否影響評論獨立性，仍是值得觀察的問題，不能視為已發生的結果。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "依據TechCrunch報導正文節錄撰寫，未取得完整全文。本次未直接取得合作公告或測試Disney+介面；上線安排與功能描述以報導提供資訊為限。"
-    },
-    {
-      "id": "2026-12-15-morning:event-12",
+      "id": "2026-12-15-midday:event-12",
       "original_id": "event-12",
-      "category": "vc-business",
+      "category": "technology",
       "is_headline": false,
-      "title_zh": "解封文件揭Meta購書掃描計畫，AI訓練資料取得仍涉著作權爭議",
-      "lede_zh": "法院近日解封的文件揭露Meta內部稱為「Project Vellum」的AI訓練資料計畫，內容涉及大量採購紙本書、切除書背後掃描。文件同時呈現採購構想與設備取得情況，但其中討論的購書金額、數量及掃描目標，不能直接當成已完成的交易或成果。\n\n文件中的一段員工討論，提出兩週內花費最高8,000萬美元、購買100萬本書的可能性，目前無法確認是否達成。內部也曾考慮招募大量承包人員、購買書店或取得私人藏書，以擴大作業。另一項報導所載的計畫目標，是為Muse-Spark模型掃描最多2,000萬本書，尤其關注STEM教科書，並將最想取得的書目列入優先清單。\n\n設備採購則已有較具體的執行資訊。報導所述的內部備忘錄記載，Meta與承包商曾買下或預訂兩個月的新掃描器全部供應量。這與購書目標屬於不同層次的資訊，並不足以證明計畫已完成預定掃描規模。提告的出版商另指控，Meta購買紙本書是因為成本低於取得授權；這仍是訴訟一方的主張。\n\n這批文件出自出版商控告Meta侵害著作權的案件。報導也提及，Anthropic另一案件的裁決，對購書掃描與使用盜版資料作出區分。Meta發言人向Engadget表示，法院已在Anthropic案中認定相關做法屬合理使用，但未回答Project Vellum目前是否仍在運作。該案裁決與Meta對裁決的解讀，不能視為Meta計畫已獲法院全面認可。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
-        "published_at": "2026-12-14T20:55:53+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這起事件呈現AI訓練資料取得如何延伸至紙本採購、設備與掃描作業。實體書的所有權、數位化處理與模型訓練用途，仍須分別檢視，不能用購書支出或其他案件的裁決取代對本案的判斷。",
-      "supporting_sources": [
-        {
-          "source_name": "The Decoder",
-          "source_title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
-          "source_url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/"
-        }
-      ],
-      "source_evidence_note_zh": "取得Engadget與The Decoder的報導節錄，未直接取得解封法院文件、內部備忘錄或相關判決全文。兩篇節錄均提及Politico的文件報導；本次未取得該報導全文，也未取得節錄中提及的404 Media原文。採購討論、執行情況、出版商指控及Meta回應依已取得內容區分呈現。"
-    },
-    {
-      "id": "2026-12-15-morning:event-14",
-      "original_id": "event-14",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "Perplexity執行長公布新輪融資：估值350億美元、Nvidia參與",
-      "lede_zh": "Perplexity執行長Aravind Srinivas在LinkedIn公布，公司近期完成一輪融資，估值達350億美元，並獲Nvidia大力支持。不過，他未揭露本輪募資總額，也未交代Nvidia的投資金額。\n\n相較之下，Perplexity在2025年9月曾以200億美元估值募得2億美元。這次公布的估值較前輪提高，但缺少本輪金額，尚無法比較兩輪實際募集的資金規模。\n\nSrinivas同時公布企業業務數據，稱企業客戶已貢獻48%的營收，客戶涵蓋F100企業中的52家。他表示，公司今年以來處理超過1,000兆個詞元，其中74%屬於Computer或Teammates中的代理任務。\n\n這些數據呈現Perplexity加重企業業務布局的方向，也讓新一輪募資與企業代理服務的發展相互呼應。不過，營收占比與詞元使用量均來自執行長自述；使用量本身並不能直接等同營收、獲利或客戶投資效益。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-        "published_at": "2026-12-14T20:41:52+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "企業營收占比比單看估值更能呈現業務重心的變化；但若要判斷企業代理服務的商業成效，仍須區分使用量、收入與獲利，不能彼此替代。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得TechCrunch報導正文。融資消息、企業營收占比與使用量數據來自執行長貼文，未另取得財務文件或獨立驗證結果；本輪募資金額未揭露。"
-    },
-    {
-      "id": "2026-12-15-morning:event-15",
-      "original_id": "event-15",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "ClickHouse完成5億美元E輪融資，估值升至250億美元",
-      "lede_zh": "提供AI代理資料庫與資料基礎設施的ClickHouse宣布，完成5億美元E輪融資，估值達250億美元，由Goldman Sachs Alternatives旗下Growth Equity領投。公司今年1月才完成Dragoneer領投的4億美元D輪融資，當時估值為150億美元。\n\nClickHouse提供託管式Postgres資料庫，以及可觀測性與安全服務。公司宣稱，其資料庫與相關服務能儲存PB級資料，在多個AI代理同時運作時，仍可每秒搜尋數十億筆資料、以毫秒級速度回應查詢，成本也低於傳統資料庫與大數據系統；這些效能與成本說法並非獨立比較結果。\n\n在1月融資後，ClickHouse收購開源大型語言模型可觀測性平台Langfuse，將服務延伸至AI代理效能的追蹤、監控與評估，不只處理資料儲存與查詢需求。\n\n營運方面，ClickHouse在5月向TechCrunch表示，以當時營收推算的年化營收為2.5億美元，客戶數為4,000家；公司稱，到了12月客戶已超過5,000家，包括Cisco、Lovable、Meta、Ramp、Sierra、Tesla及Visa。本次報導未提供更新的營收數字。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-        "published_at": "2026-12-14T19:20:57+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "ClickHouse的布局同時涵蓋資料查詢與代理運作評估，顯示其商業方向不只在資料庫本身。評估成長時，仍應把融資估值、客戶數與實際營收分開觀察。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得TechCrunch報導正文。客戶數、年化營收及資料庫容量、效能與成本優勢均為公司提供的資訊，未另取得財務驗證或獨立效能測試。"
-    },
-    {
-      "id": "2026-12-15-morning:event-16",
-      "original_id": "event-16",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "Kara募得820萬美元種子資金，以人造鑽石分散AI晶片熱點",
-      "lede_zh": "新創公司Kara完成820萬美元種子輪融資，由Initialized Capital領投，Paul Graham、Matt Bellamy與Jason Miller等天使投資人參與。公司開發以人造鑽石替代晶片周邊銅製導熱材料的方案，希望在不重建資料中心散熱系統的情況下，處理AI晶片的局部高溫。\n\nKara的設計是利用薄片鑽石快速分散晶片熱點，再由既有氣冷或液冷系統帶走熱量。公司採用化學氣相沉積製程，將甲烷、氫氣等氣體轉為電漿，讓碳原子逐層形成鑽石，並調整製程，使材料適合導熱用途。\n\n材料生長之外，鑽石與矽的接合也是工程難題：兩者熱膨脹速率不同，接合處即使只有微小空隙，也可能阻礙熱量傳遞。因此，Kara同時開發鑽石層與接合製程，目標是在維持伺服器既有冷卻方式下，讓晶片能在更小空間內承受更高功率。\n\n目前Kara正在出貨樣品，尺寸從約公分寬的薄板到數英吋寬的晶圓，並已取得試點協議與採購訂單。公司計畫運用新資金擴編團隊，在美國設置可自行生長鑽石並接合晶片的設施。不過，Kara尚未公開自有效能數據，材料本身的導熱潛力仍不能等同於其產品已完成商用效能驗證。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-        "published_at": "2026-12-14T17:00:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "這項方案把散熱改良的焦點放在晶片附近的材料與接合製程，而非整套冷卻系統。商業化的觀察重點，是樣品能否進一步提出可核對的效能與成本證據；融資及採購訂單本身不能代替這些驗證。",
-      "supporting_sources": []
-    },
-    {
-      "id": "2026-12-15-morning:event-08",
-      "original_id": "event-08",
-      "category": "security",
-      "is_headline": false,
-      "title_zh": "NemesIIS漏洞持續遭利用，美國政府網站遇襲、研究人員指向AI攻擊工具",
-      "lede_zh": "微軟網頁伺服器漏洞NemesIIS持續遭到利用，美國政府網站在週末出現新一波攻擊。這項編號為CVE-2026-142748的漏洞影響Windows內建的IIS，攻擊者不需帳號密碼，就能在有漏洞的伺服器上執行惡意程式碼，嚴重程度評分達9.8分，滿分為10分。\n\n微軟已於12月8日發布修補程式，但大規模利用在漏洞公開後數小時內便開始，部分網站管理者未及完成更新。Ars Technica報導，研究人員發現多達90個美國.gov網站被植入網頁後門，讓攻擊者得以持續保有伺服器管理權限。\n\nSOCRadar與InfraWatch等資安業者另表示，偵測到使用Artex人工智慧攻擊工具、針對至少80個政府系統的攻擊。研究人員稱，攻擊者將工具工作環境暴露在網路上，才讓外界得以查看攻擊目標。這項統計與90個網站的數字來自不同報告，不能相加。攻擊者身分仍不明，工作筆記使用中文也不足以判定其國籍或政府背景。\n\n尚未修補的系統也是另一項風險。資安研究人員Anurag Sen向TechCrunch表示，美國政府聯邦.gov網域下，至少仍有1,800台伺服器存在漏洞，涉及警政、緊急通報、健康入口網站及政府郵件等系統；這是漏洞曝險數，不等於已遭入侵的數量。\n\nESET另通報發現會大範圍掃描並利用NemesIIS漏洞的蠕蟲，但未說明是否使用Artex或其他AI工具。對管理者而言，處置不能只停在確認更新：Ars Technica也提醒，應檢查紀錄中是否已有遭入侵的跡象。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
-        "published_at": "2026-12-14T16:38:52+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "這波事件凸顯，修補程式發布與完成部署之間的時間差，可能成為自動化攻擊擴散的窗口。修補與入侵調查是兩項不同工作，完成更新不能直接視為先前未遭入侵的證明。",
-      "supporting_sources": [
-        {
-          "source_name": "Ars Technica",
-          "source_title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-          "source_url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
-        }
-      ],
-      "source_evidence_note_zh": "已取得TechCrunch報導正文及Ars Technica報導節錄，後者並非全文。攻擊工具、入侵規模與未修補伺服器數均依報導中的研究人員說法呈現，未獨立驗證；不同統計口徑未合併計算。"
-    },
-    {
-      "id": "2026-12-15-morning:event-09",
-      "original_id": "event-09",
-      "category": "security",
-      "is_headline": false,
-      "title_zh": "Anthropic收緊密碼學研究用途，學者警告安全限制也可能阻礙防禦",
-      "lede_zh": "Anthropic收緊Claude的密碼學研究使用規範，禁止使用者藉模型開發新的或改良的破解常用加密方法，也限制求解相關底層數學問題。規範同樣適用於通過其Cyber Verification Program審核的安全研究人員，引發密碼學者Paul Grubbs對合法研究受阻的批評。\n\nThe Decoder報導，這些措施出現在AI模型被指發現加密系統嚴重漏洞之後。NSA於12月2日援引未公開的AI研究結果，呼籲立即轉向後量子密碼學；OpenAI與Anthropic隨後確認存在漏洞，但未公開方法。報導並稱，NSA曾要求業者將相關研究限縮於與該機構合作的小型團隊，並加入安全許可等政府要求。由於技術細節未公布，目前無法據此判定哪些系統已能被破解。\n\nAnthropic本身也警告，新防護措施可能影響數論、計算複雜度理論等合法研究，部分情況甚至波及安全通訊協定的設計。Grubbs則表示，已有同事在進行例行學術工作時遭模型拒絕協助；他認為，工程師此時反而需要強大的語言模型，協助防護系統並設計安全替代方案。\n\nGrubbs的核心批評是，密碼分析與安全系統設計難以切割。安全證明常須模擬攻擊，或將攻擊化約為底層數學問題；若模型無法可靠區分證明與實際攻擊，過濾措施就可能阻擋防禦研究。他也警告，長期限制可能擴大政府與獨立研究者的工具落差，主張讓研究社群參與安全規範制定，而非僅由政府與業者決定。",
-      "bullets_zh": [],
-      "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
-        "published_at": "2026-12-14T15:19:57+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "爭議焦點是如何限制有害用途，又不切斷安全研究所需的分析工具。漏洞方法尚未公開，使外界更難評估限制是否合乎風險，以及合法研究受到多大影響。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得The Decoder報導正文；未另取得Grubbs文章全文、業者條款原文、政府文件或漏洞技術資料。政府要求、模型研究發現與業者措施依該報導呈現，未獨立驗證。"
-    },
-    {
-      "id": "2026-12-15-morning:event-11",
-      "original_id": "event-11",
-      "category": "security",
-      "is_headline": false,
-      "title_zh": "Meta試驗AI隱私漏洞檢查，將政策要求轉為程式碼測試",
-      "lede_zh": "Meta公布一套實驗性的AI輔助隱私漏洞檢查流程，將隱私要求轉化為可測試的工程條件，再對照程式碼尋找可能落差。公司表示，經過數個月測試與調整，工具達到76%的真陽性率；候選問題仍須交由人工審查，確認是否構成漏洞。\n\n這套方法不只尋找攻擊者可以利用的安全缺口，也檢查產品是否落實原本的隱私承諾。Meta以未經允許下載私人照片、雙因素驗證電話號碼洩漏至其他系統，以及刪除作業漏掉某個資料儲存系統等情境，說明隱私問題的不同形式。這些是漏洞類型與假設範例，不是公司在文中披露的實際事故。\n\n流程分為五個階段，前兩階段先釐清程式應如何運作，再辨識支撐要求的技術控制。以刪除資料為例，必須先定義哪些資料需要刪除、存放在哪裡、匿名化是否足夠，以及備份與衍生副本應如何處理。Meta指出，這些細節往往不在程式碼內，必須由法律、法遵與工程團隊共同釐清。\n\n後續階段則列出控制可能失效的方式、搜尋程式碼並驗證候選問題。系統另設獨立的質疑代理，嘗試推翻搜尋代理的發現，例如檢查是否另有保護機制、相關程式路徑是否真的能執行，或利用測試帳號與紀錄確認行為，再依嚴重程度排序，送交人工判定。\n\nMeta表示，最困難的部分是把抽象要求轉為產品專屬、可測試的條件；有些發現也不是程式漏洞，而是要求本身含糊。公司將擴充失效模式資料庫、增加產品與要求的涵蓋範圍，以及縮短執行時間列為近期方向。這項工作仍在早期階段，定位是補充現有保護措施，而非取代工程師與專家的判斷。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Meta Engineering",
-        "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
-        "published_at": "2026-12-14T17:00:41+00:00",
-        "reading_time_min": 2
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "這項做法把檢查焦點從「程式能不能被攻擊」延伸至「產品是否履行隱私要求」。其價值取決於需求定義、驗證程序與人工覆核，不能僅憑單一測試指標判斷整體隱私保障程度。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "取得Meta Engineering官方文章正文。流程、76%真陽性率與改善方向均為Meta自述，未取得獨立評測或外部驗證資料。"
-    },
-    {
-      "id": "2026-12-15-morning:event-13",
-      "original_id": "event-13",
-      "category": "security",
-      "is_headline": false,
-      "title_zh": "Google出價購Spirit企業資料訓練AI，去識別後的風險評估責任仍待釐清",
-      "lede_zh": "Google出價1,000萬美元，擬購買破產航空公司Spirit Airlines的企業資料，用於訓練人工智慧模型。交易因員工隱私疑慮受到反對，後來加入第三方去識別處理等安排，員工撤回異議，法院於11月批准計畫；但誰負責評估資料能否被重新識別，仍未釐清。\n\n這批資料涉及工作郵件、訊息與人事紀錄。員工擔心，薪資、健康資訊、懲處紀錄及事故報告等機密內容，會在未經同意下被出售。飛行員也警告，若機組人員無法信任重大飛航事件報告的保密性，可能影響通報意願與飛航安全。\n\n為推進交易，Google同意由Tonic.ai先處理資料，不直接取得原始內容。Tonic.ai表示，其方法會以合成身分替換真實姓名及其他敏感資訊，同時保留資料中的組織關係；若文件無法充分去識別，便會排除。這些是公司的處理方案與自述，不能視為已保證資料完全匿名。\n\nArs Technica報導指出，截至報導刊出時，負責評估重新識別風險的合作方仍未選定。Google雖已同意不得重新識別員工，如何確認這項禁令獲得遵守仍有疑問。CAIDP已要求美國聯邦貿易委員會調查這類企業資料交易及匿名化主張；該機關確認收到申訴，但未進一步評論。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Ars Technica",
-        "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-        "published_at": "2026-12-14T12:00:59+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這起交易的關鍵不只是有無去除姓名，而是誰負責驗證處理效果、確認禁止重新識別的承諾受到遵守。法院批准與技術方案，不能取代後續的責任與查核安排。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "取得內容為Ars Technica報導節錄，並非全文；未另取得法院文件、交易契約或去識別風險評估結果。來源未證實這批資料已實際投入模型訓練。"
-    },
-    {
-      "id": "2026-12-15-morning:event-18",
-      "original_id": "event-18",
-      "category": "dev",
-      "is_headline": false,
-      "title_zh": "Meta公開廣告排序資料管線遷移方法，以新舊並行與分批切換把關",
-      "lede_zh": "Meta公開廣告排序即時資料管線的遷移方法，將先前用於資料匯入系統的流程，調整後套用到持續運作的串流環境。這些管線負責計算近期廣告互動等訊號，供機器學習模型評分候選廣告；遷移要改變底層儲存方式，同時維持輸出資料的正確性。\n\n依Meta工程團隊說明，原有管線將狀態存放於分散式鍵值資料庫ZippyDB，每次查詢或更新都需要網路請求。新的設計改用開源儲存引擎RocksDB，將狀態保留在執行機器的本機磁碟，並定期備份至雲端儲存；機器故障時，再從最近的備份還原。團隊認為，這更符合串流工作反覆讀寫相同資料的特性。\n\n遷移流程保留三個階段：先讓新管線讀取相同即時資料，但由舊管線繼續服務；檢查穩定通過後，由新管線接手，舊管線仍在背景運作以供比較及切回；最後才汰除舊管線。不過，串流管線不會自然結束，兩套系統也可能相差數秒，因此不能照搬批次工作的逐筆完全一致標準。新管線還須先累積足夠歷史資料，才能開始有效比較。\n\nMeta以命令列工具執行及記錄各階段變更，搭配儀表板呈現進度與健康狀態，但每次推進仍由工程師核准。由於新舊系統並行需要額外運算與儲存容量，團隊按管線類型、所需歷史期間分批安排，先從較小管線驗證流程，再依實際資源用量規劃後續批次。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Meta Engineering",
-        "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
-        "published_at": "2026-12-14T16:59:59+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "可重用的是遷移階段、自動化工具與回復機制，不一定是同一套正確性判準。對持續更新的串流系統而言，資料時間差與歷史累積需求，都必須納入切換條件及容量規劃。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "來源為已取得的Meta Engineering官方文章節錄，非完整全文。架構、遷移流程與設計效益均依Meta工程團隊說明，未進行獨立實測；本文不將其設計理由視為已驗證的效能提升。"
-    },
-    {
-      "id": "2026-12-15-morning:event-28",
-      "original_id": "event-28",
-      "category": "dev",
-      "is_headline": false,
-      "title_zh": "已移居仍遭App Store停權，開發者居留審查與申訴流程受質疑",
-      "lede_zh": "Apple因應歐盟對俄羅斯與白俄羅斯的新制裁，9月起暫停部分App Store開發者帳號，受影響者包括已移居其他國家、取得當地永久居留身分的開發者。Ars Technica檢視停權通知與客服信件，並取得三名開發者說法，發現他們難以讓現居地證明獲得審查，帳號恢復條件也不一致。\n\n相關制裁禁止與在俄羅斯、白俄羅斯提供加密資產服務的實體交易。Apple的政策稱，合規審查應在14天內迅速處理執行錯誤，但三名開發者表示，申訴時未獲具體停權理由，也無法透過電話取得支援。住在阿根廷的Dmitrii Spichakov曾反映，等待69天仍無人回應；另一名住在印尼的開發者則表示，11月終於聯絡上人工客服後，案件仍不斷被轉交處理。\n\n後續處理出現差異。住在土耳其的Ivan Grachev表示，自己沒有移除任何應用程式，就收到帳號恢復通知；另外兩人則被要求移除特定應用程式。印尼開發者同意移除一款交易助理，以換回帳號與其餘20多款應用程式，但受訪時帳號尚未恢復。Spichakov也同意移除投資組合追蹤工具Stonks Profit，並表示該工具不提供交易、轉帳或投資建議。\n\n爭議不只涉及應用程式功能，也在於Apple如何認定開發者與原居地的關聯。Apple向Ars Technica表示，Spichakov帳號的問題仍與他最初從俄羅斯加入開發者計畫有關，但未具體解釋個案間的不同處理。他表示，自己如今已是居住在阿根廷的阿根廷公民，並在停權後兩小時內提交身分及稅務文件；停權也中斷了另一款主要收入來源應用程式的營利。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Ars Technica",
-        "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-        "published_at": "2026-12-14T21:18:21+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這些個案凸顯，平台制裁執行不只需要判斷應用程式功能，也需要可更新居留資料、取得具體理由及有效申訴的管道；目前證據不足以推論所有俄羅斯或白俄羅斯出身開發者都受到相同處分。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "依據Ars Technica報導正文節錄撰寫，未取得完整全文。停權通知、客服信件與開發者說法由該媒體查核及採訪，本次未直接取得原始文件。"
-    },
-    {
-      "id": "2026-12-15-morning:event-01",
-      "original_id": "event-01",
-      "category": "ai-tools",
-      "is_headline": false,
-      "title_zh": "ChatGPT推出Skydive，以即時影音接收指令、操作電腦",
-      "lede_zh": "OpenAI推出電腦操作功能Skydive，讓ChatGPT依語音或文字指令辨識畫面、移動游標、點擊、輸入及切換應用程式。首波透過更新後的macOS桌面版提供，開放全球Business Premium用戶，以及歐洲經濟區、瑞士與英國以外的Pro用戶；Windows與上述歐洲地區的Pro支援預計稍後推出。\n\n這次更新以整個桌面的即時影像串流，取代先擷取畫面、分析、執行動作，再截圖確認結果的循環。語音也同步轉為音訊詞元，使模型能在接收新畫面與指令的同時採取行動。Skydive還能直接在應用程式上疊加文字、繪圖及標示，協助說明操作步驟。\n\nOpenAI宣稱，從模型辨識新畫面資訊到點擊的反應時間，標準模式速度為先前功能的17倍，「Fastest」模式為26倍。這不同於完成整項工作的耗時：公司另稱，在OSWorld 2.1桌面任務評測中，每項任務約由11分鐘降至2分鐘。網站或應用程式回應緩慢，仍會限制執行速度。\n\n使用者可隨時改變指令、移動滑鼠接手，或停止工作階段。OpenAI表示，傳送訊息、刪除檔案等敏感操作前，系統會暫停數秒供使用者檢查；公司也稱不儲存Skydive的截圖、影片及麥克風音訊，但安全檢查發現疑慮時，可能保留指令紀錄、畫面文字摘要與操作紀錄。\n\nSkydive與ChatGPT、Codex共用額度，即使只在聆聽也會消耗。依公司列出的上限，若把整週額度全用於Skydive，Pro 100與Business Premium可用5小時、Pro 200可用10小時；Pro 500標準模式可用25小時，切換其專屬的最快模式則降至2.7小時。",
-      "bullets_zh": [],
-      "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-        "published_at": "2026-12-14T20:08:32+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "反應速度與整體任務耗時必須分開看。對使用者而言，能否隨時接手，以及更快模式會消耗多少共用額度，同樣是評估工具實用性的關鍵。",
-      "supporting_sources": [
-        {
-          "source_name": "Engadget",
-          "source_title": "ChatGPT can now use your computer while you tell it what to do",
-          "source_url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/"
-        }
-      ],
-      "source_evidence_note_zh": "取得The Decoder與Engadget的報導正文節錄，並非全文；未直接取得OpenAI公告、評測原始資料或安全報告。速度、額度及資料處理說明均依報導中的公司說法整理，未經獨立實測驗證。"
-    },
-    {
-      "id": "2026-12-15-morning:event-06",
-      "original_id": "event-06",
-      "category": "ai-tools",
-      "is_headline": false,
-      "title_zh": "Claude測試自然語言建立手機小工具，背景更新也計入用量",
-      "lede_zh": "Claude新增以自然語言建立手機主畫面小工具的功能，讓使用者描述需求後，產生可定期更新資訊的個人化模組。目前功能仍在測試階段，開放對象為Pro、Max與Ultra訂閱用戶，並非所有帳戶都可使用。\n\n使用這項功能須更新至最新版Claude；iPhone與iPad的系統需求為至少iOS 26.4，Android裝置則須至少Android 12。Anthropic列舉的用途包括顯示即將到來的會議資訊與加入連結、重要工作期限的倒數及待辦清單，以及休閒運動賽事的比分，重點是把經常查閱的資訊放到主畫面。\n\n小工具即使在Claude關閉時，也會每15至60分鐘更新一次；但如果使用者整整一週未開啟Claude，更新就會暫停。因此，這類模組雖可在背景持續運作，仍有固定更新間隔及暫停條件。\n\n用量是另一項限制：建立小工具，以及小工具後續定期向Claude發出的請求，都會計入帳戶額度，而非只在初次建立時消耗用量。使用者需要依訂閱方案、更新頻率與個別模組的執行用量，衡量要建立多少個小工具，以及讓它們多頻繁更新。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
-        "published_at": "2026-12-14T21:21:53+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這項功能把AI互動從主動開啟對話，延伸為主畫面上的定期資訊服務；但背景請求同樣消耗額度，便利性需要連同持續用量一起評估。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "依Engadget已取得的報導節錄撰寫，未取得全文。用途範例為Anthropic所列，所提供資料不含小工具功能的獨立實測。"
-    },
-    {
-      "id": "2026-12-15-morning:event-19",
-      "original_id": "event-19",
-      "category": "taiwan",
-      "is_headline": false,
-      "title_zh": "CNN分析台灣晶片聚落優勢：供應商協作、設廠流程與人才難直接複製",
-      "lede_zh": "台積電赴美擴廠，能否同步建立支撐製造的產業生態系，成為布局的重要課題。CNN專題分析指出，台灣半導體的優勢不只在晶圓廠本身，也來自供應商密度、行政服務與人才培育；美國要複製這套運作模式，仍面臨多重挑戰。\n\n報導以新竹科學工業園區為例，指出設計、製造與封裝業者距離接近，有利快速協作。曾在台積電任職近20年的前研發處長楊光磊表示，主生產線設備出問題時，設備工程師致電供應商，對方可在10分鐘內趕到。這類即時支援，呈現產業聚落對日常生產的具體作用。\n\n設廠程序也是差異之一。台灣科學園區提供土地租賃、水電供應及許可申請等一站式服務。曾任美國商務部高階官員的威爾森則表示，亞利桑那州建廠須分別向郡、州政府與聯邦環境保護署申請環評及許可，各項程序依序而非同步進行。他認為，當地即使試圖複製竹科，5年內恐仍難以匹敵持續發展的新竹聚落。\n\n人才供給與工作文化則構成另一層考驗。報導指出，新竹鄰近大學持續培育相關人才；威爾森主張，美國須加速培養畢業生並建立生態系。不過，製造文化也有代價：楊光磊表示，部分工程師犧牲個人生活，極長工時甚至可能傷害健康。這些受訪觀點顯示，移轉製造能力不只涉及資本與設備，也牽涉制度及勞動條件。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社財經",
-        "url": "https://www.cna.com.tw/news/afe/202612140279.aspx",
-        "published_at": "2026-12-14T22:09:52+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "評估半導體製造移轉，不能只看晶圓廠投資額；供應商反應速度、行政協調與人才培育，是判讀布局能否落實的重要面向。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依據取得的中央社報導節錄撰寫，未取得CNN原始專題全文；美台比較與訪談內容均依該節錄呈現，未另行獨立驗證。"
-    },
-    {
-      "id": "2026-12-15-morning:event-20",
-      "original_id": "event-20",
-      "category": "taiwan",
-      "is_headline": false,
-      "title_zh": "大亞電纜在手訂單約160億元，電子業建廠帶動需求",
-      "lede_zh": "電子業建廠成為大亞電纜業務的重要需求來源。大亞12月14日說明營運概況，表示目前電纜在手訂單約新台幣160億元、訂單能見度約兩年，並看好建廠所需的234kV超高壓電纜市場。\n\n依公司統計，前9月合併營收278.34億元、年增21%，主要動能來自國內電子業建廠帶來的電纜需求，以及銅價大幅上漲。除電纜外，大亞也持續推動綠電交易，將綠電轉供半導體大廠。董事長沈尚弘主張，台灣缺的是綠電而非電力；這是他對供電情勢的判斷，不能與公司的訂單、營收數據混為一談。\n\n太陽光電布局方面，沈尚弘表示，全台案場總裝置容量達207MW。台南七股志光能源漁電共生案場總規模約120MW，其中一期85MW已穩定貢獻綠電；二期35MW近期取得施工許可，預計2027年第4季掛表。公司也持續接洽新案場地點，以及接手其他業者已掛表案場的機會。\n\n儲能方面，大亞旗下大蓄能源位於台中龍井的二期75MW案場，已於2026年8月商轉，與既有智璞100MW案場皆採用電能移轉複合動態調節備轉服務，可隨電網頻率變化調節充放電。沈尚弘同時評估儲能市場供過於求，顯示公司擴大布局之際，對市場供需仍持審慎看法。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社財經",
-        "url": "https://www.cna.com.tw/news/afe/202612140273.aspx",
-        "published_at": "2026-12-14T21:36:39+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這份營運資訊提供觀察科技業建廠需求的供應鏈切面，但營收成長同時受到銅價影響，不宜全部解讀為建廠需求增加。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則取得資料為中央社報導節錄。營收、訂單、案場規模與進度均為報導所載公司說明；供電及儲能市場供需判斷為董事長觀點，未取得獨立驗證資料。"
-    },
-    {
-      "id": "2026-12-15-morning:event-27",
-      "original_id": "event-27",
-      "category": "taiwan",
-      "is_headline": false,
-      "title_zh": "IG、臉書一度無法發文與載入，Meta稱技術問題已修復",
-      "lede_zh": "Meta旗下多項服務一度發生故障，台灣也有使用者無法正常發文或載入內容。Meta於12月14日晚間發布聲明，表示稍早部分服務因技術問題中斷，已儘速完成修復，並對造成的不便致歉。\n\n台灣使用者從14日中午起，陸續發現IG、臉書及Threads出現發文與載入異常，之後逐步恢復正常。報導也提到，Instagram、臉書及WhatsApp等服務在美國發生故障；各平台的具體影響程度，不能僅由公司針對「部分服務」的聲明一概判定。\n\n故障監測網站Downdetector顯示，美東時間13日已有超過3萬2900名使用者通報IG出現問題。該網站彙整包括使用者錯誤回報在內的多種狀態資訊，這項數字反映通報量，並非本次故障實際影響的總人數。",
+      "title_zh": "Meta多平台一度故障　台灣發文、載入異常陸續恢復",
+      "lede_zh": "Meta旗下Instagram、臉書、Muse及WhatsApp在美國發生服務故障，台灣也有使用者遇到平台異常。Meta於12月14日晚間表示，部分服務稍早因技術問題中斷，已完成修復，並為造成的不便致歉。\n\n台灣不少使用者從14日中午起，發現Instagram、臉書及Threads無法發文或正常載入，之後陸續恢復正常。\n\n網路故障監測網站Downdetector.com顯示，美東時間13日已有超過3萬2,900名使用者通報Instagram出現問題。該網站彙整多種來源的服務狀態資訊，包括使用者回報的錯誤；通報數反映回報情形，不能直接視為全部受影響人數。",
       "bullets_zh": [],
       "source": {
         "name": "中央社科技",
@@ -683,48 +315,375 @@
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "",
+      "editorial_analysis_zh": "判讀服務故障的影響時，應區分平台修復聲明、使用者通報與實際受影響範圍，避免將通報數當成完整影響規模。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "來源為中央社報導正文節錄，非完整文章；Meta聲明與Downdetector資料均由該報導提供，未另行取得原始頁面。"
+      "source_evidence_note_zh": "僅取得中央社報導節錄；未另行取得Meta聲明原文或Downdetector.com原始資料。目前取得的資料未交代具體故障原因。"
     },
     {
-      "id": "2026-12-15-morning:event-17",
-      "original_id": "event-17",
-      "category": "enterprise-cases",
+      "id": "2026-12-15-midday:event-13",
+      "original_id": "event-13",
+      "category": "technology",
       "is_headline": false,
-      "title_zh": "AWS公布DXC的Quick部署案例，規模涵蓋70國、11.5萬名員工",
-      "lede_zh": "AWS表示，DXC Technology已將人工智慧工作空間Quick的部署規模擴展至70個國家、11萬5,000名員工。AWS以這項案例及其他企業部署經驗，提出治理、系統整合、使用推廣與成效衡量四個面向，強調從試點走向正式營運，不能只增加使用者人數。\n\n依AWS的案例說明，DXC在試點後遇到的改變，多數並非技術問題。集中式AI委員會使新應用推進變慢，因此DXC增設AI顧問協助團隊，也給員工專門的學習時間，目標不只是讓人開始使用工具，而是培養將AI運用於日常工作的能力。\n\n在部署建議上，AWS主張企業應先釐清資料存取、分享與代理執行動作的規則，再集中建立常用系統的連接。試點若使用共用憑證，或知識庫未檢查個別文件權限，不能直接照搬到正式環境。AWS並提醒，文件層級的存取控制須在建立知識庫時決定，事後無法直接補開；測試也應使用一般員工的實際權限，而非只靠管理員帳號。\n\n成效衡量則須與部署規模分開。AWS指出，活躍使用者數只能顯示有人使用，不能證明工作變快或品質改善。其建議是挑選具體任務，記錄導入前後的完整工時，納入審閱、重做與修正次數，並持續觀察。節省的時間應列為生產力改善，不能直接當成已實現的成本節省或新增營收。",
+      "title_zh": "蘋果推出27.3版更新，Siri AI新增繁體中文支援",
+      "lede_zh": "蘋果12月15日推出27.3版軟體更新，Siri AI新增繁體中文、挪威文、土耳其文與越南文支援。這次更新也涵蓋iPhone與iPad的「健康」App改版、Safari標籤頁配置，以及iPhone Duo的操作與鎖定設定。\n\n蘋果表示，Siri AI的對話更自然、能力更強，也更個人化，可整合「行事曆」、「訊息」、「郵件」、Safari、「照片」與「備忘錄」等原生App，處理較複雜的任務。公司列舉的用途包括整理最近一次旅行的照片、管理收件匣；iPad「相機」App新增的Siri模式，則可查詢餐點營養資訊，或把傳單上的活動加入行事曆。\n\n介面方面，Safari新增Vertical Tabs配置，可將標籤頁垂直排列在側邊，呈現較完整的標題。iPhone Duo使用者可設定透過外側顯示器的前置相機辨識臉部解鎖，或在裝置闔上後自動鎖定；另可把螢幕一側內容暫時移往另一側，方便以拇指操作。\n\nFitness+也推出「健身房肌力訓練」，讓訂閱者依目標、經驗、時間與可用器材，取得個人化的4週漸進式訓練計畫。至於Siri AI自然度與個人化能力的提升，目前提供的資料為蘋果說明，並非獨立測試結果。",
       "bullets_zh": [],
       "source": {
-        "name": "AWS Machine Learning",
-        "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
-        "published_at": "2026-12-14T20:02:11+00:00",
+        "name": "中央社科技",
+        "url": "https://www.cna.com.tw/news/ait/202612150026.aspx",
+        "published_at": "2026-12-15T08:46:21+08:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "企業AI導入的規模與價值是兩個問題。這份案例的參考性，在於把權限、組織分工及任務衡量放進同一套部署架構，而不是以帳號或員工覆蓋數替代實際成效。",
+      "editorial_analysis_zh": "繁體中文支援與原生App任務整合，是這次更新對繁體中文使用者最直接的變化；實際可完成的任務與表現，仍須和公司的能力宣稱分開看待。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "來源為已取得的AWS官方文章節錄，非獨立採訪或完整全文。DXC部署規模與案例經驗依AWS說明，未經本次獨立查核；部署建議不代表DXC已逐項採行，也不構成投資報酬或生產力成效的驗證。"
+      "source_evidence_note_zh": "本則依中央社報導節錄整理，未取得報導全文或蘋果官網原文。"
+    },
+    {
+      "id": "2026-12-15-midday:event-14",
+      "original_id": "event-14",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "韓國推免費「全民AI」，以國產模型提供訂票與公共服務代辦",
+      "lede_zh": "韓國12月14日公布政府支持的免費人工智慧服務「全民AI」，預計當地時間15日上午10時開放使用，定位為ChatGPT等外國AI服務的國產替代方案。首波由科技部與鮮京電信、韓國電信及Kakao合作，全部採用韓國自研模型。\n\n服務將透過應用程式與網站提供，部分功能也可經由電話、簡訊、即時通訊軟體及電視使用。鮮京電信的AI代理可提供定期簡報、代撥電話與預訂服務；Kakao採用自家Kanana及LG AI研究院的EXAONE模型，在取得使用者授權並完成身分驗證後，可代為申領政府公共證明文件及預訂火車票。\n\n韓國電信則針對房地產、金融與社會福利等7大領域提供專業AI代理，標榜能辨識使用者可能符合資格的福利補助，並協助提出申請。計畫另安排12月15日至30日進行公開測試，蒐集準確性、偏差與安全性方面的回饋。\n\n服務能力仍有待驗證。科技部長裴慶勳宣稱，「全民AI」表現幾乎達外國付費服務的90%，但未交代比較對象與評估標準。另一方面，Artificial Analysis對其底層模型的智慧指數評分為8至11分，排名第一的Anthropic模型為65分。兩組數字並非已確認採用相同方法的評估，不能直接換算或視為等值比較。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社科技",
+        "url": "https://www.cna.com.tw/news/ait/202612140224.aspx",
+        "published_at": "2026-12-14T18:16:48+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這項計畫把國產AI政策連結到證明文件、交通預訂與福利申請等日常需求。其公共服務價值，應與模型基準分數及未交代方法的官方能力宣稱分別檢視。",
+      "supporting_sources": [
+        {
+          "source_name": "The Decoder",
+          "source_title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+          "source_url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/"
+        }
+      ],
+      "source_evidence_note_zh": "已取得中央社報導節錄及The Decoder報導全文；兩者均提及路透社報導，未另取得路透社原文、官方公告或原始評測資料。"
+    },
+    {
+      "id": "2026-12-15-midday:event-15",
+      "original_id": "event-15",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "Gemini Agent首波在四國推出，跨服務代辦須取得使用者授權",
+      "lede_zh": "Google自12月14日起在美國、加拿大、澳洲及韓國陸續推出Gemini Agent，讓使用者在Gemini中透過文字或語音交辦跨應用程式任務。服務涵蓋免費至Ultra等帳戶，但共用Gemini的運算額度，免費與Plus帳戶可能因任務複雜度而碰到每日或每週限制，首波使用者也可能需要等待數日才看得到功能。\n\nGoogle表示，代理服務會在同一段持續對話中處理查詢、規劃與背景工作，也可主動提醒帳單到期或行程衝突。取得授權後，服務能讀取與寄送電子郵件、存取Drive檔案及管理行事曆；Android使用者另可透過測試中的Google Messages連接功能，讓代理參考簡訊內容或代發訊息。\n\n個人資料連接採選擇加入，使用者可決定開放哪些服務。Google稱，使用者能查看任務進度並隨時接手，寄送訊息或完成購買等關鍵步驟，須以語音或點選明確確認。代理遇到登入畫面時，也可在詢問使用者後使用Google Password Manager中的憑證；代撥電話及Google Pay功能目前限美國。\n\n另一項更新是Gemini Live的背景任務能力。Google表示，使用者可展示物品或分享畫面，要求建立清單、整理資料或比較商品，交辦後即使結束對話或鎖定手機，工作仍會繼續。\n\nLive與Agent的開放範圍並不相同，報導對Live也有差異：The Decoder稱新版Live正於全球Android及iOS推出，支援逾70種語言與方言；Ars Technica則指出，相關背景功能目前尚未在英國或歐洲開放。現有資料不足以確認兩者所述範圍的差異原因。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+        "published_at": "2026-12-14T17:00:04+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "當AI從回答問題轉向寄信、管理行程與購買，連接哪些資料、何時必須確認，以及如何中止或接手任務，會成為使用者判斷是否授權的重要條件。",
+      "supporting_sources": [
+        {
+          "source_name": "The Decoder",
+          "source_title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+          "source_url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/"
+        }
+      ],
+      "source_evidence_note_zh": "已取得Ars Technica與The Decoder的報導節錄，均非全文；未直接取得Google公告。兩份資料對Gemini Live背景功能的地區範圍有差異，正文保留各自說法。"
+    },
+    {
+      "id": "2026-12-15-midday:event-16",
+      "original_id": "event-16",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "OpenAI推出Skydive，以即時桌面影像配合語音操作電腦",
+      "lede_zh": "OpenAI推出Skydive，讓ChatGPT依照語音或文字指令操作電腦。這項介面可辨識畫面、移動游標、點擊、輸入文字及切換應用程式；使用者能觀看執行過程，隨時接管或更改指令。\n\nSkydive已在macOS版ChatGPT桌面應用程式上線，使用者須先更新程式。首波開放全球Business Premium用戶，以及歐洲經濟區、瑞士和英國以外的Pro訂閱用戶。OpenAI表示，Windows支援及上述歐洲地區的Pro用戶使用資格將於後續推出，但尚未交代確切時間。\n\n技術上的主要改變，是以整個桌面的即時影像串流，取代過去反覆擷取畫面、分析、操作再確認結果的流程。依OpenAI自行測量，從模型辨識畫面新資訊到點擊的反應速度，標準模式為舊功能的17倍，最快模式為26倍；在OSWorld 2.1桌面任務測試中，每項任務耗時則由約11分鐘降至約2分鐘。公司也承認，網站或應用程式回應緩慢時，仍會限制操作速度。\n\n在操作控制上，OpenAI表示，使用者移動滑鼠即可接管；傳送訊息或刪除檔案等敏感動作前，Skydive會暫停數秒，要求使用者檢視。使用者也能透過停止按鈕、連按兩次Escape或快捷鍵結束工作階段。\n\nOpenAI稱，不會儲存Skydive的螢幕截圖、影片或麥克風音訊；不過，若自動安全檢查標記異常，公司可能保留指令紀錄、畫面內容的文字摘要及操作紀錄。使用額度則與ChatGPT及Codex共用，即使Skydive只是在聆聽，也會消耗額度。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+        "published_at": "2026-12-14T20:08:32+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "即時桌面操作把AI的角色從提供答案延伸至執行動作。評估這類功能時，除了速度，也須注意使用者能否及時接管、敏感操作如何確認，以及共用額度與紀錄保存的條件。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依The Decoder已取得的報導節錄整理，並非全文，亦無其他來源交叉核實。效能測量、安全機制及資料保存政策均為報導所載的OpenAI說明，未取得獨立實測資料。"
+    },
+    {
+      "id": "2026-12-15-midday:event-17",
+      "original_id": "event-17",
+      "category": "finance",
+      "is_headline": false,
+      "title_zh": "Perplexity執行長公布新一輪募資，估值350億美元、Nvidia參與",
+      "lede_zh": "Perplexity執行長Aravind Srinivas在LinkedIn貼文中表示，公司近期已完成新一輪募資，估值達350億美元，並獲Nvidia大力支持。他未公布本輪實際募得金額。\n\nPerplexity先前於2025年9月以200億美元估值募得2億美元，此次公布的350億美元估值高於當時水準。\n\nSrinivas同時披露，企業業務已占公司營收48%；今年迄今處理的token中，74%來自Computer或Teammates的代理任務。這些營運數字均為公司自行公布。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+        "published_at": "2026-12-14T20:41:52+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "這次消息的重點是估值上升，以及公司披露的企業業務占比。估值不等於新取得的資金，企業營收占比與代理任務用量也不足以判定獲利表現；觀察其業務轉型，仍須區分估值、募資規模與營運成果。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得TechCrunch AI報導全文；未取得執行長原始貼文或其他來源交叉核實。募資消息與營運數據主要來自報導所載的執行長說法。所取得報導未載Nvidia的投資金額，也未確認2025年9月的募資是否為此次募資的上一輪。"
+    },
+    {
+      "id": "2026-12-15-midday:event-18",
+      "original_id": "event-18",
+      "category": "finance",
+      "is_headline": false,
+      "title_zh": "ClickHouse完成5億美元E輪募資，估值升至250億美元",
+      "lede_zh": "提供資料庫與AI代理資料基礎設施的ClickHouse宣布，完成5億美元E輪募資，估值達250億美元，由Goldman Sachs Alternatives旗下Growth Equity領投。\n\nClickHouse今年1月曾完成由Dragoneer領投的4億美元D輪募資，當時估值為150億美元。相較之下，新一輪募資金額增加1億美元，估值增加100億美元，顯示投資人對公司的定價進一步提高。\n\n公司提供代管式Postgres資料庫，以及可觀測性與安全服務，並在1月募資後收購開源大型語言模型可觀測性平台Langfuse，用於追蹤、監控及評估AI代理的表現。ClickHouse宣稱，其資料庫與相關服務可儲存PB級資料，在多個AI代理同時運作時，仍能快速查詢，成本也低於傳統資料庫及大數據系統；這些效能與成本優勢屬公司說法。\n\n客戶規模方面，ClickHouse在5月向TechCrunch表示，當時有4,000家客戶，年化營收推算值為2.5億美元。公司此次表示，截至12月客戶數已超過5,000家，包括Cisco、Meta、Tesla及Visa等。年化營收推算值並不等同已實現的全年營收，也不能直接用來判定獲利能力。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+        "published_at": "2026-12-14T19:20:57+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "這筆募資反映AI相關投資也涵蓋支撐代理運作的資料基礎設施。估值與客戶數同步成長值得關注，但產品效能、成本優勢及財務表現仍應分開檢視。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得TechCrunch報導全文；未取得公司原始募資公告或其他來源交叉核實。客戶數、營收推算值及產品效能與成本優勢均為報導所載的公司揭露，未取得獨立驗證資料。"
+    },
+    {
+      "id": "2026-12-15-midday:event-19",
+      "original_id": "event-19",
+      "category": "finance",
+      "is_headline": false,
+      "title_zh": "Antares Nuclear募得4.65億美元，首座商業規模反應爐擬2028年部署",
+      "lede_zh": "核分裂新創Antares Nuclear宣布完成4.65億美元D輪募資，投資後估值達40億美元。這輪融資由Paradigm領投，採股權與債務混合方式，但公司未進一步說明融資細節。加上7月宣布的4.7億美元C輪募資，兩輪合計取得9.35億美元。\n\nAntares規劃建造發電容量介於100瓩至1百萬瓦的小型模組化反應爐，初期鎖定軍事用途。公司先前已在愛達荷國家實驗室成功測試示範反應爐，預期2027年在該實驗室的反應爐開始發電，並稱首座商業規模反應爐將於2028年部署至軍事設施；這些仍是公司提出的時程。\n\n這筆資金反映核能新創持續吸引投資的趨勢。TechCrunch報導指出，過去一年核分裂新創募資超過46億美元，投資人看好核能成為資料中心潛在電力來源，人工智慧帶動的用電需求則是推升投資熱度的因素。\n\n不過，產業投資題材與個別公司的部署計畫仍須區分。Antares目前披露的初期部署方向是軍事用途，現有資料無法判定本輪資金的完整運用範圍，也不能將整筆募資視為資料中心或人工智慧供電投資。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+        "published_at": "2026-12-14T19:13:47+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "募資規模與商業化進度是兩項不同指標。後續觀察重點在公司能否依計畫開始發電及完成部署，而非僅以估值或人工智慧用電題材判斷進展。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依已取得的TechCrunch報導全文整理，僅有單一媒體來源；融資資訊及未來發電、部署時程包含公司宣布與預期，未另取得融資文件或部署合約交叉核對。"
+    },
+    {
+      "id": "2026-12-15-midday:event-20",
+      "original_id": "event-20",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "Kodiak AI稱無安全駕駛卡車已在德州替Ikea運貨，年底擬增至5輛",
+      "lede_zh": "自動駕駛卡車公司Kodiak AI表示，已開始在美國德州公路上，以駕駛座沒有安全操作員的卡車每日替Ikea運送貨物。目前有一輛車投入這項服務，行駛達拉斯與休士頓之間的45號州際公路，開啟公司的商業無人駕駛公路貨運服務。\n\nKodiak向TechCrunch表示，計畫在2026年底前，將公路上營運的無人駕駛卡車增加至5輛，其中部分車輛可能服務其他客戶。公司與Ikea為此合作約4年，期間完成近1,400趟載貨運輸，累計載運Ikea商品行駛超過80萬英里。報導另指出，12月5日以前，這些卡車的駕駛座一直有安全操作員。\n\n目前Ikea採用的模式，是由Kodiak持有並營運卡車，以第三方承運商身分提供貨運服務。這與另一客戶Atlas Energy Solutions的模式不同：Atlas已購買37輛無人駕駛卡車，用於二疊紀盆地的非公路作業，Kodiak則授權技術，並在合約期間按行駛里程收費。\n\nKodiak希望未來將更多貨運服務客戶轉向購車與技術授權模式。公司已與DTL Transport簽訂具約束力的商業協議，預定自2028年起交付75輛自動駕駛卡車。創辦人Don Burnette向TechCrunch表示，驗證技術並證明安全，比開發技術本身更困難。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+        "published_at": "2026-12-14T23:13:28+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "這項進展的關鍵是既有貨運路線開始移除駕駛座上的安全操作員，但目前規模仍小。評估後續表現時，應區分擴車計畫、合作期間的累計運輸紀錄，以及移除安全操作員後的實際營運成果，不能將累計趟次與里程直接視為無安全駕駛服務的安全證明。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依已取得的TechCrunch報導全文整理，僅有單一媒體來源。無安全駕駛營運狀態、擴車計畫及部分運作紀錄來自公司說明，未另取得獨立安全評估或營運資料交叉核對。來源未將近1,400趟及逾80萬英里的累計紀錄，全數界定為12月5日以前的運輸紀錄。"
+    },
+    {
+      "id": "2026-12-15-midday:event-21",
+      "original_id": "event-21",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "蘋果執行俄白制裁波及移居開發者，居住地認定與申訴程序惹議",
+      "lede_zh": "蘋果9月因應歐盟對俄羅斯、白俄羅斯加密資產服務業者的新制裁，暫停部分App Store開發者帳號，但執行範圍也涵蓋已移居其他國家、取得當地永久居留身分的開發者。Ars Technica檢視停權通知及客服往來，並取得三名開發者的經驗，發現他們難以讓蘋果審查現居地證明，也未獲詳細停權理由。\n\n蘋果政策稱，將透過14天的合規審查迅速處理執行錯誤，但三名開發者反映，實際申訴欠缺有效途徑。居住阿根廷的Dmitrii Spichakov表示，等待69天仍無人回覆；一名住在印尼的匿名開發者稱，11月終於聯絡上真人客服後，案件仍陷入無限期向上轉交。住在土耳其的Ivan Grachev則表示，即使寄出附有完整文件的實體信件，也未獲進展。\n\n後續處理結果並不一致。Grachev的帳號在居住證明獲審查後恢復，他表示自己未移除任何應用程式；另外兩人則被要求刪除與加密資產相關的應用程式，作為恢復帳號的條件。蘋果未直接解釋這些差異，僅就Spichakov案指出，他最初是在俄羅斯加入開發者計畫。\n\n爭議也涉及服務範圍的認定。蘋果表示，相關限制涵蓋加密資產交易、資訊服務或遊戲等應用程式。Spichakov則稱，被要求移除的Stonks Profit只是投資組合追蹤工具，沒有交易、轉帳或投資建議功能。印尼開發者也表示，為取回帳號及其他20多款應用程式，已同意移除一款交易輔助工具；截至報導時，他的帳號尚未恢復。\n\n停權影響不只限於遭質疑的應用程式。Spichakov表示，另一款主要收入來源CashAr也因此中斷變現。他主張平台應讓已移居者憑文件更新註冊國家，並提供更快速的人工複核。這三起個案呈現居住地認定與申訴程序的爭議，但不足以據此判定所有相關停權都是誤判。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+        "published_at": "2026-12-14T21:18:21+00:00",
+        "reading_time_min": 2
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "平台履行制裁義務時，如何認定開發者目前身分、說明處分理由並提供複核，會直接影響開發者能否維持其他應用程式的營運；合規目的與個案處理程序應分別檢視。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依已取得的Ars Technica報導節錄整理，並非全文；內容包含該媒體檢視的通知、客服通信、三名開發者說法及蘋果回應。未另取得歐盟制裁原文、個案完整文件或獨立功能驗證。"
+    },
+    {
+      "id": "2026-12-15-midday:event-22",
+      "original_id": "event-22",
+      "category": "society",
+      "is_headline": false,
+      "title_zh": "Spirit Airlines資料出售獲准供AI訓練，再識別風險評估責任仍待釐清",
+      "lede_zh": "Spirit Airlines破產後，員工電子郵件、工作訊息與人事紀錄成為AI訓練資料交易的標的。Google出價1,000萬美元收購這批企業資料，法院於11月核准相關安排；方案納入第三方去識別化處理，但由誰評估員工身分可能被重新辨識的風險，仍未明確。\n\n這筆交易曾遭員工反對。他們擔心薪資、健康資訊、懲處紀錄與事件報告等機密資料，會在未經同意下被出售。飛行員另警告，若這類交易成為常態，使飛航人員不再相信重大飛行事件通報能維持機密，可能影響飛安通報的信任基礎。\n\n為推進交易，Google同意由Tonic.ai先處理資料，不接收原始紀錄。在隱私監察員協助建立保障措施後，員工接受安排並撤回異議。Tonic.ai表示，會以合成身分取代真實姓名等資訊，保留資料中的關係與脈絡，並將無法充分去識別化的文件排除；這些是公司的處理方案與主張，並不代表成效已獲獨立驗證。\n\nArs Technica報導時，Tonic.ai仍未選定評估再識別風險的合作方。Google雖已同意不得重新辨識員工身分，如何確認遵守這項限制，仍是爭點。倡議團體CAIDP已要求FTC調查企業資料交易及匿名化主張，包括個人資訊能否被重建；FTC確認收到申訴，但未進一步評論。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+        "published_at": "2026-12-14T12:00:59+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "法院核准交易與去識別化效果獲得驗證，是不同層次的保障；風險評估與合規確認責任是否清楚，攸關員工能否追蹤自身資料受到何種保護。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依Ars Technica已取得的報導節錄整理，非全文；未另取得法院裁定、交易文件、公司公開信或CAIDP申訴原文，亦無第二來源交叉核對。"
+    },
+    {
+      "id": "2026-12-15-midday:event-23",
+      "original_id": "event-23",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "Anthropic收緊Claude密碼學用途，學者憂安全限制阻礙防禦研究",
+      "lede_zh": "Anthropic收緊Claude使用條款，禁止使用者藉模型開發破解廣泛使用加密技術的新方法、改良既有破解方式，或求解相關基礎數學問題。限制也適用於已通過其Cyber Verification Program審核的安全研究人員，引發密碼學研究工具應如何管制的爭論。\n\n這波限制出現在AI業者確認加密技術漏洞、但未公開研究方法的背景下。OpenAI與Anthropic隨後加入新的安全過濾措施。Anthropic也承認，保障措施可能波及合法的數論、複雜度理論研究，部分情況下甚至影響安全通訊協定的設計工作；目前公開資訊並未交代相關漏洞與方法的完整技術細節。\n\n密碼學者Paul Grubbs在文章中反對這類限制，並稱已有同事在一般學術工作中遭主要模型拒絕協助。他指出，密碼分析與安全系統設計難以截然分開：安全證明往往需要模擬可能的攻擊，或說明攻擊某種設計如何轉化為基礎數學問題。若模型無法可靠區分安全證明與實際攻擊，過濾措施就可能阻礙防禦研究。\n\nGrubbs進一步警告，若獨立研究者無法取得強大的模型工具，長期可能在研究產出、經費與人才招募上落後，也可能讓政府機關取得知識優勢。這是他對限制後果的評估，而非已獲證實的結果。他主張讓獨立研究者取得模型，並由研究社群參與制定安全規則。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+        "published_at": "2026-12-14T15:19:57+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "管制的難點不只是阻擋攻擊用途，也在於能否保留驗證與改良安全系統所需的研究能力；限制範圍及申請使用的機制值得持續檢視。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依已取得的The Decoder報導正文整理；未另取得Anthropic條款原文、Grubbs文章或NSA公告，無第二來源交叉核對。來源未提供相關漏洞及研究方法的完整技術細節。"
+    },
+    {
+      "id": "2026-12-15-midday:event-24",
+      "original_id": "event-24",
+      "category": "technology",
+      "is_headline": false,
+      "title_zh": "AI摘要恐抹去情報不確定性，科學家籲保留原始資料查核",
+      "lede_zh": "AI協助整理情報時，風險未必來自憑空生成錯誤內容，也可能出在摘要與格式轉換讓原始資訊的不確定性消失。SpaceKnow首席科學家賴因斯坦近期在布拉格「人工智慧日」活動上提醒，資訊被整理得更完整、正式，不代表已經查證，高風險決策仍須保留人工檢核與獨立判斷。\n\n賴因斯坦在演講中分享一項案例：一份情報聲稱，某艘前往伊朗的商船可能載有與核武計畫相關的零組件。分析人員未進一步核實原始資料，就以AI整理成標準化航運報告，過程中忽略資訊的不確定性，讓尚未充分證實的內容以正式情報流傳，並促使相關單位投入資源。他表示，後來由資深分析師重新查核原始資料，才及時發現問題。\n\n他指出，情報分析從資料蒐集、來源驗證、資訊整合到報告製作，任何環節疏漏都可能影響判斷。因此，即使AI沒有直接捏造訊息，分析人員仍須確認摘要、改寫後的內容，是否保留原始資料中的限制，而不能將整理結果直接視為事實。\n\n賴因斯坦也介紹衛星影像分析用途。他表示，SpaceKnow Guardian平台結合AI與衛星影像，可辨識船舶、飛機及地面設備，並透過不同時期影像比對，追蹤設施增建與設備移動等變化。他強調，AI的價值在於協助分析人員從大量資訊辨識值得注意的變化，但輸出品質仍取決於資料、分析方法及查證流程。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社科技",
+        "url": "https://www.cna.com.tw/news/aopl/202612140225.aspx",
+        "published_at": "2026-12-14T18:18:50+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "資訊呈現得更流暢、格式更正式，不能取代來源可信度。高風險工作流程應檢查AI是否保留原始資訊的不確定性，而不只檢查文字是否通順。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依中央社已取得的報導節錄整理，非全文，未另取得演講影音或逐字稿。商船案例為賴因斯坦演講中分享，未獲獨立查證；平台能力為其介紹，非實測結果。"
+    },
+    {
+      "id": "2026-12-15-midday:event-25",
+      "original_id": "event-25",
+      "category": "science",
+      "is_headline": false,
+      "title_zh": "捷克團隊用AI長期追蹤蜂群，記錄蜂王休息與工蜂互動",
+      "lede_zh": "捷克理工大學研究團隊結合自主移動攝影機、電腦視覺與AI分析，長期追蹤蜂王與工蜂，記錄人工觀察難以持續掌握的蜂巢活動。在受觀察蜂箱中，研究人員發現蜂王偏好在特定位置休息，也記錄到工蜂對死亡蜂王與一般工蜂採取不同的搬運方式。\n\n這項研究由捷克理工大學電機工程學院團隊與英國、奧地利及土耳其學者合作。自2024年5月起，團隊部署8台機器人，持續監測4個觀察蜂箱，約九成監測時間用於追蹤蜂王。研究期間，受追蹤蜂王的累計移動距離超過100公里，系統蒐集約2500TB資料，相當於60億張影像，再由受訓練的AI協助辨識。\n\n觀察結果顯示，受監測蜂王一個月移動約1.5公里，單次休息最長約1.5小時；到了蜜蜂活動季節逐漸結束的10月，平均每天仍產下約187顆卵。研究人員也觀察到，一般工蜂死亡後，其他工蜂通常會將屍體搬出蜂箱；蜂王死亡後，工蜂卻會將牠搬到箱內不同位置，過程可能持續數小時。\n\n研究人員克拉伊尼克表示，蜂王雖是繁殖核心，蜂群運作仍仰賴工蜂分工合作；蜂王也須靠工蜂餵食維持產卵，冬季餵食減少時，產卵量便會下降。團隊接下來將擴大影像分析項目，探索集體決策與社會分工。這些行為紀錄來自本次受觀察蜂箱，尚不能直接視為所有蜂群的普遍規律。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社科技",
+        "url": "https://www.cna.com.tw/news/aopl/202612140241.aspx",
+        "published_at": "2026-12-14T19:08:25+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這項研究的重點在於以長期影像紀錄補足人工觀察的限制；資料規模雖大，解讀行為規律時仍須保留只有4個觀察蜂箱的範圍界線。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為中央社報導正文節錄，未取得全文或研究原始論文；本則依單一報導整理，未有其他來源交叉核對。"
+    },
+    {
+      "id": "2026-12-15-midday:event-26",
+      "original_id": "event-26",
+      "category": "science",
+      "is_headline": false,
+      "title_zh": "NASA三次私人太空人任務，兩次尚未簽妥載運合約",
+      "lede_zh": "NASA核定的三次私人太空人任務中，Axiom Space與Voyager Technologies尚未與SpaceX簽妥載運合約，只有Vast Space已取得合約。SpaceX向Ars Technica確認這項狀態，顯示任務獲得核定後，能否取得載人飛船仍是執行上的關鍵環節；未簽約並不等於任務已取消。\n\n這三次任務各可載送最多4人，前往國際太空站短期停留。Axiom先前已完成四次同類任務，此次再獲一次任務合約，Vast與Voyager則各獲一次。NASA要求私人太空人任務使用美國的載運服務，而SpaceX目前營運唯一具備載送太空人前往太空站能力的美國太空船。SpaceX表示，Vast已於2024年12月簽署載運協議。\n\nAxiom第五次任務原訂2027年上半年發射，但尚未公布乘員。公司發言人表示，理解SpaceX將重心放在Starship的決定，正與NASA及載運業者協調任務和時程，有進展時會再公布。Voyager的任務預定2028年執行，公司對目前狀態表示沒有可分享的資訊；Vast則表示，除了私人太空人任務已預訂Dragon，也持有最多兩次Dragon飛行的選擇權，以支援其Haven-1太空站。\n\nNASA確認，取得乘員載運服務是私人任務業者的責任，並表示仍在2027年太空站飛行時程中，為兩次私人任務保留時間。替代運具尚未就緒：Starliner預定2027年初再進行一次無人試飛，若順利，才可能於2028年載送NASA太空人前往太空站；能否進一步提供私人任務服務及其價格，目前仍不明確。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
+        "published_at": "2026-12-14T20:12:41+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "任務核定、太空站時段與載運合約是不同環節。即使NASA保留時段，業者仍須確保飛船與乘員安排，才能把規畫轉為實際飛行。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為Ars Technica報導正文節錄，未取得全文。SpaceX、NASA與業者回應均依該報導轉述，未另取得官方合約、聲明或任務時程文件。"
+    },
+    {
+      "id": "2026-12-15-midday:event-27",
+      "original_id": "event-27",
+      "category": "culture",
+      "is_headline": false,
+      "title_zh": "Lee Majors辭世享壽87歲，留下《The Six Million Dollar Man》螢幕形象",
+      "lede_zh": "以影集《The Six Million Dollar Man》主角Steve Austin為觀眾熟悉的演員Lee Majors，於週末辭世，享壽87歲。Ars Technica報導其死訊並回顧演藝生涯，多位曾合作的演員也發文悼念，追憶他的工作態度與相處時光。\n\n《The Six Million Dollar Man》始於1973年的電視試播作品，主角是一名在試飛事故中重傷的太空人，接受仿生肢體與眼睛改造後執行秘密任務。影集共播出五季，讓Majors廣為人知，並衍生出由Lindsay Wagner主演的《The Bionic Woman》。兩部影集於1978年結束後，兩人又在1987年、1989年及1994年的三部重聚電視電影中合作。\n\nMajors在2010年全系列推出DVD時受訪，曾將這部作品形容為適合家長與孩子一起看的家庭節目，並表示劇中不呈現血腥場面，自己飾演的角色不帶槍、不殺人。這是他當年的作品回顧，有別於此次悼念文章作者以童年收視經驗表達的懷念。\n\n在飾演Steve Austin之前，Majors曾演出《The Big Valley》及《Owen Marshall: Counselor at Large》；之後又在《The Fall Guy》飾演兼任賞金獵人的特技演員Colt Seavers，並於2024年電影重啟版客串。Wagner在悼文中回憶，兩人的友誼在重聚電影拍攝期間逐漸加深，後來一起出席活動、與影迷交流，成為她珍惜的記憶。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+        "published_at": "2026-12-14T21:00:25+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為Ars Technica人物悼念報導的正文節錄，未取得全文；死訊、過往訪談及悼念文字均依該報導整理，未另取得家屬公告、訪談原文或社群貼文核對。"
+    },
+    {
+      "id": "2026-12-15-midday:event-28",
+      "original_id": "event-28",
+      "category": "culture",
+      "is_headline": false,
+      "title_zh": "Disney+將納入TikTok粉絲短片，首波聚焦《Avengers: Doomsday》",
+      "lede_zh": "Disney+即將把經挑選的粉絲創作影片納入平台，透過與TikTok的合作，讓這些內容同時出現在TikTok及Disney+的短影音專區Verts。Disney表示，首波影片將以預定12月18日上映的Marvel電影《Avengers: Doomsday》為主題，讓粉絲創作成為新片宣傳的一環。\n\n參與創作者的影片可透過Disney+行動應用程式中的Verts專區觸及觀眾，增加社群平台以外的曝光管道。Disney也將邀請部分創作者加入與TikTok共同推動的創作者大使計畫，提供專屬活動的參與機會及其他職涯發展資源；影片上架與創作者培育，構成這次合作的兩個面向。\n\n這項安排也是Disney擴充串流應用程式用途的一部分。除了觀看電影與影集，平台還透過Podcast、幕後內容、獨家搶先看，以及數位漫畫、遊戲內獎勵等福利，讓觀眾接觸即將推出的作品，並可透過Fandango直接在應用程式內購買電影票。此次納入粉絲短片，進一步把創作者內容與片商既有的宣傳、觀影服務放在同一平台。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+        "published_at": "2026-12-14T18:17:53+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "合作讓創作者多了曝光與職涯資源，也使粉絲內容更直接進入片商的宣傳環境。值得觀察的是，平台如何區分合作宣傳與獨立評論；現有資料不足以判定參與者的評論自主是否受到限制。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依TechCrunch於2026年12月14日發布報導的已取得節錄整理，未取得全文，亦無其他來源可供交叉核對。"
     }
   ],
   "breaking_news": [],
   "meta": {
-    "generated_at": "2026-12-15T07:23:47.449481+08:00",
-    "total_articles": 30,
+    "generated_at": "2026-12-15T11:26:47.836814+08:00",
+    "total_articles": 28,
     "schema_version": "2.0",
-    "edition": "morning",
+    "edition": "midday",
     "model": "gpt-6.1-sol",
     "source_mode": "publisher-articles",
     "reading_time_estimated": true
   },
-  "window_start": "2026-12-14T19:00:00+08:00",
-  "window_end": "2026-12-15T07:00:00+08:00",
+  "window_start": "2026-12-14T11:00:00+08:00",
+  "window_end": "2026-12-15T11:00:00+08:00",
   "publication": {
-    "published_at": "2026-12-15T08:01:00.071488+08:00",
-    "issue_sha256": "e04f3b905d8ef21dfbf8f79ef6ae32af33d63f09abed97dabea55e08496f0667",
-    "identity": "2026-12-15-morning",
+    "published_at": "2026-12-15T12:01:00.103413+08:00",
+    "identity": "2026-12-15-midday",
+    "issue_sha256": "908c75abc57aab07a7f766facdeaed0ca6b14c9c84e5d51f7123e32c522793d4",
     "legacy_archive_untouched": true
   }
 }
