@@ -1,14 +1,18 @@
 {
   "schema_version": 2,
-  "issue_number": "2026-12-15-evening",
-  "issue_label_zh": "2026-12-15 科技晚報",
-  "date": "2026-12-15",
+  "issue_number": "2026-12-16-evening",
+  "issue_label_zh": "2026-12-16 科技晚報",
+  "date": "2026-12-16",
   "edition": "evening",
   "edition_label_zh": "科技晚報",
-  "date_display_zh": "2026年12月15日·星期二·科技晚報",
+  "date_display_zh": "2026年12月16日·星期三·科技晚報",
   "weather_locations": [],
   "tagline_zh": "由 AI 為你策展，掌握科技與時事",
   "categories": [
+    {
+      "id": "ai-ml",
+      "name_zh": "一手模型消息"
+    },
     {
       "id": "robotics",
       "name_zh": "機器人／具身智慧"
@@ -32,325 +36,257 @@
     {
       "id": "taiwan",
       "name_zh": "中文科技"
-    },
-    {
-      "id": "enterprise-cases",
-      "name_zh": "企業人工智慧案例"
     }
   ],
   "articles": [
     {
-      "id": "2026-12-15-evening:event-04",
-      "original_id": "event-04",
-      "category": "robotics",
+      "id": "2026-12-16-evening:event-01",
+      "original_id": "event-01",
+      "category": "ai-ml",
       "is_headline": true,
-      "title_zh": "Kodiak AI以無安全駕駛卡車替Ikea運貨，德州公路商業服務起步",
-      "lede_zh": "自駕卡車公司Kodiak AI宣布，一輛未配置車內安全駕駛的卡車，已每日在德州公路替Ikea運送貨物，開始提供商業化無人駕駛公路貨運服務。目前部署規模為一輛車，行駛達拉斯與休士頓之間的45號州際公路。\n\n這項進展建立在雙方四年的運輸合作之上。期間，Kodiak的自駕卡車運送Ikea商品近1,400車次，累計行駛超過80萬英里；在12月5日以前，這些車輛的駕駛座都配有安全操作員。如今的變化是移除車內安全駕駛，而非首次替Ikea運貨。\n\nKodiak向TechCrunch表示，計畫在2026年底前，讓五輛無人駕駛卡車投入公路營運，其中部分車輛可能服務其他客戶。這仍是擴張目標，不能與目前已投入運輸的單車規模混為一談。\n\n在商業模式上，Ikea採用的是由Kodiak持有、營運車輛並代為運貨的服務，而非自行購車後取得自駕技術授權。Kodiak創辦人Don Burnette表示，相較於開發技術，驗證並證明安全更為困難；此次開始商業運輸，也不等同其安全性已獲獨立驗證。",
+      "title_zh": "Google推出Lyria 4音樂模型，支援匯入錄音與分段修改",
+      "lede_zh": "Google發布音樂生成模型Lyria 4，讓使用者以自己的吉他樂句、哼唱旋律等錄音作為創作起點，再透過文字指令修改歌曲段落。Google表示，相較於過去通常產出完整片段、修改時得重新生成整段的模型，Lyria 4會預先規劃時間標記、速度、樂器與歌詞等歌曲結構，可生成最長5分鐘、取樣率48 kHz的歌曲。\n\n編輯功能涵蓋替換個別段落、改寫歌詞、切換曲風，以及更換獨立樂器音軌。Google也宣稱，模型能將歌曲轉換為六種語言，同時保留聲音特色、旋律與節奏。這些功能把操作範圍從一次產生歌曲，延伸到針對既有內容反覆調整。\n\nLyria 4正陸續透過Google Flow Music、Google AI Studio、YouTube Shorts與Gemini API推出，YouTube Studio預計稍後加入。Gemini應用程式則由Google AI Ultra訂閱用戶優先取得，編輯功能與更廣泛的使用權限將在未來幾個月逐步開放。\n\n模型仍有明確限制。Lyria團隊表示，極短片段的修改、拍號變換與發音仍是難題。Google另稱，藝人姓名只會作為概略風格提示，模型不會直接複製藝人；生成歌曲也會加入不可聽見的SynthID浮水印，供Gemini應用程式或驗證入口辨識。",
       "bullets_zh": [],
       "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-        "published_at": "2026-12-14T23:13:28+00:00",
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+        "published_at": "2026-12-16T09:08:30+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "分段與音軌編輯讓生成音樂更接近可反覆修訂的創作流程；但短片段修改與發音限制，仍是評估實際可用性的重要環節。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依The Decoder已取得的報導節錄撰寫，並非全文。模型能力、聲音保留、不直接複製藝人及浮水印機制均為Google或Lyria團隊說法，未經獨立實測驗證。"
+    },
+    {
+      "id": "2026-12-16-evening:event-16",
+      "original_id": "event-16",
+      "category": "robotics",
+      "is_headline": false,
+      "title_zh": "吳政忠看好無人化產業：未來5至10年是台灣機會，軟體與資安成關鍵",
+      "lede_zh": "台灣雲端物聯網產業協會12月16日召開會員大會，理事長吳政忠表示，人型機器人、無人機與無人載具將走進家庭和工廠，無人化產業可望成為台灣未來5至10年的重要機會。他並以1980年代台灣半導體產業作比喻，表達對這波發展的期待。\n\n吳政忠認為，龐大的人工智慧（AI）基礎建設投資需要透過實際應用回收成本，無人化將是其中一個方向。他也提到，投資人近期對AI投資回收逐漸失去耐心，但他判斷，短期市場情緒起伏不會改變AI發展的大趨勢。\n\n在產業布局上，吳政忠特別強調軟體的重要性，並指出資安與韌性同樣關鍵。他認為，隨著更多設備相互連結，資安問題將更嚴峻。上述家庭與工廠應用及成長時間，均屬他的產業展望，並非已公布的部署成果。協會當天也完成理監事與理事長改選，由吳政忠續任第9屆理事長。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社財經",
+        "url": "https://www.cna.com.tw/news/afe/202612160188.aspx",
+        "published_at": "2026-12-16T15:09:53+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這項展望將無人化的討論從硬體延伸到軟體、資安與韌性；判讀產業機會時，仍須區分長期成長預測與已落地的應用成果。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依中央社財經已取得的報導節錄撰寫，未取得全文。產業機會、應用方向與時間預測均為吳政忠的說法。"
+    },
+    {
+      "id": "2026-12-16-evening:event-02",
+      "original_id": "event-02",
+      "category": "tech-product",
+      "is_headline": false,
+      "title_zh": "Meta將Muse推向印度，訂閱、在地串接與WhatsApp通路同步布局",
+      "lede_zh": "Meta將人工智慧代理Muse帶進印度，首波支援iOS，之後將擴展至Android。印度是WhatsApp最大市場，用戶超過5億；這次推出距離Muse在美國登場已逾三個月，也緊接在Instinct、Twin等競爭代理遭WhatsApp平台政策排除之後。\n\nMuse可協助購物、製作每日與每週簡報，以及管理行程和電子郵件，除了Meta自家應用程式，也能連接Gmail、Drive、GitHub等工具。針對印度市場，Meta正串接Zomato、Swiggy、Blinkit等餐飲與生鮮配送平台，以及旅遊、娛樂、購物和生活服務，並支援以UPI付款。\n\n服務設有免費基本方案，付費方案則提供較高使用額度。印度市場的Power方案每月為1,599印度盧比，Maximum方案每月8,999印度盧比。Meta人工智慧產品副總裁Vishal Shah表示，代理服務可能需要大量運算資源，公司仍在調整擴張規模與成本之間的平衡。\n\n通路政策是此次推出的另一個焦點。Instinct因WhatsApp對第三方人工智慧聊天機器人的規範而停止當地平台服務，之後轉向Signal、Telegram及獨立應用程式。Muse也將在WhatsApp提供服務，但Meta表示，它並不依賴WhatsApp Business API。Shah另稱，公司正於不同國家測試Messenger與Instagram等管道，並依回饋決定後續推出方式。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+        "published_at": "2026-12-16T03:42:00+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-article",
       "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "這項部署的關鍵是從有安全操作員的運輸，轉為無車內安全駕駛的商業服務；判讀其成熟度時，仍須區分單車營運、未來擴張目標與安全驗證。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得TechCrunch報導全文。無安全駕駛營運與年底擴車計畫為公司說法；本次資料未包含獨立安全驗證結果。"
+      "editorial_analysis_zh": "Muse的印度布局同時涉及在地服務整合、訂閱定價與平台通路。當Meta自家代理進入WhatsApp、第三方代理卻失去該管道時，平台開放政策也成為競爭條件的一部分。",
+      "supporting_sources": []
     },
     {
-      "id": "2026-12-15-evening:event-05",
-      "original_id": "event-05",
-      "category": "robotics",
-      "is_headline": false,
-      "title_zh": "首爾啟動RideFlux自駕計程車免費試乘，副駕仍設安全操作員",
-      "lede_zh": "首爾12月15日啟動RideFlux自駕計程車試驗，初期開放民眾免費搭乘，但副駕駛座仍有一名安全操作員，另由遠端控制中心即時監控車輛。這是設有車內安全人員的試驗服務，並非完全無人的商業載客營運。\n\nRideFlux表示，試驗車輛是在燃油動力休旅車Genesis GV80上，安裝自家自動駕駛軟體。依首爾市政府公布的安排，車輛初期於平日上午10時至下午5時，在上岩數位媒體城一帶行駛，乘客可透過現代汽車的Shucle應用程式叫車。\n\n市府計畫於2027年增加車輛、擴大服務範圍，預計第一季有三輛RideFlux計程車投入營運，並以2028年前將服務擴展至包括江南區在內的主要區域為目標；屆時也可能有其他業者加入。\n\n首爾市政府官員表示，計畫重點是蒐集真實道路行駛資料，提升韓國企業的人工智慧技術能力。市府另設定2030年前累積一億公里學習資料的目標，目前的免費試乘是這項資料蒐集與技術發展計畫的一環。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社國際",
-        "url": "https://www.cna.com.tw/news/aopl/202612150173.aspx",
-        "published_at": "2026-12-15T15:13:40+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這項試驗把民眾叫車服務與道路資料蒐集結合，但車內安全操作員與遠端監控仍是部署條件，不能直接視為完全無人營運的成果。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本次取得中央社報導節錄，非全文。車輛技術說明來自RideFlux，服務安排、擴張與資料蒐集目標為首爾市政府說法。"
-    },
-    {
-      "id": "2026-12-15-evening:event-06",
-      "original_id": "event-06",
+      "id": "2026-12-16-evening:event-04",
+      "original_id": "event-04",
       "category": "tech-product",
       "is_headline": false,
-      "title_zh": "英國要求WhatsApp暫向第三方AI代理開放，Meta競爭調查持續",
-      "lede_zh": "英國競爭及市場管理局（CMA）要求Meta，允許自家Muse以外的人工智慧代理在英國的WhatsApp上運作。這項要求是監管機關在競爭調查期間採取的臨時措施，並不代表已認定Meta違反競爭法規。\n\n調查焦點在於，Meta是否藉由阻擋第三方AI聊天機器人存取WhatsApp、透過平台與使用者互動，而濫用市場主導地位。CMA指出，Meta自家的Muse在應用程式內容易取得，因此擔心排除其他服務，會限制英國使用者選擇AI代理的能力。\n\nCMA也認為，在AI代理推出與被採用的關鍵階段，競爭者無法進入WhatsApp，可能妨礙競爭市場形成與成長。這是監管機關提出的競爭疑慮，仍待調查釐清；CMA將持續蒐集證據，判斷Meta是否違法，並在網站公布進度。\n\n歐盟也曾在6月採取類似措施，由歐盟執委會要求Meta在調查潛在反壟斷違規期間，向其他AI代理開放WhatsApp。英國此次措施同樣是在最終調查結果出爐前，先要求開放平台入口。",
+      "title_zh": "LG預告116吋Micro RGB電視，以四色背光搭配最高180Hz更新率",
+      "lede_zh": "LG在2027年1月CES展前揭露116吋Quad Color Micro RGB AI電視，將原有紅、綠、藍三色LED背光擴充為加入青色的四色RGBC架構。新機搭載Alpha 11 AI Processor 27處理器，並支援最高180Hz可變更新率。\n\n這次顯示架構的變化集中在背光。Micro RGB電視結合傳統LCD面板與密集排列的彩色LED背光，藉此控制區域明暗與色彩；新機則在RGB基礎上增加青色LED。LG將這套技術稱為Ultra Density RGB Color Tech with Quad Color Enhancer，宣稱為全球首創，並可提供更豐富、控制更精確的色彩，BT.2020色域覆蓋率最高達130%。\n\n處理器方面，新機運用影像處理技術控制Micro RGB背光，方式類似對OLED像素的控制，但顯示架構仍是LCD搭配LED背光。LG也表示，接下來的Micro RGB evo AI電視將採用Ultra Density RGB Color Tech，並宣稱架構升級已消除色彩串擾。這些色彩表現與改善幅度屬產品宣稱，尚不能視為獨立實測結果。",
       "bullets_zh": [],
       "source": {
         "name": "Engadget",
-        "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
-        "published_at": "2026-12-15T02:44:35+00:00",
+        "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/",
+        "published_at": "2026-12-16T01:00:00+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這起調查關注的不只是AI服務本身，也包括通訊平台能否決定哪些AI服務接觸使用者。臨時開放要求與最終違法認定，必須分開看待。",
+      "editorial_analysis_zh": "這次更新的重點不只是螢幕尺寸，而是增加背光原色與調整控制架構。規格能否轉化為實際觀看優勢，仍需後續獨立測試判斷。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "本次取得Engadget報導節錄，非全文；未另取得CMA命令原文或Meta回應。"
+      "source_evidence_note_zh": "已取得Engadget報導節錄，非全文；未取得獨立測試資料，全球首創、色域與色彩改善等說法未經本次獨立驗證。"
     },
     {
-      "id": "2026-12-15-evening:event-10",
-      "original_id": "event-10",
+      "id": "2026-12-16-evening:event-08",
+      "original_id": "event-08",
       "category": "vc-business",
       "is_headline": false,
-      "title_zh": "美商務部長17日赴參院聽證，AI晶片出口許可與Megaspeed列管受關注",
-      "lede_zh": "美國商務部長盧特尼克預計12月17日出席聯邦參議院銀行委員會聽證會，先進AI晶片流向中國、出口許可審查及雲端運算服務管制，將是可能受到追問的重點。跨黨派議員已要求商務部在聽證會前，撤銷或暫停允許輝達AI晶片出貨至中國及東南亞「中間商」的許可證；這是議員提出的要求，並非已執行的措施。\n\n新加坡雲端服務業者Megaspeed的列管時程是爭議之一。該公司自2024年起因涉嫌違反出口管制遭到調查，直到今年11月23日才與6家關聯企業一同被列入實體清單。美國財政部長貝森特先前表示，數月前就有人提議將Megaspeed納入清單，並認為商務部應為處理情形負責。\n\n出口許可的審查也可能成為焦點。路透社先前報導，美國已核准向包括阿里巴巴、騰訊及字節跳動等10家中國企業出售H200晶片，後續獲准企業還包括與黑名單企業有關聯的伺服器製造商Maginfra。部分議員及受諮詢的前官員質疑審查是否充分，但相關質疑不能視為違規已獲證實。\n\n管制範圍也涉及遠端使用晶片，而不只是實體出貨。中國AI開發商透過租用東南亞資料中心的運算服務取得先進晶片算力，美國商務部直到2026年11月才對相關遠端存取祭出限制。盧特尼克近日則在社群平台為施政辯護，宣稱過去兩年的執法行動「非常有效」；聽證會尚未舉行，實際答覆與後續處置仍待觀察。",
+      "title_zh": "路透：浪潮相關企業供應字節跳動至少40億美元運算設備",
+      "lede_zh": "路透社分析出貨紀錄指出，美國將中國伺服器製造商浪潮集團列入黑名單、並緊縮先進晶片出口限制後，浪潮相關企業仍向人工智慧開發商字節跳動運送至少價值40億美元的運算設備。這批交易凸顯，出口管制對集團本身與關係企業的適用範圍，是檢視人工智慧伺服器供應鏈的重要環節。\n\n依路透社的紀錄分析，自美國2022年開始限制先進晶片出口中國以來，字節跳動向東南亞輸出的伺服器總值達110億美元，其中約四成由浪潮相關企業供應，出貨時間大多落在2024年與2025年。報導描述的供應網絡，包含浪潮旗下關係企業及具有股權關聯的公司。\n\n美國因擔憂浪潮在中國軍事現代化過程中扮演的角色，於2023年將其列入黑名單，限制其取得美國技術。不過，這項措施並未自動涵蓋浪潮相關企業；部分公司仍持續供應高價伺服器，並宣傳搭載受管制輝達晶片的設備。\n\n報導中的分析人士認為，這顯示美國阻止中國取得敏感技術的措施可能存在漏洞。這是對管制效果的判斷，不能直接推導為所有相關出貨均屬違法；企業間的股權關係、黑名單適用範圍與個別交易的合規性，仍須分開看待。",
       "bullets_zh": [],
       "source": {
         "name": "中央社國際",
-        "url": "https://www.cna.com.tw/news/aopl/202612150111.aspx",
-        "published_at": "2026-12-15T12:38:25+08:00",
+        "url": "https://www.cna.com.tw/news/aopl/202612160268.aspx",
+        "published_at": "2026-12-16T17:24:45+08:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "",
+      "editorial_analysis_zh": "這起案例的產業焦點不只是設備金額，也在於集團與關係企業之間的管制落差；評估出口限制成效，不能只看母公司是否已被列入黑名單。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "已取得中央社報導節錄，未取得路透社原始報導、出口許可文件或聽證會紀錄。文中預期質詢方向屬會前資訊，不代表已發生的問答。"
+      "source_evidence_note_zh": "本次取得中央社國際轉述路透社調查的報導節錄，未取得路透社原文或底層出貨紀錄，無法獨立核驗交易金額、設備內容及個別交易的合規性。"
     },
     {
-      "id": "2026-12-15-evening:event-11",
-      "original_id": "event-11",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "輝達收跌3.1%至123.62美元，回吐黃仁勳回任以來漲幅",
-      "lede_zh": "輝達12月14日股價下跌3.1%，收在123.62美元，創2025年5月以來低點，也跌破公司宣布黃仁勳回任執行長前的收盤價，回吐回任消息公布以來的漲幅。\n\n輝達11月23日宣布黃仁勳回任，當天股價上漲31%；在此之前的最後一個交易日、11月20日，收盤價為125.53美元。此次收盤已低於該價位。宣布回任時，距離董事會接受黃仁勳辭呈尚不到兩週。\n\n分析師評價則未隨股價同步全面轉向。金融服務公司StoneX分析師艾克里在11日的報告中，將輝達目標價由270美元下修至200美元，但仍維持「買進」評等。倫敦證券交易所集團追蹤的評等中，52位分析師給予「買進」或「強力買進」、10位給予「持有」，另有2位給予「賣出」或「強力賣出」，目標價中位數為230美元；這些數字是分析師評估，不是未來股價的保證。\n\n公司治理方面，《紐約時報》在美股收盤後報導，輝達董事會讓黃仁勳回任前，國家情報總監克雷頓與副總統范斯的國安顧問席姆斯曾協助安撫董事會。這項報導的發布時間晚於當日收盤，不能據此認定它是當天股價下跌的原因。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社財經",
-        "url": "https://www.cna.com.tw/news/afe/202612150223.aspx",
-        "published_at": "2026-12-15T17:04:27+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得中央社報導節錄；其中CNBC及《紐約時報》的內容為中央社轉述，未取得兩家媒體的原始報導全文。"
-    },
-    {
-      "id": "2026-12-15-evening:event-12",
-      "original_id": "event-12",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "台積電收2000元、台股跌926點，資安與無人機股逆勢走強",
-      "lede_zh": "台灣科技權值股12月15日普遍下跌，台積電盤中一度跌破2000元，終場收在2000元，下跌50元、跌幅2.44%。加權指數盤中跌逾千點，收盤下跌926.11點至36102.06點，跌幅2.5%，成交金額新台幣6019.83億元。\n\n其他大型科技股也走弱，聯發科收3355元，下跌2.75%；台達電收919元，下跌2.23%；鴻海收206元，下跌1.44%。市場同時面對費城半導體指數下跌3.07%，並觀望美國商務部長盧特尼克17日出席國會聽證會。\n\n科技類股表現並不一致。資安股資通、宏碁資訊分別以91.9元及276元漲停作收，安碁資訊上漲5.34%、驊宏資上漲5.3%。無人機相關股票也受到採購題材帶動；國防部無人機標案預計明年1月開標，採購規模約321億9381萬元、涵蓋5型共2299套系統，雷虎、中光電投控、世紀、亞航及邑錡均收漲停。\n\n康和投顧資深經理呂晉維認為，年底假期與不確定因素使市場觀望氣氛濃厚，本土法人是否出現年底作帳行情仍待觀察。他指出，美國AI產業的融資與庫存問題尚須進一步釐清，並認為台股籌碼仍不夠穩定；這些是其市場判斷，不能視為相關產業問題已全面獲得確認。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社財經",
-        "url": "https://www.cna.com.tw/news/afe/202612150167.aspx",
-        "published_at": "2026-12-15T14:59:28+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得中央社報導節錄，未取得完整報導、交易所原始行情或國防部標案文件。分析師意見來自中央社報導，非本刊採訪。"
-    },
-    {
-      "id": "2026-12-15-evening:event-13",
-      "original_id": "event-13",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "雲端資本支出撐出口　國泰台大上修2026年台灣成長預測至13.1%",
-      "lede_zh": "雲端服務供應商上修資本支出，支撐台灣出口與投資，國泰台大團隊因此調高2026年經濟成長率預測。團隊12月15日公布，將預測值由11.6%上修至13.1%；但考量AI融資壓力、投資變現能力及較高基期，對2027年的成長預測仍維持5.1%，較主計總處預估的6.51%保守。\n\n國泰台大產學合作計畫協同主持人徐之強表示，美國雲端服務供應商上修資本支出，是今年台灣出口與投資保持暢旺的重要因素。展望2027年，他預期全球科技大廠雲端支出的成長將放緩，但全球經濟穩健成長與科技廠擴產，仍有助於支撐台灣出口及投資動能。\n\n國泰金控協理陳欽奇指出，市場預期美國5大雲端服務供應商2027年資本支出約為1.2兆美元；依其提出的估計，若支出每減少1000億美元，可能影響台灣GDP達0.8個百分點。上述資本支出規模與GDP影響幅度，分別屬市場預期及估算，並非已發生的支出或經濟損失。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社財經",
-        "url": "https://www.cna.com.tw/news/afe/202612150210.aspx",
-        "published_at": "2026-12-15T16:35:00+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這項預測凸顯大型雲端業者資本支出與台灣出口、投資動能的連動。觀察AI投資對科技產業的影響，除了支出規模，也須留意融資壓力與投資變現能力；市場預期及情境估算則不宜視為已實現的經濟成果或損失。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "來源為中央社財經報導正文節錄，非全文；未另取得國泰台大團隊的原始預測報告或估算方法。"
-    },
-    {
-      "id": "2026-12-15-evening:event-14",
+      "id": "2026-12-16-evening:event-14",
       "original_id": "event-14",
       "category": "vc-business",
       "is_headline": false,
-      "title_zh": "新加坡分析師估2027年成長3.8%　AI景氣續航與泡沫風險並列",
-      "lede_zh": "AI帶動的科技景氣能否延續，成為新加坡經濟展望的重要變數。新加坡金融管理局12月15日發布經濟分析師調查，受訪分析師將2026年全年經濟成長預測上調至約6%，對2027年GDP成長率的預測中位數則為3.8%。\n\n調查呈現AI投資循環的兩面性：分析師認為，若AI帶動的科技景氣持續走強，將是支撐新加坡經濟前景的關鍵；另一方面，AI泡沫破裂及其對金融市場的外溢效應，也名列最常被點出的下行風險。這是受訪者提出的風險情境，不代表泡沫已破裂，或必然引發金融衝擊。\n\n就經濟表現與預測而言，報告列出新加坡2026年第3季GDP年增率為6.1%，分析師預估第4季成長5.5%；製造業、營建業、批發與零售貿易等領域的全年預測均獲上修。這些領域的預測調整，不能全數歸因於AI；調查所指出的科技利多，仍取決於AI景氣能否持續。",
+      "title_zh": "台積電領軍台股收漲764點，財長指AI政策與投資效益疑慮牽動市場",
+      "lede_zh": "台股12月16日由早盤重挫轉為收高，加權指數盤中高低震盪約2099點，終場上漲764.46點、收36866.52點，漲幅2.12%，成交值新台幣8646.17億元。台積電等電子權值股反彈，電子類股指數收漲2.49%。\n\n台積電早盤一度跌至1960元，失守2000元關卡，隨後回升，終場收2020元、上漲1%。其他電子權值股也收高，聯發科漲4.62%、鴻海漲2.91%、台達電漲5.66%；記憶體族群中，南亞科上漲7.72%，華邦電與晶豪科漲停。\n\n市場對AI投資的評價仍是關注焦點。財政部長莊翠雲同日在立法院表示，近期股市動盪，主要受到美國AI監理及資料中心建置政策不明，以及市場重新檢視AI產業資本支出規模、投資效益與未來獲利展望等因素影響。她認為，台股高市值個股與AI產業相關，且與美股連動密切，因此對國際變化較為敏感。\n\n對於當天早盤跌勢，台新臺灣中小主動式ETF基金經理人沈建宏則將AI融資疑慮、通膨數據及市場對美國進一步升息的憂慮列為影響因素。至於國安基金操作，莊翠雲表示，執行秘書依委員會授權、視市場情況動用資金，相信基金會作審慎調整；這項回應並未確認當天盤中的具體交易。",
       "bullets_zh": [],
       "source": {
-        "name": "中央社國際",
-        "url": "https://www.cna.com.tw/news/aopl/202612150177.aspx",
-        "published_at": "2026-12-15T15:37:49+08:00",
+        "name": "中央社財經",
+        "url": "https://www.cna.com.tw/news/afe/202612160173.aspx",
+        "published_at": "2026-12-16T14:48:21+08:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "來源為中央社國際報導正文節錄，非全文；未另取得新加坡金融管理局原始調查報告。成長預測與風險判斷為報導所載受訪分析師意見，非金管局本身的成長預測。"
+      "editorial_analysis_zh": "單日反彈不等於AI投資疑慮已消退。科技股後續評價仍須區分政策不確定性、資本支出規模與獲利展望，不能只用指數漲跌判定產業投資成效。",
+      "supporting_sources": [
+        {
+          "source_name": "中央社財經",
+          "source_title": "挨批護盤滿月仍下挫　財長：台股美股連動、國安基金審慎調整",
+          "source_url": "https://www.cna.com.tw/news/afe/202612160206.aspx"
+        }
+      ],
+      "source_evidence_note_zh": "本則整合兩篇中央社報導節錄，未取得完整報導或國安基金當日交易資料。市場波動原因分別為財政部長及基金經理人的判斷，並非已獨立驗證的單一因果解釋。"
     },
     {
-      "id": "2026-12-15-evening:event-15",
+      "id": "2026-12-16-evening:event-15",
       "original_id": "event-15",
       "category": "vc-business",
       "is_headline": false,
-      "title_zh": "華南永昌展望AI供應鏈　關注雲端與台積電指引、GPU與ASIC雙軌發展",
-      "lede_zh": "AI供應鏈下一階段的需求走向，成為華南永昌證券12月15日舉行的2027年投資趨勢展望會焦點之一。華南永昌投顧董事長呂仁傑認為，2027年上半年應先觀察AI發展方向，重點包括美國4大雲端服務供應商與台積電的指引。\n\n相較於短期市場的不確定性，與會的資深科技產業專家陳子昂對半導體中長期需求持較正面看法。他認為，近期AI市場的雜音屬於「去風險」，而非「泡沫化」，並預估2026年全球半導體產值將突破1.6兆美元，2030年有機會達到3.2兆美元。\n\n在算力供應鏈方面，陳子昂預期GPU與ASIC將雙軌並行發展，並看好台灣供應鏈承接兩類需求的機會。這項判斷將台灣產業前景從輝達GPU延伸至不同算力架構，但產值規模及供應鏈受惠程度均屬其預測，不能視為已實現的營收或訂單。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社財經",
-        "url": "https://www.cna.com.tw/news/afe/202612150197.aspx",
-        "published_at": "2026-12-15T16:01:32+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "來源為中央社財經報導正文節錄，非全文；未另取得展望會簡報、半導體產值估算方法，或雲端業者與台積電的原始指引。"
-    },
-    {
-      "id": "2026-12-15-evening:event-03",
-      "original_id": "event-03",
-      "category": "security",
-      "is_headline": false,
-      "title_zh": "IIS漏洞遭用於AI輔助攻擊，約80個美國政府單位列入受害資料",
-      "lede_zh": "微軟網際網路資訊服務（IIS）近期揭露的漏洞遭駭客利用，一批攻擊資料列出約80個美國聯邦、州與地方政府受害單位，包括NASA、能源部及專利局。這波攻擊被報導為AI輔助入侵，但各機關受影響程度尚未全面確認，不能將名單中的所有單位視為已證實發生同等規模的資料外洩。\n\n追查行動的資安業者包括SocRadar、Hudson Rock與Infrawatch。業者表示，兩名駭客不慎將資料暴露在網路上，才讓攻擊活動曝光。IIS廣泛用於架設網站與提供線上服務；Hudson Rock與SocRadar另指出，這兩名駭客可能鎖定的目標超過300個，但潛在目標數不等於已確認受害數。\n\n機關回應顯示，目前可確認的情況並不一致。專利局表示，12月10日偵測到蓄意入侵，但影響非常有限，沒有證據顯示敏感資料外洩。能源部未直接回應是否遭入侵，僅表示已知悉漏洞，資安團隊正評估通報活動並採取保護措施。NASA則表示，通常不評論個別潛在漏洞報導；駭客資料顯示其登入憑證與電子郵件信箱檔案遭竊，但此說法未獲NASA確認。\n\nAI是否、以及在多大程度上加速這波攻擊，仍須與已確認的入侵事實分開看待。SocRadar執行長歐納爾宣稱，AI可讓攻擊者行動速度最高達以往100倍，這是業者對攻擊能力的判斷，並非本案已獨立驗證的量測結果。現階段明確的風險在於，廣泛部署的網站服務軟體漏洞已遭利用，而完整受害範圍與損害仍待釐清。",
+      "title_zh": "輝達據報遭紐約州發傳票，多州調查涉及晶片出口合規與公司治理",
+      "lede_zh": "輝達面臨的州政府調查據報再增一起。知情人士表示，紐約州檢察長詹樂霞辦公室的調查人員已於11月向輝達發出傳票，調查董事會及高層的知情程度，以及執行長黃仁勳與一名客戶的往來。美國官員懷疑該客戶將人工智慧晶片走私至中國，這仍屬待調查的懷疑。\n\n輝達上週在提交給美國證券管理委員會的季度申報文件中揭露，多個州政府機關正在調查與Megaspeed或其他前任、現任客戶相關的事項。公司列出的調查範圍涵蓋出口管制合規、內部控制、董事會對黃仁勳所作決定及對公司的監督，以及公開揭露內容；也包括黃仁勳的私人關係、決策與行動。\n\n加州檢察長邦塔11月也已向輝達發出調查傳票，要求提供公司是否誤導投資人，以及其行為是否協助中國取得先進晶片或機密資訊的相關資料。邦塔表示，加州也在調查事件是否涉及刑事違法。美國證券管理委員會、司法部與商務部亦正展開調查；上述調查並不等同於已認定輝達違法。",
       "bullets_zh": [],
       "source": {
         "name": "中央社國際",
-        "url": "https://www.cna.com.tw/news/aopl/202612150158.aspx",
-        "published_at": "2026-12-15T14:33:08+08:00",
+        "url": "https://www.cna.com.tw/news/aopl/202612160166.aspx",
+        "published_at": "2026-12-16T14:33:06+08:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "受害名單、機關確認與潛在目標是三種不同證據層次。評估這波事件時，應先區分已確認影響與待查說法，避免以AI攻擊速度的業者主張取代實際損害證據。",
+      "editorial_analysis_zh": "這起事件的科技產業焦點在於AI晶片出口合規、客戶往來管理，以及董事會監督與投資人揭露，而非私人關係本身。後續應區分調查要求、公司揭露與最終法律認定。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "來源為已取得的中央社綜合外電報導節錄，非完整全文；節錄包含路透社檢視資料、資安業者說法及機關回應，未另行取得路透社原文、駭客資料或業者報告。入侵嚴重程度與AI加速幅度未獲獨立驗證。"
+      "source_evidence_note_zh": "本則依中央社綜合外電報導節錄撰寫，未直接取得其所引述的原始外媒全文、公司申報文件、傳票或政府公告。紐約州傳票消息來自知情人士說法，相關嫌疑與調查內容均非違法定論。"
     },
     {
-      "id": "2026-12-15-evening:event-16",
-      "original_id": "event-16",
+      "id": "2026-12-16-evening:event-17",
+      "original_id": "event-17",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "美國與阿根廷簽科技繁榮協議，合作涵蓋超級智慧、核能與太空",
+      "lede_zh": "美國與阿根廷簽署「科技繁榮協議」，合作方向涵蓋超級智慧、核能、關鍵礦產與太空。白宮在公布20國集團（G20）峰會成果時表示，這是美國在西半球簽署的首份科技繁榮協議。\n\n白宮同時表示，峰會的「多羅宣言」將經濟成長、能源與創新列為優先事項，各國領袖肯定超級智慧改變經濟體系的潛力。美阿協議則列出雙方預定展開合作的科技領域；相關表述是合作方向與政策主張，不能據此認定已有具體技術成果或投資落地。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社國際",
+        "url": "https://www.cna.com.tw/news/aopl/202612160158.aspx",
+        "published_at": "2026-12-16T14:06:49+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這份協議值得追蹤的是跨領域科技合作如何轉為具體專案。合作方向、資金承諾與實際執行進度，應分開判讀。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依中央社國際已取得的報導節錄撰寫，未直接取得白宮新聞稿、宣言或美阿協議原文。現有資料未列出該協議的個別專案、投資金額及執行時程，無法判定其具體投資範圍；峰會整體投資與採購總額不等同本協議或AI投資金額。"
+    },
+    {
+      "id": "2026-12-16-evening:event-18",
+      "original_id": "event-18",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "甲骨文披露157億美元設備融資額度，傳供應商為輝達仍待證實",
+      "lede_zh": "甲骨文在第二季財報電話會議中披露一筆157億美元的有擔保融資額度，未公布設備供應商名稱。Semafor報導指供應商為輝達，但這項身分尚未獲公司證實；報導刊出時，輝達未立即回應置評請求，甲骨文則拒絕評論。\n\n依甲骨文財務長馬克森的說明，這筆借款採固定利率5.5%，分5年償還，並以融資購買的設備作為擔保。甲骨文沒有必須動用額度的義務，因此，已披露的融資額度不能直接視為全數借款或設備支出已經發生。\n\n供應商提供融資或信用支持的做法，也引發市場對AI基礎建設「循環融資」的疑慮：企業以投資、融資或擔保支持客戶購買自家產品，使資金與營收相互支撐。這是市場對交易模式的疑慮，不能直接當作甲骨文這筆融資已形成循環融資的結論。\n\n另一方面，輝達在季度報告中揭露，對AI雲端合作夥伴的雲端服務採購承諾達320億美元。輝達也表示，應收帳款增加，部分原因是對某些具投資等級信評的客戶延長付款期限。這些揭露呈現其與客戶之間的資金及採購安排，但不能單憑這些資訊確認其就是甲骨文本次融資的供應商。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社國際",
+        "url": "https://www.cna.com.tw/news/aopl/202612160126.aspx",
+        "published_at": "2026-12-16T12:52:38+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "判讀AI設備融資時，應分清楚額度、實際動用金額與供應商身分。這筆交易已有條件揭露，但仍不足以將未確認的供應商關係或市場疑慮寫成定論。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依中央社國際已取得的報導節錄撰寫，未直接取得Semafor報導、財報電話會議紀錄或公司季度報告。來源明載路透社無法獨立查證Semafor所報導的供應商身分；融資條件與輝達相關財務揭露，均依節錄中的歸屬呈現。"
+    },
+    {
+      "id": "2026-12-16-evening:event-05",
+      "original_id": "event-05",
       "category": "security",
       "is_headline": false,
-      "title_zh": "國安人士指AI假帳號用於介選　卓榮泰稱將強化不實傳播規範",
-      "lede_zh": "國安人士近期指控，中國對台認知作戰與介選結合AI技術，建立大量假帳號並分析受眾習慣，再客製化投放涉及民生與價值觀爭議的內容，意圖分化台灣社會、影響選民投票意向。\n\n行政院長卓榮泰12月15日接受媒體聯訪時也指稱，中共對台單位與發言系統曾對特定候選人進行人身攻擊、傳播錯假訊息，另透過影片、短影音與文字等形式，企圖影響選舉結果。相關操作手法與目的均為國安人士及卓榮泰提出的指控。\n\n對於防範方向，卓榮泰表示，政府將運用各種技術加以防範，並依這次經驗，針對未來國內的不實傳播提出更強而有力的規範。他將維護民主政治、不受不民主國家破壞，列為相關措施的目標。",
+      "title_zh": "Allstate揭露網攻導致系統停用，稱可能由AI驅動",
+      "lede_zh": "美國保險公司Allstate在提交美國證券交易委員會的申報文件中，揭露先前大規模系統中斷與網路攻擊有關。公司目前判斷攻擊由AI驅動，並表示事件使其必須將應用程式下線、暫停其他系統的存取。\n\nAllstate表示，自2026年11月18日起，在技術環境中陸續發現可疑活動。美國感恩節假期前，網站已無法正常服務客戶，使中斷情況受到外界注意。客戶無法登入帳戶，向業務員詢問時，業務員也不清楚發生什麼事；客戶當時未獲告知公司是否遭受攻擊，以及個人資料是否安全。\n\n公司表示，仍在調查事件的完整範圍、性質與影響，但目前認為事件未對、也不會對財務狀況造成重大影響。Allstate同時表示，正與執法機關合作，並回應監管機關的詢問。上述財務影響判斷屬公司立場，調查尚未完成。\n\n營運端則已出現損失與補助安排。TechCrunch報導，Allstate管理階層在內部會議承認，代理機構於停機期間仍承擔營運支出，並提供每名業務員最低500美元、最高1萬5,000美元、平均約2,000美元的財務援助。公司也承諾彌補受影響客戶的損失，但代理機構仍在處理服務中斷的後續問題。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+        "published_at": "2026-12-15T23:48:41+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "事件凸顯，企業對財務重大性的判斷，與客戶及業務通路承受的營運衝擊，是不同層次的問題。AI是否、以及如何參與攻擊，也應與已確認的系統停用影響分開檢視。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得TechCrunch報導正文；申報文件及內部會議內容依該報導，未另取得原始文件。攻擊由AI驅動是Allstate目前的判斷，並非本次獨立技術鑑識結論。"
+    },
+    {
+      "id": "2026-12-16-evening:event-06",
+      "original_id": "event-06",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "G20對AI監管仍有分歧，英國倡議先採自願安全承諾",
+      "lede_zh": "20國集團（G20）峰會落幕，各國對AI安全規範的約束力仍有分歧。美國總統川普表示，拒絕建立限制或過度監管AI的全球主義體制，但不排除與中國就安全護欄達成共識；歐洲多國領袖則主張共同監管先進AI，並針對可能失去技術控制的領域建立承諾。\n\n義大利總理梅洛尼呼籲，各國政府與AI開發商應達成可驗證的承諾，涵蓋的領域包括核武、生化武器的使用與設計、針對關鍵基礎設施的網路攻擊，以及可在無人監督下自我改進的系統。芬蘭總統史塔布也主張管控最先進的AI模型；德國總理梅爾茨則預測，各國將逐步形成更廣泛的監管共識。\n\n中國國家主席習近平在會中推廣北京主導的合作架構，表示將成立新興科技治理聯合研究中心，並邀請G20成員加入中國與29國於7月共同發起的「世界人工智慧合作組織」，以推動AI國際合作與全球治理。\n\n英國首相柏南原本希望，在明年11月於曼徹斯特舉行的G20峰會簽署「曼徹斯特協定」。不過，他承認各國立場不同，並表示領袖們認同協定初步應採自願性質，由各國自行決定如何在國內落實安全原則，而非承諾遵守具約束力的規範。他也坦言，要美國接受比自願措施更有約束力的規則是一項挑戰。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社國際",
+        "url": "https://www.cna.com.tw/news/aopl/202612160269.aspx",
+        "published_at": "2026-12-16T17:26:47+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "分歧不只在於是否需要AI安全護欄，也在於承諾能否驗證、由誰落實，以及是否具有約束力。自願原則與可驗證承諾之間的落差，將是觀察後續協商的重點。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得中央社報導節錄，非全文；內容涉及的外媒報導與各國領袖發言，未另取得原文或完整逐字稿。"
+    },
+    {
+      "id": "2026-12-16-evening:event-11",
+      "original_id": "event-11",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "賴清德指境外訊息操作結合AI、假帳號與分群投放，選後仍持續",
+      "lede_zh": "兼任民進黨主席的總統賴清德12月16日表示，境外訊息操弄在九合一選舉後仍未停歇，操作方式涉及AI技術、境外註冊假帳號及客製化訊息投放。相關談話由民進黨發言人吳崢在中常會後轉述。\n\n賴清德表示，根據國安單位掌握的情況，中國對台認知作戰與介選手法持續變化。他指稱，操作者結合AI技術大量建立假帳號，分析不同群體的使用習慣，進行受眾分群後再投放客製化內容，意圖觸及不同群體、挑起對立情緒並影響投票意向。\n\n對於選後情況，賴清德指稱，相關操作仍透過假帳號反串、散布不實罷免呼籲，或利用民生與價值觀議題製造矛盾，企圖削弱民眾對選舉的信任。他表示，政府相關單位將密切掌握訊息操作情勢，並呼籲黨公職透過線上、線下交流，鼓勵民眾理性判讀資訊、辨識錯假訊息。",
       "bullets_zh": [],
       "source": {
         "name": "中央社政治",
-        "url": "https://www.cna.com.tw/news/aipl/202612150052.aspx",
-        "published_at": "2026-12-15T10:38:20+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "若相關指控成立，防範不實傳播便不能只檢視單則內容，也須關注假帳號、受眾分析與客製化投放如何結合。政府後續提出何種技術措施與規範，將是觀察重點。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依實際取得的中央社報導節錄撰寫，未取得全文或其他來源交叉驗證。AI操作手法及介選意圖為報導所載國安人士說法，並非獨立驗證結果；卓榮泰的指控與政策方向亦依該節錄呈現。"
-    },
-    {
-      "id": "2026-12-15-evening:event-02",
-      "original_id": "event-02",
-      "category": "ai-tools",
-      "is_headline": false,
-      "title_zh": "蘋果27.3更新讓Siri AI支援繁體中文，HomePod mini 2同步開放使用",
-      "lede_zh": "蘋果12月15日推出27.3版軟體更新，Siri AI新增繁體中文、挪威文、土耳其文與越南文支援，同波更新也讓HomePod mini 2可使用這項助理功能。更新重點包括結合個人資料回答問題，以及在多個App之間處理任務，但喇叭端使用仍有裝置、系統版本與帳號條件。\n\n依蘋果公布的功能說明，Siri AI可整合行事曆、訊息、郵件、Safari、照片、備忘錄、地圖、天氣及健康等原生App，例如整理最近一次旅行的照片，或協助管理收件匣。iPad相機App也新增Siri模式，可查詢餐點營養資訊，或將傳單上的活動加入行事曆。蘋果將這些變化描述為更自然、個人化的助理體驗。\n\nHomePod mini 2使用者須透過「家庭」App安裝HomePod Software 27.3，連接的iPhone或iPad也須先更新至iOS 27.3或iPadOS 27.3，因為喇叭依賴連接裝置處理Siri查詢。完成更新後，還須在「家庭」App選取HomePod，進入設定開啟Siri AI。\n\n若要讓回答結合個人情境，HomePod mini 2必須與連接裝置登入相同Apple Account，才能使用訊息、郵件、照片、行事曆及備忘錄中的資料。功能說明列出的例子包括尋找收件匣中的航班號碼、查詢重要會議日期，以及用單一要求控制多個智慧家庭配件；這些均屬產品功能描述，並非獨立實測結果。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社科技",
-        "url": "https://www.cna.com.tw/news/ait/202612150026.aspx",
-        "published_at": "2026-12-15T08:46:21+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "繁體中文支援與喇叭端開放，讓個人情境助理增加使用入口；但能否啟用完整體驗，仍取決於連接裝置、軟體版本與帳號設定，而不只是更新喇叭。",
-      "supporting_sources": [
-        {
-          "source_name": "Engadget",
-          "source_title": "Apple's Siri AI is now on HomePod mini 2",
-          "source_url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/"
-        }
-      ],
-      "source_evidence_note_zh": "來源為已取得的中央社與Engadget報導節錄，均非完整全文。功能、啟用條件及操作方式依兩篇節錄整理；未進行獨立實測，亦未取得蘋果官網原文。"
-    },
-    {
-      "id": "2026-12-15-evening:event-01",
-      "original_id": "event-01",
-      "category": "taiwan",
-      "is_headline": false,
-      "title_zh": "台灣規劃10年籌資千億美元建算力，卓榮泰：將保留相當比例供中小微企業使用",
-      "lede_zh": "行政院長卓榮泰12月15日表示，政府與民間預計在未來10年籌措1000億美元、約新台幣3.3兆元，建置2GW算力基礎建設。他強調，未來算力不會只有高科技廠商受益，將保留相當比例，協助中小微企業解決產業問題。\n\n卓榮泰在2026數位韌性論壇說明，總統賴清德12月11日提出的「台灣智慧國家行動方案」，以主權AI基礎建設、核心關鍵技術及產業轉型升級為三大支柱。上述籌資與算力規模，是他提出的未來建設目標。\n\n主權AI方面，卓榮泰表示，將加快建置以台灣為主的語言、文化與語料庫，並配合產業需求提供客製化協助。他也提及，「AI新十大建設」涵蓋智慧應用、關鍵技術與數位基磐，納入矽光子、量子及無人載具等技術，未來4年初步編列新台幣1300億元預算。\n\n中小微企業轉型支援則另有預算安排。卓榮泰表示，行政院在8年1000億元的基礎上再加碼1000億元，未來每年投入250億元，較過去每年預算加倍。輔導對象也從傳統工廠擴大納入夜市、商圈、市場、新創、農業及觀光企業。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社財經",
-        "url": "https://www.cna.com.tw/news/afe/202612150192.aspx",
-        "published_at": "2026-12-15T15:56:21+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "政策將算力建設與中小微企業應用連結，但企業能否取得資源、可取得多少及如何使用，須視具體分配與申請制度而定。評估政策效益時，應區分建設目標與企業實際取得服務的情況。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "來源為已取得的中央社報導節錄，非完整全文（https://www.cna.com.tw/news/afe/202612150192.aspx）。籌資、建設與預算安排均為報導所載政府說明；所提供資料未交代算力的具體分配比例、申請方式、使用安排與落實進度，不能據此判定相關制度是否已公布。"
-    },
-    {
-      "id": "2026-12-15-evening:event-07",
-      "original_id": "event-07",
-      "category": "taiwan",
-      "is_headline": false,
-      "title_zh": "Meta停權申訴引關注，民眾黨提人工審核入法、數發部稱審慎研究",
-      "lede_zh": "Meta帳號停權與申訴處理問題，引發數位平台治理修法討論。民眾黨立法院黨團12月15日與Meta停權自救會共同召開記者會，提出以「數位通訊傳播法」納管大型平台，要求暫停或終止使用者帳戶前須經人工審核。數發部回應，持續與Meta溝通，對新法案將帶回審慎研究。\n\n自救會成員表示，其調查中的停權個案有逾九成原因不明；依自救會經驗，透過Meta官方AI服務窗口取回帳號者不到2%。這些比例是自救會提出的調查與經驗，不能視為全體使用者的申訴結果。\n\n民眾黨團提出的草案，擬將在台有效使用者達一定規模的大型數位通訊傳播服務提供者納管，並要求訂定自律行為準則、發布透明度報告，以及成立第三方申訴爭議處理機制。草案規劃違規最高可罰新台幣5000萬元，未改善可按次處罰；上述內容仍是提案，並非現行規定。\n\n數發部數位產業署副署長黃雅萍表示，已要求Meta建立名人資料庫，以白名單加速帳號審查；客服由AI聊天機器人初步處理，對成功率不高的部分將再了解原因，並要求定期測驗、培訓人工審查員。她也指出，目前已針對遭盜用後用於詐騙的帳號建立申訴機制，法律工具則先以打詐專法處理網路廣告業者。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社政治",
-        "url": "https://www.cna.com.tw/news/aipl/202612150161.aspx",
-        "published_at": "2026-12-15T14:44:15+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這項提案的關鍵，在於把帳號處分前的人工審核、處分後的第三方救濟與平台透明度一併納入討論，而不只改善AI客服回覆。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "依已取得的中央社報導節錄撰寫，未取得草案全文、Meta回應或自救會調查原始資料。"
-    },
-    {
-      "id": "2026-12-15-evening:event-09",
-      "original_id": "event-09",
-      "category": "taiwan",
-      "is_headline": false,
-      "title_zh": "蘋果擴大台灣iCloud+內容，現有訂閱納入影音、遊戲與音樂電台",
-      "lede_zh": "蘋果12月15日宣布擴大台灣iCloud+訂閱服務，即日起，台灣訂戶可透過現有訂閱使用影音服務Apple TV、遊戲服務Apple Arcade，以及無廣告電台Apple Music Select，無須額外付費。\n\n蘋果表示，擴充後的服務將iCloud備份、儲存與分享個人內容的功能，與影音、遊戲及音樂電台整合。訂戶可觀看Apple TV原創作品、遊玩Apple Arcade的數百款遊戲，並收聽Apple Music Select依當地聽眾喜好提供的音樂電台。\n\n訂閱另包含數位活動邀請工具Apple Invites、強化隱私保護等加值服務。蘋果表示，使用者也可透過「家人共享」，最多與5名家庭成員共享iCloud+訂閱服務。此次調整的重點，是在既有訂閱中加入娛樂內容，擴大同一方案涵蓋的服務。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社科技",
-        "url": "https://www.cna.com.tw/news/ait/202612150076.aspx",
-        "published_at": "2026-12-15T11:25:11+08:00",
+        "url": "https://www.cna.com.tw/news/aipl/202612160208.aspx",
+        "published_at": "2026-12-16T16:20:36+08:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
@@ -358,46 +294,151 @@
       "evidence_note_zh": "依來源可讀節錄整理。",
       "editorial_analysis_zh": "",
       "supporting_sources": [],
-      "source_evidence_note_zh": "依已取得的中央社報導節錄撰寫，服務內容為報導轉述的蘋果公告；未直接取得公告全文，也未實測訂閱服務。"
+      "source_evidence_note_zh": "來源為中央社報導正文節錄（publisher-excerpt），並非全文。內容為吳崢轉述賴清德談話；本次未取得國安單位原始資料、涉事帳號紀錄或獨立技術查證，無法據此確認操作者身分、AI使用方式及實際影響。"
     },
     {
-      "id": "2026-12-15-evening:event-08",
-      "original_id": "event-08",
-      "category": "enterprise-cases",
+      "id": "2026-12-16-evening:event-03",
+      "original_id": "event-03",
+      "category": "ai-tools",
       "is_headline": false,
-      "title_zh": "AI轉型百強逾七成為中小企業，應用涵蓋造船分析、接單與配送",
-      "lede_zh": "企業導入AI的應用，從造船經驗整理、接單排程，延伸至瓦斯配送與織造參數推薦。經濟部產業發展署12月15日舉辦「AI轉型百強」頒獎典禮，表揚100家企業。產發署表示，獲獎案例來自「產業競爭力輔導團」的現場輔導成果，逾七成為中小企業，其中10家獲頒卓越獎。\n\n產發署列舉，嘉信遊艇以AI分析歷年造船資料，用於設計查核與老師傅經驗傳承；福潮記則將AI用於整合接單、報價與生產安排。產發署稱，後者藉此縮短作業時間，並減少停工情形。\n\n其他案例也涉及服務與產品市場轉型。依產發署說明，旭光實業把AI用於瓦斯配送，帶動智慧配送服務進軍海外；雍舜企業則結合AI推薦織造參數與織機升級，從傳統家飾布跨入半導體無塵室防護簾市場。\n\n經濟部長龔明鑫表示，產業競爭力輔導團自去年10月啟動以來，已協助逾3萬家企業，輔導面向包括貸款、數位轉型、淨零轉型與AI導入等，其中導入AI的企業超過1.6萬家。他認為，企業導入AI後累積的工作方法與技術能力，能隨技術演進持續精進，未及早導入者與其他企業的競爭差距恐將擴大。",
+      "title_zh": "Gemini的Mac電腦操作功能開放免費用戶，首波涵蓋美印日韓",
+      "lede_zh": "Google擴大Gemini在Mac上的「Computer Use」功能使用範圍，讓美國、印度、日本與韓國年滿18歲的免費用戶，也能要求人工智慧處理重複性桌面工作。這項功能於11月從PC版本延伸至Mac，原先僅開放Google AI Plus、Pro與Ultra付費用戶。\n\nGoogle表示，Gemini可在背景點擊、輸入、捲動，並操作應用程式與網站，不會接管使用者正在操作的游標；執行過程會在對話中提供即時預覽，讓使用者繼續處理其他工作。使用者可選擇允許Gemini存取哪些應用程式，涉及敏感操作時，系統會要求確認。\n\nGoogle列出的使用情境包括從PDF擷取資料後填入網頁表單、在圖片編輯器中批次修改照片，以及為eBay賣家整理商品照片、研究定價並批次撰寫上架內容。這次變動的重點是把多步驟桌面操作擴及免費帳號；上述情境是公司提供的功能示例，不代表各類工作都能可靠完成。",
       "bullets_zh": [],
       "source": {
-        "name": "中央社財經",
-        "url": "https://www.cna.com.tw/news/afe/202612150196.aspx",
-        "published_at": "2026-12-15T15:59:29+08:00",
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+        "published_at": "2026-12-16T03:15:56+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這批案例呈現的導入方向，是把AI接進既有營運流程與產業知識；評估能否複製時，仍須區分AI工具、設備升級與流程調整各自的作用，不能把整體轉型成果全歸因於AI。",
+      "editorial_analysis_zh": "免費開放降低了嘗試桌面代理的門檻；評估這類工具時，除了能執行哪些工作，也應關注應用程式授權範圍與敏感操作的確認流程。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "依已取得的中央社報導節錄撰寫；輔導家數、案例成果與競爭趨勢判斷均為經濟部或產發署說明，並非獨立成效驗證。"
+      "source_evidence_note_zh": "本則依Engadget已取得的報導節錄撰寫，並非全文。背景操作方式、權限與確認機制及使用情境為Google說明，未經獨立實測，亦不構成安全保證。"
+    },
+    {
+      "id": "2026-12-16-evening:event-07",
+      "original_id": "event-07",
+      "category": "taiwan",
+      "is_headline": false,
+      "title_zh": "台日簽署經濟架構協議　數位貿易納優先合作領域",
+      "lede_zh": "台灣與日本12月16日在東京簽署經濟架構協議，將數位貿易、經濟韌性與創新等議題列為優先合作方向，並建立雙方諮商機制。協議由台灣日本關係協會會長謝長廷與日本台灣交流協會會長隅修三簽署，後續可透過補充性協議，逐步擴充合作內容。\n\n行政院經貿談判辦公室執行秘書徐崇欽表示，這項協議將整合既有合作成果及機制，建立全面性、系統性的經濟合作架構，讓雙方在共同平台上研商經貿與投資政策。初步確立的五大優先領域，還包括災害風險降低產業合作、貿易便捷化，以及貿易與永續。\n\n在運作方式上，雙方將透過持續對話與共同研究掌握產業需求，並在形成共識後，循序推進補充性協議及拓展新的合作領域。這使本次簽署的架構保留後續深化空間，而非一次完成所有合作細節。\n\n科技產業方面，徐崇欽指出，台日在半導體、人工智慧、數位轉型、綠色轉型及防災韌性等政策方向高度契合，期盼藉此深化產業合作、促進技術創新與投資。這些屬於官方提出的合作方向與期待，尚不能視為已落實的投資、訂單或技術成果。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社財經",
+        "url": "https://www.cna.com.tw/news/afe/202612160231.aspx",
+        "published_at": "2026-12-16T16:51:25+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "對科技產業而言，這次進展主要在於建立制度化的協商平台；後續補充性協議的內容，才是判斷合作如何轉化為具體商業機會的重要依據。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "依中央社財經報導節錄撰寫；本次取得內容不含協議原文，無法進一步核對各合作領域的具體條款。"
+    },
+    {
+      "id": "2026-12-16-evening:event-09",
+      "original_id": "event-09",
+      "category": "taiwan",
+      "is_headline": false,
+      "title_zh": "華城估人工智慧資料中心營收占比逐年升　台中擴產拚2027年投產",
+      "lede_zh": "華城電機總經理許逸德12月16日在法人說明會表示，人工智慧資料中心業務今年營收占比約17%至18%，預估2027年可提高至22%，2028年超過25%。公司並預期，隨產能提升，2027年至2028年業績可明顯成長；相關占比與成長幅度仍屬公司預估。\n\n產能布局方面，觀音三廠B廠於2025年完工，2026年第2季起投產，主要生產供內外銷的中型電力變壓器。既有觀音三廠布局台電批量開關及市面配電盤等產品，觀音二廠則聚焦高壓電力變壓器，形成不同產品分工。\n\n台中廠擴產工程已於今年動工，許逸德表示，預計2027年第2季開始投產，主要生產供內外銷的超高壓大容量電力變壓器，預期產能可倍增。華城表示，台中廠可生產500千伏級變壓器，外銷比重超過九成。\n\n觀音三廠B廠的營收貢獻，法人估算今年約新台幣10億元，2027年超過30億元，2028年達40億至45億元，這與公司提出的業務展望屬不同來源的預測。許逸德也表示，除人工智慧資料中心布局外，台電強韌電網計畫、美國電力基礎建設等外銷市場拉貨及能源轉型，都是公司看待後續業績的因素，不能將整體成長全數歸因於人工智慧需求。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社財經",
+        "url": "https://www.cna.com.tw/news/afe/202612160224.aspx",
+        "published_at": "2026-12-16T16:45:11+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "華城的展望提供觀察人工智慧基礎建設電力設備需求的切入點；後續應分別追蹤資料中心營收占比與新產能投產進度，避免將擴產預期直接視為實際營收。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "依中央社財經報導節錄撰寫，未取得法說會完整簡報或逐字紀錄。未來營收占比、投產時程與產能為公司預估，觀音三廠B廠營收貢獻則為報導所載法人估算，均非已實現結果。"
+    },
+    {
+      "id": "2026-12-16-evening:event-10",
+      "original_id": "event-10",
+      "category": "taiwan",
+      "is_headline": false,
+      "title_zh": "福衛八號主持人劉小菁獲行政院傑出科技貢獻獎，衛星自主工程能力受肯定",
+      "lede_zh": "2026年行政院傑出科技貢獻獎由國家太空中心處長、福衛八號計畫主持人劉小菁，以及中央研究院語言學研究所特聘研究員齊莉莎獲得。12月16日的頒獎典禮在行政院大禮堂舉行，衛星工程與台灣南島語言研究成果同獲表揚。\n\n行政院長卓榮泰表示，劉小菁帶領團隊建立完整的衛星設計、製造、測試與驗證能力，強化台灣太空科技自主量能。他將這些長期累積的成果，視為台灣在國際太空競爭與產業鏈中，走向關鍵技術擁有者的重要基礎。\n\n在科研與產業銜接方面，卓榮泰表示，政府將持續厚植高階研究能量、延攬國際人才，並透過投入資源、鼓勵產學接軌及加速成果產業化，盼帶動中小微企業加入產業生態鏈。國科會主委吳誠文則表示，獎項已走過50年，台灣自製衛星等成果來自研究人員一代接一代的累積。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社政治",
+        "url": "https://www.cna.com.tw/news/aipl/202612160226.aspx",
+        "published_at": "2026-12-16T16:46:15+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為中央社報導正文節錄（publisher-excerpt），並非全文；衛星工程成果與後續科研方向的評述，分別為卓榮泰、吳誠文在典禮上的說法。"
+    },
+    {
+      "id": "2026-12-16-evening:event-12",
+      "original_id": "event-12",
+      "category": "taiwan",
+      "is_headline": false,
+      "title_zh": "陳俊聖：AI發展有資金限制與波動，記憶體成本仍牽動電腦售價",
+      "lede_zh": "宏碁董事長、台北市電腦公會理事長陳俊聖12月16日表示，他不將AI產業目前的情況視為泡沫，而認為發展過程會有起伏，資金限制也可能使部分投入拉回。他在台北市電腦公會會員大會受訪時，同時談及電腦零組件成本與終端需求的壓力。\n\n對AI的長期發展，陳俊聖認為，只要持續投入，基礎設施、應用到商業模式將陸續發展；但短期仍須面對資金限制，自由現金流與利率也是各界關注的問題。這是他對產業走勢的判斷，並非對未來成長或資金供給的保證。\n\n至於NAND Flash價格下降是否會帶動明年筆電降價，陳俊聖表示，目前還無法調整產品價格，即使調整，仍會比原來稍貴；現貨市場價格變動，需要一段時間才會反映在整機售價。他也表示，庫存仍高，正審慎管理以降低曝險。\n\n陳俊聖指出，今年終端需求出現雙位數下滑，他將原因歸於記憶體與SSD漲價推升整機價格。他觀察，低階記憶體目前沒有那麼短缺，但預期明年部分記憶體供需仍偏緊，並寄望AI應用刺激新需求。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社財經",
+        "url": "https://www.cna.com.tw/news/afe/202612160219.aspx",
+        "published_at": "2026-12-16T16:36:00+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "AI投資前景與電腦終端需求不能直接畫上等號。陳俊聖的說法呈現兩個不同層次：一是AI基礎設施與應用的資金條件，另一是零組件成本能否轉化為消費者可接受的整機價格。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為中央社報導正文節錄（publisher-excerpt），並非全文。AI產業走勢、需求下滑原因、庫存及價格展望均為陳俊聖受訪時的說法；本次未取得可供交叉核對的市場統計或宏碁財務資料。"
+    },
+    {
+      "id": "2026-12-16-evening:event-13",
+      "original_id": "event-13",
+      "category": "taiwan",
+      "is_headline": false,
+      "title_zh": "2027年預算案編列342億元推動「AI新十大建設」，仍待立院審查",
+      "lede_zh": "2027年度中央政府總預算案編列新台幣342億元推動「AI新十大建設」，但預算案尚未完成立法院審議。總統賴清德12月16日表示，總預算案目前仍在委員會審查階段，尚未進入後續預算彙整及黨團協商程序，呼籲各黨團加快審查。\n\n民進黨發言人吳崢在中常會後轉述，賴清德將這筆AI建設預算列為明年度產業發展的重要項目，表示目的在於鞏固並加強台灣的科技優勢。342億元是預算案的編列金額，並非已通過或已執行的支出。\n\n對於審議時程，賴清德主張，總預算若延宕，將影響政策與公共建設的推動，並增加行政部門執行計畫的不確定性；他要求立法院在監督資源運用的同時，儘速完成審查。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社政治",
+        "url": "https://www.cna.com.tw/news/aipl/202612160200.aspx",
+        "published_at": "2026-12-16T15:55:19+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "AI建設的政策宣示、預算編列與實際執行是不同階段；觀察重點仍是審議結果及後續資源如何配置，不能將編列額直接視為已落地的投資。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依中央社報導節錄撰寫，未取得完整報導、預算書或個別建設計畫資料；目前無法據此判定342億元的細項分配與各項投資範圍。"
     }
   ],
   "breaking_news": [],
   "meta": {
-    "generated_at": "2026-12-15T19:16:03.649477+08:00",
-    "total_articles": 16,
+    "generated_at": "2026-12-16T19:13:06.918040+08:00",
+    "total_articles": 18,
     "schema_version": "2.0",
     "edition": "evening",
     "model": "gpt-6.1-sol",
     "source_mode": "publisher-articles",
     "reading_time_estimated": true
   },
-  "window_start": "2026-12-15T07:00:00+08:00",
-  "window_end": "2026-12-15T19:00:00+08:00",
+  "window_start": "2026-12-16T07:00:00+08:00",
+  "window_end": "2026-12-16T19:00:00+08:00",
   "publication": {
-    "published_at": "2026-12-15T20:01:00.924810+08:00",
-    "issue_sha256": "5a409196dabd930f9c82b6c10dd2eb8ac62cc5ea3b9822e43a0bb59aafe75163",
-    "identity": "2026-12-15-evening",
+    "published_at": "2026-12-16T20:00:03.218039+08:00",
+    "issue_sha256": "10ba4b638b1a09ae555a9f2e4b5860c4fc6a73174dcf1544fee39c9d1416142d",
+    "identity": "2026-12-16-evening",
     "legacy_archive_untouched": true
   }
 }
