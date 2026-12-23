@@ -1,0 +1,649 @@
+{
+  "schema_version": 2,
+  "issue_number": "2026-12-23-morning",
+  "issue_label_zh": "2026-12-23 科技早報",
+  "date": "2026-12-23",
+  "edition": "morning",
+  "edition_label_zh": "科技早報",
+  "date_display_zh": "2026年12月23日·星期三·科技早報",
+  "weather_locations": [],
+  "tagline_zh": "由 AI 為你策展，掌握科技與時事",
+  "categories": [
+    {
+      "id": "ai-ml",
+      "name_zh": "一手模型消息"
+    },
+    {
+      "id": "robotics",
+      "name_zh": "機器人／具身智慧"
+    },
+    {
+      "id": "research-papers",
+      "name_zh": "論文／評測"
+    },
+    {
+      "id": "tech-product",
+      "name_zh": "產品發布／平台戰爭"
+    },
+    {
+      "id": "vc-business",
+      "name_zh": "產業深度／商業應用"
+    },
+    {
+      "id": "security",
+      "name_zh": "技術風險"
+    },
+    {
+      "id": "dev",
+      "name_zh": "社群熱度／開發者"
+    },
+    {
+      "id": "ai-tools",
+      "name_zh": "人工智慧工具"
+    },
+    {
+      "id": "taiwan",
+      "name_zh": "中文科技"
+    },
+    {
+      "id": "enterprise-cases",
+      "name_zh": "企業人工智慧案例"
+    },
+    {
+      "id": "science",
+      "name_zh": "人工智慧研究趨勢"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-23-morning:event-01",
+      "original_id": "event-01",
+      "category": "ai-ml",
+      "is_headline": true,
+      "title_zh": "Moonshot發表Kimi K3.2 Flash，主打大量日常任務與百萬詞元上下文",
+      "lede_zh": "Moonshot發表小型語言模型Kimi K3.2 Flash，以速度與低成本為產品定位，提供100萬詞元的上下文視窗，可接收文字、影像與影片，但僅輸出文字。公司表示，這款模型回應了使用者對較便宜替代方案的需求；面對更高難度工作，仍建議使用Kimi K3.1 Pro。\n\n依Artificial Analysis公布的評測，K3.2 Flash在Intelligence Index 5.1取得43分，與Kimi K3.1 Pro同分。不過，這項綜合分數不代表兩者在所有任務上的能力相同，也不能取代Moonshot對高難度任務的產品分工建議。\n\nMoonshot推薦Flash處理文件、資訊擷取與分類等大量工作，以及即時助理、瀏覽器自動化等重視速度的應用。在代理工作流程中，公司設想由Pro負責拆解任務、規劃與檢查成果，再讓多個Flash子代理平行探索程式碼庫、修改程式或執行測試。\n\n模型正陸續提供給Kimi.ai、行動應用程式與Kimi Work桌面版使用者，也將加入Kimi Code。Moonshot另規劃在未來幾週提供Kimi API存取並釋出模型權重，授權條款將於權重發布時公布。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+        "published_at": "2026-12-22T14:12:59+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "選用模型時，綜合評測同分與實際工作分工應分開看待；Flash的定位重點是大量任務與平行執行，而非全面取代Pro。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為The Decoder的報導節錄，非完整報導；未取得Artificial Analysis原始評測或進行獨立實測。模型定位、用途建議與發布規劃為Moonshot說法，評測分數歸屬Artificial Analysis。"
+    },
+    {
+      "id": "2026-12-23-morning:event-02",
+      "original_id": "event-02",
+      "category": "ai-ml",
+      "is_headline": false,
+      "title_zh": "OpenAI擴大Daybreak計畫，GPT-6.2 Cyber聚焦編譯軟體與韌體檢測",
+      "lede_zh": "OpenAI擴大Daybreak安全計畫，推出專門處理編譯後軟體與裝置韌體的GPT-6.2 Cyber，並啟動二進位分析工具的非公開預覽。公司將模型定位為漏洞發現、修補及修補效果檢查工具，初期向部分Daybreak Red客戶開放，存取管道包括Amazon Bedrock。\n\n在OpenAI公布的ExploitBench Plus評測中，GPT-6.2 Cyber針對Chrome渲染引擎已知漏洞的測試成功率為82.7%，Gemini Titanium與Mythos 5.2則分別為63.5%及36.5%。這些數據屬於公司公布的評測結果，不能視為獨立驗證，也不能直接推論模型在所有實際環境中的表現。\n\nOpenAI表示，模型可分析二進位程式、第三方函式庫與專有韌體，並曾在沒有原始碼的情況下直接修補二進位檔。公司也稱，曾在實體路由器上確認修補後原有攻擊不再奏效，並將這類能力定位為舊系統的防護手段，或正式更新發布前的暫時措施。\n\n非公開預覽將讓參與企業與OpenAI安全研究人員合作，目前招募對象包括軟體供應商、裝置製造商及關鍵基礎設施營運者。OpenAI另規劃在新年度擴大Daybreak Blue，增加對授權安全測試的支援。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+        "published_at": "2026-12-22T19:11:10+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這次產品定位將檢測範圍從原始碼延伸到編譯成品與韌體；企業評估時，仍須區分漏洞檢測成績、修補有效性與實際部署條件。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為The Decoder的報導節錄，非完整報導；模型能力、測試案例與評測數據均為OpenAI公布的說法，未取得原始測試紀錄或獨立驗證。"
+    },
+    {
+      "id": "2026-12-23-morning:event-05",
+      "original_id": "event-05",
+      "category": "robotics",
+      "is_headline": false,
+      "title_zh": "Uber與WeRide擴大合作，將在倫敦展開自駕車測繪與測試",
+      "lede_zh": "Uber宣布，WeRide將在倫敦展開自駕車測繪與測試，預計未來數週把GXR自駕車帶進當地。這是兩家公司跨城市合作的最新進展，現階段屬於試驗安排，並非已推出商業無人計程車服務。\n\n倫敦目前尚無商業無人計程車服務。英國交通部門已於5月開放自駕車試驗計畫申請，並完成自駕車安全議題的公眾意見徵詢。隨著政府逐步接近核發首批商業營運許可，Waymo、Wayve、Baidu與Pony.ai等業者也正在倫敦公共道路測試車輛。\n\nUber與WeRide的合作始於2024年9月，首先將服務導入阿布達比；當地服務於同年12月上線，初期配有人類安全操作員，至2025年11月轉為無人駕駛。2025年5月，Uber承諾再投資WeRide一億美元，並宣布計畫在2030年前將服務擴展至另外15座城市，包括歐洲市場；倫敦如今成為這項布局的一環。\n\n倫敦也不是Uber採取單一合作夥伴策略的市場。Uber已與Wayve、Pony.ai合作規劃當地無人計程車部署。此次加入WeRide的測試安排，擴充了其合作網絡，但道路測試進度與商業服務何時獲准，仍是不同階段的里程碑。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+        "published_at": "2026-12-22T17:21:13+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "這項進展顯示Uber持續透過多家自駕技術夥伴擴張服務布局。評估部署成果時，應分開看待測繪、道路測試與商業營運許可，避免把進入測試市場等同於服務已經上線。",
+      "supporting_sources": []
+    },
+    {
+      "id": "2026-12-23-morning:event-17",
+      "original_id": "event-17",
+      "category": "robotics",
+      "is_headline": false,
+      "title_zh": "日本鐵路導入遙控修枝機器人，紐約試用直升機鋸具",
+      "lede_zh": "鐵路沿線修枝出現兩種不同的機械化作業方式：日本鐵路業者導入搭載鏈鋸的遙控機器人，紐約MTA則試用直升機懸吊圓鋸，清理鐵道旁過度生長的枝條。兩者都仍仰賴人員操作，也需要地面團隊清運落枝，並非全自主人工智慧系統。\n\n日本的雙臂ZX-3由Jinki-Ittai與Nippon Signal共同開發，可用一隻機械手抓住樹枝，另一隻操作鏈鋸切割。機器人安裝在車輛的15公尺長伸臂末端；依Nippon Signal產品資料，每個機械手腕的處理重量為20公斤。西日本鐵路於2024年測試初代機器人，並於2026年10月、11月分別部署單臂ZX-2與雙臂ZX-3。\n\n這系列機器人的動作由人員遠端控制，將操作桿的小幅移動轉換為機械動作，並提供力覺回饋。操作員也可透過類似虛擬實境的頭戴裝置，觀看機器人頭部攝影機的視角，控制切割位置。\n\nMTA的試驗則由Livewire Aviation飛行員操作直升機，在紐約與康乃狄克州的Metro-North鐵路沿線修枝。MTA宣稱，Harlem路線約28英里的樹線在10天內完成修剪，若採較依賴人力的方式，需耗時280天。MTA發言人表示，初步結果顯示，每英里成本可較傳統地面團隊降低近半，但實際節省仍受植被與地形影響，須待試驗完成後才能更明確判斷。\n\n相較之下，日本鐵路修枝機器人的作業效率與成本效益，目前仍缺乏足夠資訊。兩種設備呈現不同的人機分工：直升機處理長距離樹線，雙臂機器人則能抓持枝條再切割，尚不能僅憑機械化程度判定何者更具效益。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+        "published_at": "2026-12-22T20:54:28+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依據已取得的Ars Technica報導節錄撰寫，未另行取得其引用的產品資料或其他報導全文。MTA工期與成本數據屬業者說法及初步評估，並非本刊獨立實測。"
+    },
+    {
+      "id": "2026-12-23-morning:event-18",
+      "original_id": "event-18",
+      "category": "research-papers",
+      "is_headline": false,
+      "title_zh": "AWS與SAP公布Nova 2 Lite企業程式碼調校評估，成果仍限實驗範圍",
+      "lede_zh": "AWS與SAP公布Amazon Nova 2 Lite的後訓練評估，針對ABAP程式語言與SAP Ariba內部程式碼，測試模型如何學習公開訓練語料較少涵蓋的企業知識。雙方表示，調校後在指定評測上有所進步，但這項工作屬實驗評估，不是正式部署，也不是生產就緒程度的判定。\n\n兩種環境的難題不同：ABAP缺乏充足公開語料，模型須補足語法與領域知識；Ariba則建立在通用程式語言之上，但內部框架、API與慣例未見於公開語料。團隊透過Amazon Nova Forge進行兩階段訓練，先以原始碼、文件與架構筆記等資料持續預訓練，再用程式實作要求、程式解說等指令資料進行監督式微調。\n\n依雙方公布的結果，在20項保留作為評估用的Ariba實作任務中，平均CodeBLEU由0.362升至0.643，以大型語言模型擔任評審的通過率由10%升至35%。不過，CodeBLEU衡量的是與參考程式碼的相似程度，不等於功能正確性；模型評審的通過率，也不能直接視為程式實際執行的成功率。\n\nABAP部分則以164項程式任務，在實際SAP系統中進行語法檢查、啟用與單元測試。雙方表示，微調後模型的單次作答通過率由0.6%升至6.0%，加入編譯器與測試回饋後，由4.9%升至16.5%。即使有回饋，仍有137項任務未解；這套評測衡量的是ABAP語言能力，而非標準S/4HANA業務物件的使用熟練度。\n\n團隊也指出，模型即使掌握架構與控制流程，仍可能寫錯API名稱、參數或類別路徑。因此，失敗原因須區分為知識不足、推論時缺少必要脈絡，或推理與行為問題；精確且持續變動的名稱，可由檢索提供，而非一律透過增加訓練資料處理。上述結果仍限於此次資料集與評測設計。",
+      "bullets_zh": [],
+      "source": {
+        "name": "AWS Machine Learning",
+        "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+        "published_at": "2026-12-22T19:42:53+00:00",
+        "reading_time_min": 2
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這項評估的重點不只是相對增幅，也在於區分程式碼相似度、模型評審與實際執行結果。企業若要據此評估導入，仍須檢視絕對通過率，以及評測是否涵蓋自己的業務情境。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依據已取得的AWS Machine Learning官方文章節錄撰寫。方法、數據與研究解讀均為AWS與SAP合作團隊自述，未取得獨立重現或第三方驗證資料；不代表已正式部署或達到生產就緒。"
+    },
+    {
+      "id": "2026-12-23-morning:event-11",
+      "original_id": "event-11",
+      "category": "tech-product",
+      "is_headline": false,
+      "title_zh": "印度非營利組織提競爭申訴，要求WhatsApp恢復第三方人工智慧服務管道",
+      "lede_zh": "印度非營利組織Together We Fight Society向印度競爭委員會（CCI）提出申訴，要求Meta恢復第三方人工智慧助理與代理使用WhatsApp的管道；若主管機關不要求恢復，該組織則主張，應在第三方服務遭排除期間，限制Meta在印度WhatsApp內提供或推廣自家助理Muse。\n\n這項爭議涉及人工智慧服務的通路競爭。WhatsApp在印度有逾5億名使用者，是該平台按使用者數計算的最大市場。Meta上週在印度推出Muse，時間是在切斷第三方人工智慧代理透過WhatsApp商業API服務客戶的管道後兩天。\n\n申訴組織指控，Meta利用WhatsApp在印度即時通訊市場的優勢，讓Muse在新興人工智慧代理市場取得不公平的競爭優勢，卻不讓其他業者使用同一通路。這仍是申訴方的指控，並非主管機關裁決。知情人士向TechCrunch表示，CCI已確認收到申訴，但尚未要求該組織補充資料；Meta與CCI未回應該媒體的置評要求。\n\n同類限制也受到其他市場的監管關注。英國競爭及市場管理局本月要求Meta在調查期間，允許競爭對手的人工智慧助理與代理繼續在WhatsApp運作；歐盟執委會則於6月發布類似臨時命令，要求恢復競爭對手通用人工智慧助理的免費存取。這些措施屬調查期間的安排，不能視為印度申訴已有結論。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "published_at": "2026-12-22T13:33:18+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "案件關注的是人工智慧服務能否公平使用既有通訊平台接觸使用者，而非Muse與競爭模型的效能高低。平台存取規則因此成為競爭爭議的核心。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得TechCrunch AI報導全文。申訴內容依該媒體查閱的505頁文件整理，本次未直接取得申訴文件；CCI收件及尚未要求補充資料的狀態，來自報導中的知情人士說法。"
+    },
+    {
+      "id": "2026-12-23-morning:event-24",
+      "original_id": "event-24",
+      "category": "tech-product",
+      "is_headline": false,
+      "title_zh": "iOS 27更新CPU排程與搜尋索引，效能提升幅度仍須看機型",
+      "lede_zh": "iOS 27將穩定性與效能列為改進重點，透過更新CPU排程器、改善記憶體使用及搜尋索引，調整日常操作的反應速度。相較於 iOS 26 引進 Liquid Glass 設計語言，這次更新除了介面微調，也著重處理應用程式啟動、照片載入與多項工作同時執行的流暢度。\n\nApple宣稱，應用程式啟動最高可加快30%，拍攝後的照片載入最高加快70%，AirDrop傳輸最高加快80%。其中，應用程式啟動的30%數字，是以 iPhone 11 Pro Max 測試所得，不能直接視為所有支援機型都會有相同改善；較新機型的差異可能較不明顯。\n\nCPU排程器負責分配各項工作使用處理器的時機與時間。以瀏覽照片同時建立新照片索引為例，優先回應觸控與滑動，可避免背景工作拖慢畫面操作。不過，Apple尚未揭露此次排程器調整的具體內容，不能僅憑最高加速數字推斷所有使用情境的表現。\n\n搜尋方面，Apple表示已重新設計索引架構，改善新舊內容的涵蓋與處理效率；系統更新時也會重新建立索引。介面則新增可調整全系統 Liquid Glass 透明度的滑桿，系統支援範圍延伸至 iPhone 11。至於續航，Engadget作者表示，其 iPhone 15 Pro 更新後耗電略增；這是個別使用觀察，不能據此判定所有機型的電池表現。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/",
+        "published_at": "2026-12-22T19:00:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "評估系統更新時，最高加速幅度必須連同測試機型一起看；操作流暢度、搜尋與續航也應分開判斷，不能用單一效能數字概括。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為已取得的 Engadget 報導節錄，並非完整文章。啟動、照片載入與 AirDrop 加速幅度屬 Apple 宣稱，未取得其原始測試資料；耗電變化為報導作者的個別觀察，非本次獨立實測。"
+    },
+    {
+      "id": "2026-12-23-morning:event-26",
+      "original_id": "event-26",
+      "category": "tech-product",
+      "is_headline": false,
+      "title_zh": "SpaceX首度同次任務回收星艦雙級，快速重複使用仍待驗證",
+      "lede_zh": "SpaceX首次在同一次星艦任務中，先後回收下節助推器與上節太空船，推進完全可重複使用火箭的開發。助推器先返回德州發射塔，上節太空船則在完成約22小時的軌道航程後返回，由同一座發射塔的機械臂接住。\n\n這是星艦第16次試飛。配備33具Raptor引擎的助推器將太空船送上軌道航線後，返回德州Starbase基地。上節太空船隨後通過重返大氣層的高熱階段，在空中翻轉成直立姿態，再以引擎推力減速下降，完成回收。\n\n雙級回收成功，仍不等於已證明能夠快速重飛。星艦希望藉由重複使用承載酬載的上節，進一步降低發射成本；但除了承受重返大氣層的考驗，回收後需要多少整備、能否以少量準備再次發射，都是後續必須驗證的環節。\n\n馬斯克表示，回收的太空船與助推器狀況良好，將再次飛行，但SpaceX尚未公布重飛時間。星艦目前實際可運送多少酬載，以及能否達成將100公噸送入低地球軌道的目標，也仍未明朗。因此，這次成果證明的是同次任務雙級回收，尚不能直接視為快速重複使用與成本目標都已實現。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+        "published_at": "2026-12-22T20:30:12+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "評估可重複使用火箭，應將成功回收、實際重飛與縮短整備時間分開觀察；三者共同決定降低發射成本的目標能否落實。",
+      "supporting_sources": [
+        {
+          "source_name": "中央社國際",
+          "source_title": "星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612230008.aspx"
+        }
+      ],
+      "source_evidence_note_zh": "已取得TechCrunch報導正文與中央社報導節錄。回收後狀況及未來重飛意向為馬斯克說法；提供資料未包含獨立檢查結果或已完成的重飛驗證。"
+    },
+    {
+      "id": "2026-12-23-morning:event-27",
+      "original_id": "event-27",
+      "category": "tech-product",
+      "is_headline": false,
+      "title_zh": "Slate電動皮卡宣布投產，基本款加計必要運送費為2萬6,400美元",
+      "lede_zh": "Slate Auto宣布，採精簡配備設計的電動皮卡已開始生產，並在社群貼文公布美國印第安納州Warsaw工廠的短片。公司原訂年底前開始交車，但投產與交付仍是不同進度，目前消息不能視為已向客戶交車。\n\n這款模組化電動皮卡基本售價為2萬4,950美元，加計必要運送費後為2萬6,400美元。基本配置採雙門、雙座設計，搭配5英尺貨斗、儀表台手機支架及手搖車窗，宣稱續航里程最高205英里。\n\n模組化設計也提供五人座休旅車形式等其他選項，但配件與不同配置會增加價格，例如音響系統須另外付費。基本車款包含倒車攝影機，影像顯示於方向盤後方的小螢幕；該螢幕也用來顯示車速與剩餘續航等資訊。\n\n目前可確認的產品進展是公司宣布啟動生產，年底前開始交車仍是目標。對買家而言，評估價格時須區分基本售價、必要運送費與選配費用，不能將最低標價直接當成所需配置的最終支出。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us/",
+        "published_at": "2026-12-22T12:11:26+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "精簡基本配備與模組化選項，讓購車價格更取決於實際配置；投產之後，交車進度與選配後支出才是下一階段的觀察重點。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依Engadget報導節錄撰寫，投產消息來自文中所載公司社群公告。未取得獨立產能、實際交付或續航測試資料；205英里為報導所載宣稱值。"
+    },
+    {
+      "id": "2026-12-23-morning:event-04",
+      "original_id": "event-04",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "Friend轉向人工智慧代理服務，吊墜搭配軟體月費999美元",
+      "lede_zh": "人工智慧吊墜Friend調整產品方向，從陪伴聊天延伸至瀏覽網頁、代為購物等代理功能，同時推出新的收費安排。創辦人Avi Schiffmann宣布，Friend仍會以文字訊息與使用者互動，但服務不再只定位為人工智慧朋友。\n\n新方案將網頁服務與硬體搭配方案分開定價。可獨立使用的網頁聊天服務，每月提供50則免費訊息，超過後月費為199美元；吊墜搭配軟體的方案則為每月999美元。Schiffmann表示，現有吊墜也能連接新版應用程式，既有用戶可獲得前三個月免費使用。\n\n對於定價，Schiffmann的解釋是，每位活躍用戶每月產生的推論運算成本約為500至900美元。他預期成本會隨時間下降，但認為目前要提供這項服務，就必須承擔相應費用。這是創辦人對成本與定價的說明，並非經獨立查核的財務數據。\n\n硬體也同步更新。公司宣稱，新款吊墜續航力為40小時，並改善初始設定流程與說話者辨識；每月999美元方案包含必要時的免費更換與升級。產品轉向因此不只是增加代辦功能，也將裝置後續服務納入高月費方案。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "published_at": "2026-12-22T21:13:30+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "Friend把陪伴互動、代理任務與硬體維護放進不同價位的服務方案。觀察重點是新增功能能否支撐訂閱價格，不能僅憑創辦人的成本說明，就判定這套商業模式已具可持續性。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依據已取得的TechCrunch報導節錄撰寫，並非全文；未取得可獨立核對推論成本的財務資料，也未實測代理功能、續航力或辨識表現。"
+    },
+    {
+      "id": "2026-12-23-morning:event-13",
+      "original_id": "event-13",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "Google撤下談人工智慧搜尋點擊的文章，稱表述過廣",
+      "lede_zh": "Google近日撤下一篇談論人工智慧搜尋與網站流量的部落格文章。該文原稱，使用者使用人工智慧搜尋功能時，點進原始來源的人大幅減少，並形容平台與合作網站之間的關係正在破裂；Google其後表示，文章表述範圍過廣，未反映Google搜尋的指引，因此撤文以避免混淆。\n\n原文章描述，人工智慧回答引擎會直接擷取網頁內容、加以摘要，再向使用者提供答案，而非只建立連結索引。文章也提醒網站經營者，若爬蟲無法解析頁面，產品或內容可能無法出現在回答中。這段論述將內容能否被系統讀取，以及使用者是否回到來源網站，放在同一個討論脈絡。\n\nGoogle發言人解釋，文章由雲端網路團隊撰寫，對象是關注特定人工智慧代理爬取用途的客戶，並為編輯疏失致歉。這項說明限縮了原文的適用範圍，因此不能將該篇文章視為Google對所有搜尋產品流量效果的正式定論，也無法據此判定來源網站的實際點擊降幅。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
+        "published_at": "2026-12-22T16:51:21+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這起撤文事件凸顯，人工智慧回答如何使用網站內容，與它是否為內容網站帶來流量，是兩個需要分別查證的問題；單篇文章不足以回答整體商業效果。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依已取得的Engadget報導節錄撰寫，未取得Google原始文章、完整公司回應或相關研究全文。公司說法依該報導呈現；未採用方法與樣本未交代的點擊降幅，也未獨立驗證搜尋流量效果。"
+    },
+    {
+      "id": "2026-12-23-morning:event-14",
+      "original_id": "event-14",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "標普將輝達長期信評降至AA-，展望負面",
+      "lede_zh": "標準普爾將人工智慧晶片廠輝達的長期信用評等由AA下調一級至AA-，展望為負面。標普將此次降評歸因於與執行長黃仁勳有關的公司治理疑慮，認為輝達仍存在高層監督缺失。\n\n標普已於11月下旬將輝達列入負面觀察名單，如今進一步下調評等。其評估重點包括高層監督、管理階層問責及風險管理；對於輝達可能違反美國出口管制及持續進行的相關調查，標普認為仍構成信評下調風險。這些是評級機構提出的疑慮，並非違法行為已獲證實。\n\n另一方面，標普仍認為輝達的業務與財務基本面強健。負面展望反映近期事態仍在演變；若後續評估、調查結果或公司自行揭露的資訊顯示，輝達聲譽或業務前景已明顯受損，評等仍可能再遭調降。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社財經",
+        "url": "https://www.cna.com.tw/news/aopl/202612230005.aspx",
+        "published_at": "2026-12-23T03:31:39+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "此次評級變動顯示，業務與財務基本面強健，不代表治理及法規遵循疑慮不會影響信用評估；兩者不宜混為同一項判斷。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依已取得的中央社財經報導節錄撰寫，未取得標普原始評級報告或相關調查文件。治理與出口管制疑慮均保留為標普的評估，不視為已證實違法。"
+    },
+    {
+      "id": "2026-12-23-morning:event-15",
+      "original_id": "event-15",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "美國國會通過人工智慧晶片出口管制法案，納許可、追蹤與盟友協調",
+      "lede_zh": "美國國會通過一套人工智慧晶片出口管制法案組合，將出口許可、先進晶片位置追蹤，以及盟友管制協調納入規範方向。眾議院週一以331票贊成、零票反對通過整合三項法案的版本；目前取得的資訊尚未確認總統簽署，不能視為已完成立法生效。\n\n其中，AI OVERWATCH Act要求向中國或其他受關切國家出口先進人工智慧晶片時取得許可。Chip Security Act則要求輝達等主要人工智慧業者，在先進晶片中加入位置追蹤技術，以防止晶片遭非法轉移。兩項措施分別處理出口核准與晶片流向追蹤。\n\n另一部分Match Act涉及盟友的出口管制政策。依報導所述，歐盟、日本等美國盟友若未使其管制措施與美國一致，可能失去取得美製晶片的機會。推動法案的議員預期，藉由盟友協調，可阻止中國及其他受關切國家尋找繞過管制的途徑；這仍是立法者對措施效果的預期。\n\n歐盟對Match Act獲通過表示遺憾，並希望在生效前與美方溝通。歐盟表示認同經濟安全及防止技術外流的政策目標，但反對以域外出口管制處理密切夥伴間的關係，並強調監管自主權。法案因此不只涉及晶片供應商，也觸及美國與盟友如何協調科技貿易規則。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+        "published_at": "2026-12-22T17:20:26+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這套法案將管制焦點從單次出口核准，延伸至晶片流向與盟友政策協調。後續判讀企業合規影響，仍須區分國會通過的規範方向與尚待確認的生效、執行安排。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依已取得的Ars Technica報導節錄撰寫，未取得法案原文、國會表決紀錄或歐盟聲明全文。通過進度與條文方向依該報導呈現，未確認總統簽署、生效日期或具體執行細則。"
+    },
+    {
+      "id": "2026-12-23-morning:event-06",
+      "original_id": "event-06",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "歐洲央行監理官員：銀行網路事件通報增至90件，籲設歐盟專責機構",
+      "lede_zh": "歐洲央行監理委員會成員Anneli Tuominen表示，2026年銀行向歐洲央行通報的網路事件由45件增至90件，增幅以下半年最為明顯。她主張歐盟成立專責機構，處理可能造成系統性影響的網路攻擊。\n\nTuominen將銀行客戶面臨的風險重點放在服務可用性。她表示，民眾不必擔心存款因此消失，但應預期可能出現更多服務延誤與中斷。這是她對風險的判斷，不代表所有通報事件都已造成客戶服務中斷。\n\n在應變權責上，她指出，目前歐洲金融監理機關與各國資安主管機關分擔責任，部分情況還涉及情報機關或軍方，而歐洲央行本身的監督範圍限於銀行。她擔憂重大危機發生時，參與決策的機關過多，因此倡議由具備深厚技術能力的歐盟專責機構協調處理；這項構想目前獲得的支持仍有限。\n\nTuominen也認為，人工智慧使攻擊者能更快行動、擴大攻擊規模。不過，這項能力判斷不能直接證明通報事件增加是由特定模型造成，事件數上升與個別人工智慧工具的作用仍須分開看待。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+        "published_at": "2026-12-22T19:33:21+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "此事的核心不只在通報數增加，也在跨機關應變能否有效協調。對銀行服務韌性的評估，應區分事件通報、實際營運中斷與攻擊原因，不能把三者視為同一項指標。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依據已取得的The Decoder報導節錄撰寫，並非全文；未取得原始訪談、銀行通報明細或可獨立驗證人工智慧模型與事件增幅關係的資料。"
+    },
+    {
+      "id": "2026-12-23-morning:event-07",
+      "original_id": "event-07",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "Linux核心漏洞Dirty Wrap可提升本機權限，部分版本仍待修補",
+      "lede_zh": "Linux核心發現名為Dirty Wrap的漏洞，可能讓沒有管理權限的本機使用者取得root權限。漏洞編號為CVE-2026-145930，CVSS嚴重程度評分為7.8，列為高風險。攻擊者必須先具備在系統內執行程式碼的能力，不能單靠這項漏洞從遠端發動攻擊。\n\n截至12月22日報導時，多個受影響系統已推出修補，但部分核心版本仍有風險。Debian與AlmaLinux已發布修補後的核心；Canonical則表示，Ubuntu仍有多個受影響版本，提醒使用者遵循已公布的緩解指引。\n\n這項缺陷可追溯至2018年。上游穩定版修補於12月14日提供，漏洞利用資訊則於12月16日公開。先前針對Copy Fail與Dirty Frag等漏洞採取的緩解措施，無法防護Dirty Wrap，不能因為已處理其他核心漏洞，就認定系統不受影響。\n\n修補重點在於主機核心，而不只是應用程式。即使容器內的軟體已更新，也不會因此修復主機上仍有漏洞的核心。管理者應套用可用的系統修補，並重新啟動至修補後的核心；尚待永久修正的系統，可評估停用kTLS，但這項措施可能影響網路功能。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+        "published_at": "2026-12-22T20:30:45+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "依據Ars Technica已取得的報導節錄撰寫，非完整全文；未獨立測試漏洞、修補效果或各版本受影響狀態，修補進度以報導所述時間為準。"
+    },
+    {
+      "id": "2026-12-23-morning:event-08",
+      "original_id": "event-08",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "FTC與兩州控Roblox誤導家長，爭點涉及聊天過濾與家長控制",
+      "lede_zh": "美國聯邦貿易委員會（FTC）與賓州、猶他州共同起訴Roblox及其執行長David Baszucki，指控平台未充分保護兒童免受性誘騙者侵害，並就安全防護措施誤導家長。訴訟已提交猶他州聯邦法院，相關指控尚非法院認定。\n\n爭點之一是家長能否真正控制孩子在平台上的互動對象。FTC表示，Roblox宣稱家長可以限制孩子與誰互動，或完全關閉聊天，但訴狀指稱這些說法不實或具有誤導性，平台多處文字聊天也未經過濾。訴狀並指控，Roblox的服務設計將使用者參與度置於兒童安全之上。\n\n語音聊天同樣受到質疑。訴狀指稱，Roblox未過濾語音聊天，在允許較年幼的青少年使用這項功能前，也未通知家長或取得同意，且未提供家長替孩子停用功能的方式。\n\nRoblox在寄給TechCrunch的聲明中反駁，表示不同意這些有缺陷的指控。公司稱，多年來持續取得一項經FTC核准、聚焦兒童網路隱私的計畫認證，並已要求使用者在聊天前接受實際年齡查核。Roblox也表示將持續增加對年幼使用者的保護，並願與政策制定者、監管機關及業界合作，建立明確的安全標準。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+        "published_at": "2026-12-22T16:36:21+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "依據TechCrunch已取得的報導正文撰寫；未取得訴狀原文，也未獨立驗證Roblox的家長控制、聊天過濾、年齡查核或認證狀態。"
+    },
+    {
+      "id": "2026-12-23-morning:event-09",
+      "original_id": "event-09",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "美公開ShinyHunters相關起訴書，兩人被控竊取企業資料及營運BreachForums",
+      "lede_zh": "美國公開一份大陪審團起訴書，指控兩名法國男子Adel Zohair El Mainy與Rafael Lenoir涉及ShinyHunters的資料竊取活動，以及BreachForums的設立與營運。美國司法部表示，兩人已在美法合作下遭法國當局逮捕，並在法國面臨審判。\n\n司法部指控，兩人在2020年至2021年間參與入侵並竊取超過60家企業資料的計畫，其中包括多家美國公司。起訴內容提及，涉案者以仿冒服務供應商登入頁面的釣魚手法取得存取權限；司法部並稱，一名科技公司軟體工程師因此受騙，導致企業內部資料遭存取、原始碼遭竊，部分內容隨後外流。起訴書未具名這些企業。\n\n另一部分指控聚焦資料交易。司法部稱，兩人在2023年至2025年間設立並營運BreachForums，讓約29萬2,000名會員能買賣遭竊資訊，供後續詐欺使用。El Mainy另被控在這段期間向至少30名駭侵受害者勒索。\n\n司法部也指控，El Mainy曾在收取贖金後，謊稱已銷毀資料，部分案件甚至冒用ShinyHunters名義，藉其惡名提高受害企業付款的可能性。這些涉案角色、受害規模與犯罪行為仍屬檢方指控，相關事實有待司法程序認定。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+        "published_at": "2026-12-22T19:55:05+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "依據Ars Technica已取得的報導節錄撰寫，非完整全文；未直接取得起訴書或司法部新聞稿，文中檢方說法均依該報導呈現。"
+    },
+    {
+      "id": "2026-12-23-morning:event-25",
+      "original_id": "event-25",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "DoorDash收購Instacart尚待完成，會員整合牽動資料隱私",
+      "lede_zh": "DoorDash以170億美元收購Instacart的交易，除了整合外送服務，也牽動使用者資料如何處理。雙方10月達成收購協議，但交易尚未完成，兩款應用程式仍各自運作；反壟斷審查仍可能延後或阻擋交易。\n\n兩家公司表示，交易完成後，DashPass與Instacart+會員將支付單一會員費。這項規劃指向未來帳戶整合的可能性，但不代表帳戶、付款資訊或訂單紀錄已經合併。雙方隱私政策都載明，客戶資訊可能在出售或合併時被揭露或移轉，DoorDash並將資料列為企業出售時可能移轉的資產。\n\n資料移轉仍有法律界線。美國聯邦貿易委員會要求，收購方須遵守資料蒐集時作出的隱私承諾，若要大幅改變既有紀錄的使用方式，必須先取得使用者明確同意。Engadget分析，若未來整合生鮮採買與外送紀錄，平台可能建立更完整的消費者輪廓，用於廣告投放；這是潛在影響，並非已完成的資料整合。\n\n使用者可留意兩個平台寄送的隱私更新郵件與應用程式通知，也可透過帳戶隱私設定或線上入口，申請存取、下載個人資料。雙方另提供退出部分個人資訊出售或分享的選項，但退出並不代表廣告會完全消失。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/",
+        "published_at": "2026-12-22T21:00:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "平台整併的隱私重點，不只是資料能否移轉，也包括新公司是否延續原有承諾，以及使用者能否清楚掌握並選擇新的資料用途。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依Engadget報導節錄撰寫，未取得全文或交易、隱私政策的原始文件。資料整合與廣告用途的潛在影響屬報導分析，不代表已發生資料移轉。"
+    },
+    {
+      "id": "2026-12-23-morning:event-20",
+      "original_id": "event-20",
+      "category": "dev",
+      "is_headline": false,
+      "title_zh": "AWS公開自然語言轉SQL參考實作，整合錯誤修正與語意快取",
+      "lede_zh": "AWS公開結合Strands Agents SDK、Amazon Bedrock與AgentCore的自然語言轉SQL參考實作，將查詢生成、驗證、執行、錯誤修正及快取串成同一流程。方案透過CloudFormation範本建立支援基礎設施，再將代理部署至AgentCore執行環境，並以追蹤紀錄呈現各步驟耗時與模型呼叫。\n\n錯誤處理不是原樣重送查詢。依AWS設計，代理會將失敗分為語法、資料結構不符、無效篩選條件與逾時等類型，再把失敗SQL、錯誤類別及修正提示送回模型，最多重試三次。資料表名稱、欄位說明、範例值與業務詞彙則由知識庫提供，作為生成查詢的依據；資料庫連接器可在部署時選擇Redshift、RDS的PostgreSQL或MySQL，以及Snowflake。\n\n語意快取放在生成SQL之前，先由MemoryDB進行向量相似度搜尋。接近完全相同的問題直接回傳儲存答案；其他相似問題則交由Claude Haiku確認，判斷同一查詢答案是否能滿足兩個問題。AWS表示，這項兩階段設計是為了區分字詞相近、需求卻相反的提問，例如排名最高與最低的項目。驗證發生錯誤時，系統將其視為未命中快取，轉入完整查詢流程。\n\nAWS在八道問題的小型基準測試中，宣稱冷啟動查詢皆答對，重複問題的快取回應約為170毫秒，未使用快取時約14秒。不過，AWS也明言這是展示架構的測試，並非統計上穩健的評估。MemoryDB常駐叢集另有固定成本，能否節省費用取決於查詢量與重複提問比例；快取預設保留24小時，資料更新較頻繁時，還須縮短有效期限。",
+      "bullets_zh": [],
+      "source": {
+        "name": "AWS Machine Learning",
+        "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+        "published_at": "2026-12-22T22:45:37+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為AWS Machine Learning官方文章的已取得正文節錄，提供文字有截短，未取得全文。架構、正確率與延遲數據均來自AWS說明及其小型基準測試，未獨立部署或驗證，也未另行取得文中連結的程式碼儲存庫內容。"
+    },
+    {
+      "id": "2026-12-23-morning:event-21",
+      "original_id": "event-21",
+      "category": "dev",
+      "is_headline": false,
+      "title_zh": "AWS將Dogwood政策撰寫帶入開發代理，列出無法轉換的規則與待審假設",
+      "lede_zh": "AWS介紹writing-agentcore-policy技能，讓開發者在程式開發代理中，將自然語言規則轉換為AgentCore使用的Dogwood政策。相較於代管的政策撰寫功能，這條路徑將草擬與修改工作放在專案內，使政策能與其管理的工具程式碼一起進行版本管理；技能可用於支援SKILL.md格式的開發代理。\n\n依AWS說明，技能會讀取AgentCore閘道或專案中的工具結構描述，將複合規則拆成可獨立執行的規則，再逐一判斷能否對應至工具欄位與政策語言。可轉換的規則會生成政策並接受本機檢查，無法轉換者則另列原因。若規則缺少必要細節，系統會提出問題或記錄採用的假設，交由開發者審查。\n\nAWS以零售銀行客服代理示範六項規則，其中四項產生的政策通過本機檢查，未提交至服務。其餘兩項被擱置：禁止週末退款涉及每週循環的日期條件；檢查申訴「comment」欄位是否含敏感資料的規則，則因工具並未定義該欄位而無法轉換。技能不會自行改用語意相近的欄位，以免政策格式雖然有效，實際檢查的卻是另一段文字。\n\n本機驗證涵蓋語法、結構描述及部分服務要求；部分檢查須安裝Dogwood命令列工具，未能執行的項目會標示為未檢查，而非通過。AWS提醒，驗證只能確認政策格式與結構相符，不能確認它符合撰寫者原意。開發者仍須檢閱假設、身分識別資訊與既有允許政策，提交前也須確認實際請求；自動生成政策並不等於已完成安全或合規審查。",
+      "bullets_zh": [],
+      "source": {
+        "name": "AWS Machine Learning",
+        "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+        "published_at": "2026-12-22T21:40:14+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為AWS Machine Learning官方文章的已取得正文，來源取得狀態標示為節錄；本次提供文字未再截短，不視為已取得全文。功能與銀行情境均為AWS說明及示範，未經獨立實測。"
+    },
+    {
+      "id": "2026-12-23-morning:event-22",
+      "original_id": "event-22",
+      "category": "dev",
+      "is_headline": false,
+      "title_zh": "AWS介紹AgentCore評估器遷移技能，以原始分數檢查遷移結果",
+      "lede_zh": "AWS介紹名為 migrating-evaluators-to-agentcore 的技能，協助開發團隊將既有自訂評估器搬到 Amazon Bedrock AgentCore。依公司說明，這項技能收錄於 Agent Toolkit for AWS，可透過程式開發代理協調 SDK 與命令列工具，完成部署並逐項比對遷移前後的評分。\n\n遷移的難點不只是讓程式在雲端執行。AWS指出，團隊必須判斷評估邏輯適合由大型語言模型擔任評審，還是以自訂程式碼執行；若把多步驟評審壓成單一提示，可能改變評分結果。輸入也必須對應 OpenTelemetry 的工作階段追蹤格式，參考答案或工具呼叫放錯欄位，即使沒有報錯，也可能影響分數。\n\n這項技能將流程分為評估器分類、程式生成、部署與驗證，並依評估器特性選擇內建、模型評審或 Lambda 執行路徑。AWS表示，工具會處理程式庫相依套件及輸入轉換，保留既有評估邏輯，而非一律換成名稱相近的內建指標。\n\n驗證階段會以相同測試案例比較原始與遷移後的評估器，各指標平均分數差異超過0.1時回報錯誤。不過，這只能檢查遷移是否維持原有評分，不能證明評估器本身判斷正確。AWS建議使用結果明確且數量足夠的案例，正式部署前仍須檢查生成程式、評審提示與領域邊界案例。",
+      "bullets_zh": [],
+      "source": {
+        "name": "AWS Machine Learning",
+        "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+        "published_at": "2026-12-22T16:48:34+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "對已有自訂評估流程的團隊而言，部署成功與評分邏輯一致是兩個不同的驗收條件；自動遷移仍不能取代對評估品質的檢查。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為已取得的 AWS 官方文章節錄，並非完整文章；工具能力與驗證流程均依公司說明，未取得獨立遷移測試結果。"
+    },
+    {
+      "id": "2026-12-23-morning:event-23",
+      "original_id": "event-23",
+      "category": "dev",
+      "is_headline": false,
+      "title_zh": "Anthropic發布Opus 5.6提示指南，聚焦驗收條件與測試頻率",
+      "lede_zh": "Anthropic配合 Claude Opus 5.6 推出提示指南，建議開發者一次交付較完整的任務，並提供模型能自行檢查的驗收條件，例如程式必須通過的測試或需要達到的效能目標，至於執行方法則保留給模型規劃。\n\n針對公司所稱 Opus 5.6 比前代更頻繁檢查成果的行為，指南建議在 CLAUDE.md 明訂測試範圍：修改涉及的測試執行一次，完整測試套件留到最後執行，除非另有要求，不重跑已通過的測試或額外比較新舊效能。推理投入程度則建議從預設的 Medium 開始，容易快速驗證的任務可考慮 Low。\n\n時間與速度設定也有取捨。Anthropic表示，在測試中加入約60分鐘的時間目標，能明顯縮短長任務耗時，但部分任務會提早結束。公司另稱，在不省略檢查的前提下，要求模型平行執行耗時指令，放入系統提示後速度約提升8%；執行途中再次提醒，提升幅度約為15%。這些數字屬於公司測試結果，不代表各種工作都能獲得相同改善。\n\n指南也觸及多代理協作的控制問題。Anthropic觀察到，模型有時會因其他代理提出異議就停止工作，即使異議並不正確；但要求模型自行判斷警告的提示，在測試中也降低了部分指令遵循的可靠度。因此，必要的核准程序應由程式碼強制執行，不能只依靠提示文字。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+        "published_at": "2026-12-22T11:47:55+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "這份指南凸顯，代理開發的提示設計不只是要求模型做得更快，也必須明訂何時算完成，以及哪些核准程序不能交由模型自行決定。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得 The Decoder 報導正文，未取得 Anthropic 指南原文；文中的模型行為觀察及速度改善數據為報導所載的公司測試說法，未經獨立驗證。"
+    },
+    {
+      "id": "2026-12-23-morning:event-03",
+      "original_id": "event-03",
+      "category": "ai-tools",
+      "is_headline": false,
+      "title_zh": "Devin登上iPhone與iPad，支援雲端開發、程式碼審閱與語音互動",
+      "lede_zh": "Cognition將AI程式開發助理Devin帶到iPhone與iPad，讓開發者從行動裝置啟動開發工作，在需要介入時接收通知，並檢視及合併程式碼變更請求。iOS版先前自9月28日起採候補名單測試，如今已獲准在App Store上架。\n\nDevin的工作實際在雲端執行，即使使用者關閉應用程式仍會持續運作。當開發流程需要開發者提供資訊或作出決定，應用程式會向iPhone或iPad發送推播；持續運作的Devin Bots也會把待決事項與相關變更請求集中顯示在「Needs」區域。\n\n使用者可透過行動端檢查程式碼變更，應用程式也支援即時語音對話，讓開發者在不方便打字時與助理互動。這次發布的重點是把工作交辦、進度通知與審閱搬到手機，而不是把程式執行環境移至裝置本身。\n\n應用程式可免費下載，內購的Devin Pro與Max方案月費分別為25.99美元及259.99美元，略高於官網直接購買價格。Android版則正在Google Play公開測試；Cognition稱，該版本由旗下的一個Devin機器人建置，這項開發成果屬公司自述。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+        "published_at": "2026-12-22T16:41:50+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "行動端讓開發者不必回到電腦前就能介入雲端工作，但通知、審閱與合併仍是流程的一部分，不宜將行動化等同於無人監督的開發。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得TechCrunch AI報導全文；未進行應用程式實測。Android版由Devin機器人建置的說法來自Cognition，並非獨立驗證結果。"
+    },
+    {
+      "id": "2026-12-23-morning:event-12",
+      "original_id": "event-12",
+      "category": "ai-tools",
+      "is_headline": false,
+      "title_zh": "Instinct整合Amazon商品推薦，結帳仍須離開聊天介面",
+      "lede_zh": "美國新創Instinct將Amazon的「Alexa for Shopping」服務整合進個人人工智慧助理，讓美國使用者透過iMessage與RCS傳訊時取得商品推薦。這項功能把購物建議帶進日常對話，但不支援直接在聊天中完成購買。\n\nInstinct原本可透過文字訊息協助安排日常任務。依Amazon說明，使用者提出購物問題時，助理會自動搜尋Amazon商品目錄，且不必事先連結Amazon帳號。推薦也會結合使用者先前與助理對話中的資訊，例如預算、偏好或郵遞區號。\n\n商品推薦與交易仍有明確分界：使用者若要進一步查看商品或結帳，必須轉往Amazon應用程式或網站。因此，即使服務以自主購物作為行銷訴求，目前整合的重點仍是從訊息對話提供購物建議、導向商品頁面，而不是由助理在聊天內完成整筆交易。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+        "published_at": "2026-12-22T14:16:48+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "對話式商品推薦與交易自動化是不同層次的功能。評估這類購物助理時，應區分它能協助挑選商品，還是能實際完成下單與付款。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得The Decoder的報導節錄，並非全文。自動搜尋與免預先連結帳號等功能依報導所載Amazon說明整理，未進行獨立實測。"
+    },
+    {
+      "id": "2026-12-23-morning:event-16",
+      "original_id": "event-16",
+      "category": "taiwan",
+      "is_headline": false,
+      "title_zh": "鴻海子公司出清FSK持股，處分利益約6.4億元",
+      "lede_zh": "鴻海12月22日晚間代子公司準時達國際有限公司公告，處分持有的全數FSK L&S股份，交易總金額為512.139億韓元，約合新台幣12.65億元；處分利益約1932.9萬美元，約合新台幣6.4億元。鴻海表示，這次處分目的為業務調整。\n\n準時達國際此次共處分約161萬500股。FSK的業務與智慧物流及供應鏈服務有關：準時達於2016年10月中旬宣布，與韓國SK集團旗下SK C&C簽署戰略合作協定，合資成立智慧物流資訊技術公司FSK，發展供應鏈綜合服務與智慧物流服務。\n\n鴻海在2017年4月中旬的公告中，曾交代中國大陸子公司成都市準時達供應鏈管理取得準時達國際股權，再由準時達國際取得FSK L&S股權，當時持股比率為40%。此次公告則是處分準時達國際所持有的全部FSK股份。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社財經",
+        "url": "https://www.cna.com.tw/news/afe/202612220287.aspx",
+        "published_at": "2026-12-22T20:21:57+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依據已取得的中央社報導節錄撰寫，未取得全文或另行查閱公司公告；交易數字與處分目的依報導所載公司公告及說明。"
+    },
+    {
+      "id": "2026-12-23-morning:event-19",
+      "original_id": "event-19",
+      "category": "enterprise-cases",
+      "is_headline": false,
+      "title_zh": "AWS Quick整合Harvey法律人工智慧，示範法務研究與合約審查流程",
+      "lede_zh": "AWS介紹Quick內建的Harvey Legal AI連接器，讓企業法務團隊在同一工作空間串接法律研究、文件分析與公司資料。連接器所在的Quick產業目錄仍為預覽版，Harvey的MCP存取也屬搶先體驗，使用前須由Harvey為工作空間開通。推出時支援連接託管於美國的Harvey工作空間。\n\n依AWS與Harvey共同撰寫的示範，Quick負責拆解任務、呼叫工具與整理結果，Harvey提供法律分析，兩者透過MCP銜接。其中一項流程以跨境聘僱的稅務問題為例，依序選取法律研究資料庫、取得附引用的分析、草擬條款，再整理成備忘錄。另一項流程則將合約中的賠償責任與準據法分析，對照採購支出表，供團隊安排審查。\n\n團隊可將步驟、引用要求與人工審查節點儲存為可重複使用的Skill，但相同指令每次執行的結果仍可能不同。AWS強調，律師應在採用或對外分享前查核引用來源；示範備忘錄也標明屬人工智慧輔助研究，而非法律意見。兩項流程採用虛構情境，合約審查使用五份合成供應商合約與合成支出資料，並非已驗證成效的客戶部署案例。\n\n資料權限也是導入時的檢查重點。AWS說明，連接器沿用登入者在Harvey的存取權限，Vault原始文件留在Harvey，Quick接收回答與引用資訊；但由回答建立的Quick文件，依Quick的分享設定管理，不會直接沿用Harvey權限。Harvey請求逾時後，Quick也不會自動重試，團隊須回到Harvey確認結果，並以自身文件量與審查流程測試。",
+      "bullets_zh": [],
+      "source": {
+        "name": "AWS Machine Learning",
+        "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+        "published_at": "2026-12-22T19:38:45+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為AWS Machine Learning官方文章的已取得正文節錄，提供文字有截短，未取得全文。文章由AWS與Harvey人員共同撰寫；工作流程與測試結果屬供應商示範，未經獨立驗證。"
+    },
+    {
+      "id": "2026-12-23-morning:event-10",
+      "original_id": "event-10",
+      "category": "science",
+      "is_headline": false,
+      "title_zh": "Anthropic訓練資料篩選引偏誤疑慮，研究員稱目標是人工智慧操縱內容",
+      "lede_zh": "Anthropic的訓練資料篩選政策引發爭議：其系統卡將「可能使Claude轉而反對Anthropic的內容」列為過濾類別，讓外界質疑，刪除負面材料是否會使模型觀點偏向開發公司。目前提供的資料並未證實這項篩選已造成特定偏誤。\n\n文件列出的範圍涉及以負面、敵對或對抗性方式描述Anthropic行為，以及Claude與公司關係的材料；篩選也移除了對Anthropic模型福祉立場的批評。這些描述成為社群批評的焦點。\n\nAnthropic研究員Samuel Marks則表示，篩選器旨在攔截人為操控大型語言模型產生、用來刻意影響未來模型觀點的文字，並非要移除人類撰寫的公司批評。不過，他承認篩選仍不夠精準，曾因「Alignment Faking」論文含有人工智慧對話紀錄，而誤刪其正文；他稱部分節錄與相關討論仍留在訓練資料中。\n\nMarks表示，公司正改善篩選器並修訂政策。他不預期這些篩選會意外使Claude偏向Anthropic，但公司尚未進行實驗檢驗這項判斷，因此篩選意圖與實際影響仍須區分。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+        "published_at": "2026-12-22T14:47:18+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "防止訓練資料遭操縱與保留對公司的批評，是需要分別檢驗的目標；篩選政策的意圖，不能取代對模型實際偏誤的測試。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得The Decoder的報導節錄，並非全文。篩選目的、誤刪案例與改善計畫為Anthropic研究員的說明；來源指出公司尚未以實驗檢驗是否造成偏向公司的影響。"
+    }
+  ],
+  "breaking_news": [],
+  "meta": {
+    "generated_at": "2026-12-23T07:19:35.688470+08:00",
+    "total_articles": 27,
+    "schema_version": "2.0",
+    "edition": "morning",
+    "model": "gpt-6.1-sol",
+    "source_mode": "publisher-articles",
+    "reading_time_estimated": true
+  },
+  "window_start": "2026-12-22T19:00:00+08:00",
+  "window_end": "2026-12-23T07:00:00+08:00",
+  "publication": {
+    "published_at": "2026-12-23T08:00:05.171891+08:00",
+    "issue_sha256": "01a064ff6f3224a6ecba3bb4cffe71891c4ba55949b22f5e4c79535bb2e78fc5",
+    "identity": "2026-12-23-morning",
+    "legacy_archive_untouched": true
+  }
+}
