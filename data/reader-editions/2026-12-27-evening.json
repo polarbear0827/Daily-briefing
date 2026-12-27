@@ -1,0 +1,154 @@
+{
+  "schema_version": 2,
+  "issue_number": "2026-12-27-evening",
+  "issue_label_zh": "2026-12-27 科技晚報",
+  "date": "2026-12-27",
+  "edition": "evening",
+  "edition_label_zh": "科技晚報",
+  "date_display_zh": "2026年12月27日·星期日·科技晚報",
+  "weather_locations": [],
+  "tagline_zh": "由 AI 為你策展，掌握科技與時事",
+  "categories": [
+    {
+      "id": "research-papers",
+      "name_zh": "論文／評測"
+    },
+    {
+      "id": "vc-business",
+      "name_zh": "產業深度／商業應用"
+    },
+    {
+      "id": "security",
+      "name_zh": "技術風險"
+    },
+    {
+      "id": "science",
+      "name_zh": "人工智慧研究趨勢"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-27-evening:event-02",
+      "original_id": "event-02",
+      "category": "research-papers",
+      "is_headline": true,
+      "title_zh": "Pangram文字偵測出現判定差異，測試揭示格式與版本影響",
+      "lede_zh": "人工智慧文字偵測工具 Pangram 的判定穩定性受到質疑。XDA Developers 編輯 Adam Conway 花數週記錄測試，發現引號、文字貼上方式，甚至匯入前用來儲存 PDF 的程式，都可能影響偵測結果。這些案例顯示，判定差異不只涉及文章內容，也可能與輸入處理方式有關。\n\nConway 的測試中，透過 Apple Voice Memos 口述的文字被判為人工智慧生成；即使再經他手動編輯，結果仍顯示為百分之百人工智慧生成。這是特定測試案例，不能據此推算 Pangram 的整體誤判率，也不能延伸為所有文字偵測工具的準確率結論。\n\n寫作風格也出現差異。Conway 要求 ChatGPT 以2001年的新聞風格撰稿時，產生的文章被判為人類撰寫；但將相同提示用於時事報導時，卻被判為百分之百人工智慧生成。Pangram 技術長向他表示，這類時間漂移是公司重點處理的問題。\n\n版本更新同樣可能改變結論。Conway 記錄了數個案例，同一段文字在 Pangram 4.1 被判為人工智慧生成，到了4.2版卻被判為人類撰寫。他仍認為 Pangram 大致準確，但認為其可靠程度不如大眾認知或公司行銷所稱，並表示公司未回應他針對測試結果提出的詳細追問。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+        "published_at": "2026-12-27T09:50:42+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這些測試提醒使用者，偵測分數不宜直接等同作者身分或違規證據。若要據此作出判斷，應同時檢視原始文字、輸入方式與工具版本，並區分語音轉文字等輔助用途與內容生成。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為 The Decoder 的報導節錄，並非全文；本次未取得 Adam Conway 的完整原始測試紀錄，也未獨立重做測試。個別結果與對工具準確性的評價均依來源歸屬，不代表獨立驗證。"
+    },
+    {
+      "id": "2026-12-27-evening:event-03",
+      "original_id": "event-03",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "川普表態將簽署AI晶片出口管制法案，中國商務部反對",
+      "lede_zh": "美國總統川普12月24日表態，將簽署「現代化出口管制法案」，加強先進人工智慧晶片出口管制。中國商務部25日表示反對，並警告將採取反制；對於相關立法若實施後的影響，中方宣稱將引發國際產業鏈震盪與混亂，這是中方的預警，並非已發生的結果。\n\n晶片管制動向也成為市場關注的科技產業變數。投顧指出，除了輝達相關事件與利率走向，晶片出口管制是觀察年底市場的重要因素；年底集團與法人作帳也是關注焦點。\n\n市場表現方面，美股24日主要指數多數收高，但費城半導體指數下跌0.9%；台指期同日夜盤下跌299點，收在37988點。這些漲跌呈現不同市場與指數的走勢，不能直接據此認定是晶片出口管制所造成。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社財經",
+        "url": "https://www.cna.com.tw/news/afe/202612270030.aspx",
+        "published_at": "2026-12-27T10:14:50+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這項政策動向直接涉及先進人工智慧晶片的出口限制，但評估企業與供應鏈影響，仍須區分政治表態、正式簽署與具體實施內容，不能把政策預警當成已實現的產業損失。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為中央社財經報導節錄，並非全文；本次未取得法案原文或簽署公告。來源所載進度為川普表態將簽署，不能據此認定法案已簽署生效；中國商務部的產業鏈衝擊說法屬其預警。"
+    },
+    {
+      "id": "2026-12-27-evening:event-04",
+      "original_id": "event-04",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "台灣上市櫃資安重訊增逾倍，業者指人工智慧防禦仍需人工決策",
+      "lede_zh": "台灣上市櫃公司資安事件重大訊息件數明顯增加。根據資安署統計，2026年截至12月20日累計171件，已超過2025年全年的約74件；其中9月以來有107件，占今年累計件數逾六成。這項統計呈現資安事件揭露增加，但不能據此將所有事件歸因於人工智慧攻擊。\n\n自動化攻擊則帶來另一層防禦壓力。微軟10月揭露，中國背景駭客利用開源人工智慧自主滲透測試框架ARTEX，對全球數百家組織發動攻擊，部分行動從鎖定目標到取得系統高權限不到3小時。微軟也記錄到，攻擊者鎖定327個Microsoft 365及Exchange Online帳號，每分鐘發動最高2,900次登入嘗試。\n\n不過，防禦端並非導入人工智慧就能全權交由系統處置。DEVCORE執行長翁浩正指出，人工智慧可能產生幻覺，也不理解企業商業邏輯；系統更新與漏洞修補都須考量營運情形。目前人工智慧主要協助偵測預警、分析攻擊行為、檢視程式碼與搜尋漏洞，最終仍由人員決策。\n\n事件調查需求也反映在業者案量。安碁資訊總經理吳乙南表示，光是11月兩週內就累積超過40件資安鑑識案件；奧義賽博執行長吳明蔚則稱，公司自9月起承接的鑑識案件成長5倍。這些是個別業者的營運觀察，並非整體市場統計。\n\n面對資源有限的中小企業，翁浩正建議先做好權限管理、盤點對外開放主機、啟用多因子驗證及定期備份，再依漏洞嚴重性與遭利用機率安排修補順序。他也強調，企業應事先擬定應變措施並定期演練，把發現入侵、調查、處理與恢復營運一併納入防護工作。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社財經",
+        "url": "https://www.cna.com.tw/news/afe/202612270028.aspx",
+        "published_at": "2026-12-27T10:00:45+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "事件揭露增加、自動化攻擊案例與個別業者案量是不同層次的證據，不宜混為單一因果。企業評估人工智慧防禦工具時，也須保留涉及營運的人工覆核與復原安排。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "僅取得中央社報導節錄，未取得全文，也未另取得資安署原始統計或微軟公告。微軟揭露內容及業者觀察均依該節錄整理，未經獨立驗證。"
+    },
+    {
+      "id": "2026-12-27-evening:event-05",
+      "original_id": "event-05",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "智慧插座還能用不代表仍安全，更新支援年限成檢查重點",
+      "lede_zh": "智慧插座即使仍能正常控制電源，也可能已停止接收安全更新。Engadget整理的風險包括：老舊產品不再維護、軟體存在缺陷、透過未加密連線傳送Wi-Fi憑證，以及配套應用程式維護不佳。問題不只是裝置能否運作，而是連網功能是否仍受到安全支援，不能單憑價格判定安全與否。\n\n裝置使用年限與更新支援期間的落差，是值得注意的環節。Bitdefender與Netgear指出，家庭通常會使用智慧裝置5至10年，多數製造商卻只提供2至4年的安全更新。停止更新的插座可能在使用者未察覺下遭入侵，成為進入家中網路的途徑，或被納入殭屍網路。\n\n相關測試也須放回原本時間背景看待。英國消費者團體Which?在2020年的調查中，發現受測10款智慧插座有9款存在嚴重安全漏洞；這是歷年測試結果，並非此次對現售產品重新抽驗，也不能據此推定所有低價插座都有同樣問題。\n\n對已在使用的裝置，Engadget建議檢查產品認證、製造商的支援承諾與應用程式更新頻率，安裝可用的韌體更新並開啟自動更新。網路設定方面，可利用訪客網路隔離智慧裝置、採用WPA2或WPA3加密，並關閉不需要的遠端存取及UPnP功能。這些措施不能取代產品本身的安全維護，仍須確認裝置是否持續獲得支援。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
+        "published_at": "2026-12-27T00:30:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "智慧家庭設備的汰換判斷，不能只看硬體是否故障；安全更新承諾、實際維護狀況與網路隔離，也應納入持續使用的評估。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "僅取得Engadget報導節錄，未取得全文，也未另取得Which?調查、Bitdefender與Netgear資料或個別產品測試報告。文中測試結果與支援年限說法依該節錄整理，未經獨立驗證。"
+    },
+    {
+      "id": "2026-12-27-evening:event-01",
+      "original_id": "event-01",
+      "category": "science",
+      "is_headline": false,
+      "title_zh": "OpenAI宣稱提出千禧年難題較強形式證明，仍待獨立驗證",
+      "lede_zh": "OpenAI宣稱，旗下人工智慧已證明 Birch and Swinnerton-Dyer 猜想的較強形式。這項猜想是七大千禧年數學難題之一，但公司提出的較強與較弱形式證明，目前都仍須經過獨立審查與驗證，不能視為已獲確認的數學成果。\n\n公司在12月19日提出較弱形式的證明後，數日內又在 GitHub 發布較強形式的最新結果。數學教授 Abhishek Saha 對進展速度給予高度評價；不過，學者對研究進展的評價，與證明本身是否成立，仍是兩個需要區分的層次。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+        "published_at": "2026-12-27T10:45:24+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "人工智慧提出證明與證明通過數學審查，是不同的成果階段。評估這項研究的關鍵，仍是兩份提議證明能否通過獨立驗證，而非發布速度或外界評價。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為 The Decoder 的報導節錄，並非全文；本次未取得 GitHub 證明文件或獨立審查結果。研究成果為 OpenAI 的主張，尚未獨立驗證。"
+    }
+  ],
+  "breaking_news": [],
+  "meta": {
+    "generated_at": "2026-12-27T19:06:07.276867+08:00",
+    "total_articles": 5,
+    "schema_version": "2.0",
+    "edition": "evening",
+    "model": "gpt-6.1-sol",
+    "source_mode": "publisher-articles",
+    "reading_time_estimated": true
+  },
+  "window_start": "2026-12-27T07:00:00+08:00",
+  "window_end": "2026-12-27T19:00:00+08:00",
+  "publication": {
+    "published_at": "2026-12-27T20:00:16.533463+08:00",
+    "issue_sha256": "6cb2a4a2e04117ac407361646ce39597abe1967fa73b28186ab67ae8fba98be0",
+    "identity": "2026-12-27-evening",
+    "legacy_archive_untouched": true
+  }
+}
