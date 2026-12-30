@@ -1,14 +1,18 @@
 {
   "schema_version": 2,
-  "issue_number": "2026-12-28-morning",
-  "issue_label_zh": "2026-12-28 科技早報",
-  "date": "2026-12-28",
+  "issue_number": "2026-12-30-morning",
+  "issue_label_zh": "2026-12-30 科技早報",
+  "date": "2026-12-30",
   "edition": "morning",
   "edition_label_zh": "科技早報",
-  "date_display_zh": "2026年12月28日·星期一·科技早報",
+  "date_display_zh": "2026年12月30日·星期三·科技早報",
   "weather_locations": [],
   "tagline_zh": "由 AI 為你策展，掌握科技與時事",
   "categories": [
+    {
+      "id": "robotics",
+      "name_zh": "機器人／具身智慧"
+    },
     {
       "id": "research-papers",
       "name_zh": "論文／評測"
@@ -24,63 +28,46 @@
     {
       "id": "security",
       "name_zh": "技術風險"
+    },
+    {
+      "id": "dev",
+      "name_zh": "社群熱度／開發者"
     }
   ],
   "articles": [
     {
-      "id": "2026-12-28-morning:event-04",
+      "id": "2026-12-30-morning:event-04",
       "original_id": "event-04",
-      "category": "research-papers",
+      "category": "robotics",
       "is_headline": true,
-      "title_zh": "漫畫配文評測：GPT-6.2 Astra對人類入圍作品落敗率74%",
-      "lede_zh": "Mercor一項漫畫配文研究發現，GPT-6.2 Astra與《The New Yorker》競賽的人類入圍作品相比，在專家評審的逐對比較中有74%落敗；換成人工智慧擔任評審，結果卻明顯偏向人工智慧作品。這項研究測試的是模型能否掌握特定競賽的幽默品味，不代表所有幽默能力的排名。\n\n研究團隊讓GPT-6.2 Astra以最高努力程度，替141幅漫畫撰寫以贏得競賽為目標的配文，再由40名歷屆入圍者與得獎者，逐對比較模型與人類作品。評審事前不知道其中包含人工智慧生成內容，作品順序也經過隨機安排。在0至7分的量表上，人類配文平均獲得3.2分，比模型作品高出1分；沒有喜劇或參賽經驗的比較組，也有62%的比較偏好人類作品。\n\n不同評估方式呈現的進步幅度並不一致。研究比較自GPT-4o以來數代模型，發現專家判定的勝率變化不大，但模型作品的平均分數逐代上升，縮小約三分之一與人類作品的差距。人類配文被評為「好很多」的比例，也從31%降至18%，顯示勝負結果之外，作品品質差距仍有變化。\n\n研究發現，Claude、Gemini與Astra擔任評審時，對人工智慧配文呈現相近偏好，也認為新一代模型的幽默能力有較明顯進步。研究團隊提出一種可能解釋：訓練若愈依賴人工智慧評審，模型可能愈迎合這些評審的口味。不過，這仍是解釋人機評價落差的假說，並非已證實的因果關係。",
+      "title_zh": "XPeng規劃2027年1月量產IRON，執行長預期機器人獲利可超越汽車",
+      "lede_zh": "XPeng計畫於2027年1月開始量產IRON人形機器人，先鎖定企業客戶，再拓展消費市場。創辦人兼執行長何小鵬接受TechCrunch訪問時表示，預期機器人業務可在三至四年內創造高於汽車業務的獲利；這是公司的發展展望，並非已達成的營運成果。\n\n何小鵬表示，XPeng自2018年投入機器人領域，過去三至四年同步發展自動駕駛技術與車輛、機器人共用的實體人工智慧架構。他宣稱，約75%的汽車技術可用於人形機器人，包括導航、避障與人工智慧運算；兩者也共用視覺語言動作系統及運算基礎設施，但訓練所需資料不同。\n\nIRON的設計目標，是不依賴遠端操控或預先編寫指令執行日常任務，並以較柔軟、接近人體的機身服務商業場域。不過，何小鵬坦言，即使開始製造，軟體、動作控制與訓練資料仍須持續改善，機器人也不能直接套用汽車量產後的交付節奏。\n\n商業部署方面，XPeng正與潛在客戶洽談，應用情境包括迎賓、協助購物，以及在服飾店、藥局和博物館提供資訊。公司也在處理不同市場的法規與認證要求，並以2027年第一季支援30至40種語言、可離線進行多語互動為目標。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "published_at": "2026-12-29T20:15:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "量產、交付與獲利是不同階段。評估這項布局時，應分開看待汽車技術共用的公司主張，以及機器人在商業場域的自主能力與交付進度。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得TechCrunch訪談報導全文。量產時程、技術共用比例、產品能力目標與獲利展望均來自公司說法，所提供資料未包含獨立驗證。"
+    },
+    {
+      "id": "2026-12-30-morning:event-12",
+      "original_id": "event-12",
+      "category": "research-papers",
+      "is_headline": false,
+      "title_zh": "匿名作者提出人工智慧輔助Langlands部分證明，獨立查核仍在進行",
+      "lede_zh": "一名匿名作者公開了人工智慧輔助的Langlands計畫部分證明提案，目前仍待驗證。The Decoder報導，相關GitHub儲存庫包含約1,800萬行程式碼及近100 GB資料，但尚不能據此認定證明已成立。\n\nLanglands計畫可追溯至1960年代，核心構想是連結數字問題與幾何圖樣、對稱性問題，讓數學家能以不同途徑處理難題。這份程式碼聲稱，能證明這類轉換在比過往已證實範圍更廣的情況下成立；這仍是提案的主張，而非已確認的研究結論。\n\n麻省理工學院數學家Andrew Sutherland正使用人工智慧進行獨立查核。依報導，他目前尚未發現錯誤，但審查仍在進行。現階段的關鍵進展，是證明提案已公開並接受查核，而不是Langlands計畫已獲解決。",
       "bullets_zh": [],
       "source": {
         "name": "The Decoder",
-        "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-        "published_at": "2026-12-27T15:09:44+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這項評測提醒，模型評審認定的進步，不必然等同目標讀者感受到的改善。評估創作工具時，應區分自動評分、作品品質分數與人類實際偏好。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得The Decoder報導節錄，非全文；未取得Mercor研究原文或原始評分資料。研究設計、數據與解釋均依該節錄整理，未經獨立驗證。"
-    },
-    {
-      "id": "2026-12-28-morning:event-08",
-      "original_id": "event-08",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Apple傳2027年分春秋推出iPhone，標準款與週年高階款錯開布局",
-      "lede_zh": "Apple的2027年iPhone產品線傳將分春、秋兩階段推出。Engadget整理的產品消息指出，春季可能先亮相iPhone 18、入門款iPhone 18e與超薄機種iPhone Air 2；秋季則預期由20週年高階機種及下一代摺疊手機接棒。這些時程、名稱與規格仍屬報導及傳聞，並非Apple正式公布的產品計畫。\n\n春季首批消息預期可能在2月或3月揭曉。iPhone 18據傳大致延續前代設計，可能搭載A20晶片，並調整電池、前置相機及記憶體容量；iPhone 18e則有採用2奈米A20晶片的傳聞。相關效能提升尚未獲驗證，售價也未明朗。\n\niPhone Air 2的傳聞焦點是薄型機身與相機配置如何兼顧。報導提到的可能升級包括A20 Pro處理器、更長續航，以及第二顆後置相機。Engadget表示，其看過的CAD圖片也支持增加鏡頭的推測；但機身厚度、相機模組尺寸與最終配置仍待確認。\n\n秋季發表預期可能落在9月。報導暫以業界使用的iPhone 20 Pro及iPhone 20 Pro Max稱呼兩款20週年高階機種，傳聞設計包括向機身側邊延伸的曲面玻璃，以及連接玻璃結構的金屬帶，名稱尚未公開定案。同一波還可能出現摺疊機iPhone Duo 2；相較於全面改造，報導預期它會偏向既有設計的改良，新增Face ID等功能能否實現仍不確定。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
-        "published_at": "2026-12-27T21:15:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "若兩階段時程成真，標準、入門與高階機種的更新時間將更明顯錯開；對準備換機的消費者而言，仍須區分產品布局傳聞與已確認的上市資訊。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "取得資料為Engadget報導節錄，包含其整理的其他媒體消息、外洩資訊與設計推測；未取得Apple正式產品公告，也未獨立驗證CAD圖片或未公布規格。"
-    },
-    {
-      "id": "2026-12-28-morning:event-10",
-      "original_id": "event-10",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "純數位主機依賴線上商店，遊戲授權與光碟擴充成選購關鍵",
-      "lede_zh": "純數位遊戲主機的取捨，不只是少了一台光碟機。相較於配備光碟機的機種，純數位版本價格較低，也省去切換遊戲時更換光碟的步驟；但遊戲取得更依賴線上商店，購買後的使用權、轉售選項與既有光碟能否繼續利用，也成為選購時必須一併考量的條件。\n\nEngadget 指出，透過 PlayStation Store 或 Microsoft Store 購買數位遊戲，取得的是可撤銷的遊玩授權，並不等同於購買實體光碟。依使用者同意的授權條款，遊戲可能下架，甚至從帳號移除。數位版本也無法像光碟一樣轉售或折抵換購；透過「家用主機」設定分享遊戲庫，則只是部分替代方式。\n\n硬體擴充是兩個平台的另一項差異。數位版 PS5 Slim 與 PS5 Pro 可另購外接光碟機，純數位 Xbox Series 主機則沒有對應選項。對已有上一代遊戲光碟的玩家而言，這會影響舊收藏能否繼續使用。網路條件同樣重要：即使帳號已持有授權，沒有網路仍無法從商店下載遊戲；配備光碟機的主機也可能需要連線更新，但取得遊戲的途徑較多。\n\n實體發行的後續走向仍值得關注。Engadget 報導稱，Sony 將於2028年1月停止生產新的實體 PlayStation 遊戲。這項時程目前應視為該媒體的報導說法，不能據此推定所有發行商的實體遊戲都會同步消失。對消費者而言，眼前可比較的具體差異，仍是主機能否加裝光碟機、既有遊戲收藏的形式，以及是否需要借用或轉售光碟的彈性。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2354321/biggest-issues-buying-digital-ps5-xbox-consoles/",
-        "published_at": "2026-12-27T19:15:00+00:00",
+        "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+        "published_at": "2026-12-29T19:06:07+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
@@ -88,137 +75,152 @@
       "evidence_note_zh": "依來源可讀節錄整理。",
       "editorial_analysis_zh": "",
       "supporting_sources": [],
-      "source_evidence_note_zh": "本則依已取得的 Engadget 報導節錄撰寫，未取得全文或 Sony 官方公告。實體遊戲生產時程為該報導說法，未經其他來源核實。"
+      "source_evidence_note_zh": "取得資料為The Decoder報導節錄，未取得原始證明、GitHub儲存庫內容或完整查核紀錄；程式碼與資料規模、查核進度均依該報導交代。"
     },
     {
-      "id": "2026-12-28-morning:event-01",
-      "original_id": "event-01",
-      "category": "vc-business",
+      "id": "2026-12-30-morning:event-06",
+      "original_id": "event-06",
+      "category": "tech-product",
       "is_headline": false,
-      "title_zh": "美國會一致通過晶片出口管制法案，川普對共和黨議員傳達警告",
-      "lede_zh": "美國眾議院與參議院近期均以全體一致票數通過新的晶片出口管制法案，中國取得先進人工智慧晶片的管道成為政策焦點。法案接下來是否生效，取決於川普是否在年底前行使否決權；若未否決，法案將成為法律。\n\n以川普名義在假期期間傳給國會共和黨議員的訊息，對新增出口管制提出強烈警告，與他週四表示當晚讀過法案後就會簽署的立場形成落差。中國則在川普表達簽署意向後，表示將採取堅決反制措施。\n\n該訊息聲稱，新增管制可能導致第三次世界大戰，並將中國攻擊台灣形容為無可避免。這些是川普對法案後果的政治判斷，並非已確定的局勢發展。目前可確認的政策進度，仍是國會已通過法案，而年底前是否遭否決尚待確定。",
+      "title_zh": "LG於CES 2027前公布Gram Pro新機，涵蓋14至17吋與裝置端AI工具",
+      "lede_zh": "LG在CES 2027前公布多款Gram Pro筆電，涵蓋14吋、16吋與17吋機型，並將於展會展示。新系列除了提供不同顯示器與處理器配置，也搭載裝置端人工智慧工具；售價與供貨時間尚未公布。\n\n依公布規格，17吋旗艦機搭載NVIDIA GeForce RTX 5060顯示晶片與WQXGA+防眩光觸控螢幕，支援可變更新率，涵蓋99%的DCI-P3色域。機身採用鋁鎂混合的Aerominum合金，配置雙風扇，重量約三磅。另一款17吋機型則搭載Intel Core Ultra處理器與IPS觸控螢幕，同樣支援可變更新率。\n\nGram Pro 16採OLED螢幕，規格標示峰值亮度最高500尼特、涵蓋100%的DCI-P3色域，並支援可變更新率，處理器可選Intel或AMD。較小的Gram Pro 14也採OLED螢幕與Aerominum機身，重量約兩磅。\n\n人工智慧功能方面，LG表示，Claw AI代理會優先在裝置上處理日常工作，再送往雲端，目的是減少對詞元的依賴並支援隱私保護。部分功能如Note會議工具，可完全在裝置上離線運作；這不代表所有人工智慧功能都能脫離網路使用。新系列提供黑、白、銀與古銅四種配色，公司表示供貨情況將依機型而異。",
       "bullets_zh": [],
       "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-        "published_at": "2026-12-27T22:15:00+00:00",
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2358915/lg-just-unveiled-several/",
+        "published_at": "2026-12-29T16:21:06+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "對科技產業而言，應區分出口管制的立法進度與政治人物對其後果的預測；目前的關鍵仍是法案能否生效。",
+      "editorial_analysis_zh": "新系列同時強調硬體選擇與裝置端人工智慧，但「裝置優先處理」不等於全功能離線。選購時仍須分別確認各機型配置、功能連線需求與實際供貨資訊。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "本則依據取得的 TechCrunch 報導節錄撰寫，未取得全文或法案原文。"
+      "source_evidence_note_zh": "已取得Engadget報導節錄，非完整報導。硬體數值為公布規格，人工智慧處理方式、離線功能與隱私定位為公司介紹，未取得獨立實測資料。"
     },
     {
-      "id": "2026-12-28-morning:event-03",
+      "id": "2026-12-30-morning:event-07",
+      "original_id": "event-07",
+      "category": "tech-product",
+      "is_headline": false,
+      "title_zh": "Samsung在美為兩款Galaxy Buds推出助聽、聽力測試與保護功能",
+      "lede_zh": "Samsung已在美國為Galaxy Buds 3 Pro與Buds 4 Pro推出聽力功能更新，整合助聽、聽力測試及高噪音環境下的聽力保護。這組功能先前已獲FDA核准，其中助聽功能的適用對象為自覺有輕度至中度聽力損失者。\n\n助聽軟體會依聽力測試結果提供個人化聲音放大，使用者也能進一步調整設定。測試將成人的聽力狀況分成七個等級，範圍從正常到重度至極重度聽力損失。Samsung表示，搭配相容耳機與手機，測試約需五分鐘；其宣稱結果準確度可與專業聽力評估相比，但這是公司對功能的描述，不能視為獨立醫療驗證。\n\n聽力保護功能則會量測環境噪音，在音量超過80分貝時自動降低聲音。Samsung宣稱，這項工具最多可將感受到的噪音降低20分貝。美國持有相容硬體的使用者目前可直接從Galaxy Buds設定選單啟用相關功能，不必另下載應用程式；測試結果可在Samsung Health查看。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
+        "published_at": "2026-12-29T17:28:22+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得Engadget報導節錄，非全文；未另取得FDA核准文件或獨立測試資料。測試準確度與降噪幅度均為報導所載的Samsung主張。"
+    },
+    {
+      "id": "2026-12-30-morning:event-15",
+      "original_id": "event-15",
+      "category": "tech-product",
+      "is_headline": false,
+      "title_zh": "Polymega Remix售價229美元，以Windows電腦儲存與執行實體老遊戲",
+      "lede_zh": "Polymega Remix以229美元售價，提供讀取復古實體遊戲、交由Windows電腦執行的使用方式。與售價599美元、可在內部儲存並執行遊戲的既有Polymega主機不同，Remix本身不能儲存或執行遊戲，也沒有HDMI連接埠；它主要負責讀取媒體，將遊戲映像檔存入連接的電腦，由電腦承擔後續運算。\n\nRemix原機可讀取的光碟平台包括 Sega CD、Saturn及初代PlayStation等，另可加購擴充模組，讀取NES、Genesis與Nintendo 64等平台的卡匣。Engadget報導，模組每個約100美元，Remix搭配六個轉接模組的套裝售價則為599美元，因此卡匣收藏者仍須把擴充成本納入考量。\n\nEngadget評測者表示，測試中的部分光碟遊戲安裝時間最長約五分鐘；完成安裝後，不必持續插著原始卡匣、光碟或Remix裝置即可遊玩。評測者以三台Windows裝置測試，多數受測遊戲能順利執行，但筆電在部分Saturn遊戲上出現卡頓。由於應用程式無法被所使用的幀率追蹤工具辨識，評測者未能驗證實際幀率。\n\n在呈現方式上，評測者認為Remix著重重現原有遊戲體驗，而非提供現代化的畫面或效能提升。應用程式提供近30種影像濾鏡組合，用來模擬不同顯示、連接方式與掃描線效果；控制器則可使用擴充模組上的對應接口，或採有線USB與無線藍牙連接。不過，評測也指出部分周邊支援仍有限，例如不支援Saturn Mouse。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2358912/polymega-remix-review/",
+        "published_at": "2026-12-29T17:00:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依Engadget評測的已取得正文節錄撰寫，未取得完整網頁，亦未自行實測。安裝時間、相容性及操作感受均為該評測者的測試觀察，不能推及所有遊戲與電腦配置；本文不採用來源對遊戲複製合法性的概括判斷。"
+    },
+    {
+      "id": "2026-12-30-morning:event-03",
       "original_id": "event-03",
       "category": "vc-business",
       "is_headline": false,
-      "title_zh": "高盛估超大型雲端業者明年資本支出增58%，市場關注投資循環差異",
-      "lede_zh": "超大型雲端業者的資本支出與人工智慧布局，成為華爾街評估明年科技股的重要焦點。高盛分析師預估，這類業者明年資本支出將比今年增加58%，達到1兆4000億餘美元，約合新台幣46兆2000億元；這是分析師預測，並非已實現的支出。\n\n相關業者股價本季先走弱，最近兩週再轉為上揚。截至報導時，亞馬遜12月以來上漲約6%，甲骨文上漲近9%。高盛、摩根士丹利與摩根大通等投資機構看好這類企業，理由包括資產負債表相對強健、核心業務穩固，以及在人工智慧普及過程中扮演重要角色。\n\n這些機構的看法，也著重於支出循環對不同業者的影響。市場人士認為，若超大型雲端業者持續投資資料中心，將有助延續人工智慧產業的投資循環；若它們減少支出，則可能降低現金消耗、改善自身財務狀況，卻同時衝擊仰賴這些訂單的其他業者。\n\n晶片製造商、電力供應商與資料中心承包商，便是直接受雲端業者支出影響的基礎設施供應商。Argent資本管理公司投資組合經理人艾勒布魯克認為，超大型雲端業者相對穩健，理由是它們不必仰賴明年興建比今年更多的資料中心。這是投資機構對產業結構的判斷，不代表支出增減必然帶來特定股價結果。",
-      "bullets_zh": [],
-      "source": {
-        "name": "中央社財經",
-        "url": "https://www.cna.com.tw/news/aopl/202612270174.aspx",
-        "published_at": "2026-12-27T23:43:17+08:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "同一輪人工智慧投資，對支出決策者與設備、工程供應商的意義並不相同。判讀產業前景時，應分開看待資本支出預估、供應鏈訂單與企業自身財務狀況。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依據取得的中央社財經報導節錄撰寫，未取得全文。所提供資料未界定資本支出預估的完整投資範圍，無法判定各項用途的金額與占比。"
-    },
-    {
-      "id": "2026-12-28-morning:event-07",
-      "original_id": "event-07",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "輝達中東供應鏈遭行賄滲透指控，晶片是否流出仍待釐清",
-      "lede_zh": "輝達中東人工智慧晶片供應鏈遭到涉嫌行賄滲透的指控。英國《星期日泰晤士報》披露，跨國犯罪組織基納罕集團據稱出資賄賂輝達一名高階員工，試圖換取高效能晶片出貨，輝達正在調查。現階段仍不清楚該集團是否已取得晶片，以及打算如何使用。\n\n報導所述文件顯示，一名知情人士向輝達通報，有人透過擔任科技公司顧問的中間人，向一名輝達員工支付10萬美元現金；該中間人曾被判刑，並與基納罕集團有往來。寄給輝達的報告另列出其他涉嫌交易，包括無法追查的現金支付與加密貨幣轉帳。知情人士也指稱，涉事員工獲提供專車接送及費用全包的度假行程。\n\n這名知情人士於2026年8月首次將相關細節寄給輝達。報導指出，輝達法遵部門收到的WhatsApp訊息似乎顯示，員工與販毒集團相關人士有所牽連；公司此後持續與知情人士聯絡，並數度要求訪談。相關指控也已向督導全球貿易法遵業務的法務長泰特反映。\n\n上述內容仍屬待查指控，不能據此認定行賄成立或晶片已流入犯罪集團。輝達發言人表示，公司嚴肅看待不當行為指控，會檢視外界反映的疑慮，但不評論個別案件。",
+      "title_zh": "美眾院規劃2027年2月9日人工智慧安全聽證，五位科技公司執行長預計出席",
+      "lede_zh": "美國眾議院能源和商務委員會規劃於2027年2月9日舉行人工智慧安全聽證會，馬斯克、OpenAI執行長阿特曼、Anthropic執行長阿莫戴、Google執行長皮查伊及Meta執行長祖克柏預計出席作證。這將是新一屆國會初期的重要聽證會之一。\n\n即將出任委員會主席的民主黨籍眾議員帕隆公布這項安排，表示國會有責任為人工智慧建立規則，並準備制定強而有力、具執行力的安全護欄。他也表示，希望科技公司能在制定規範的過程中扮演建設性角色。\n\n這場聽證會的背景，是民主黨在2026年11月期中選舉後取得參眾兩院多數席次。該黨在選舉期間主張收緊人工智慧監管，接下來如何透過委員會審查推進規範，將是觀察重點。\n\n目前可確認的進展是聽證規劃與預計出席名單，不能據此認定企業已承諾支持特定法案。中央社報導指出，獲安排出席的執行長當時尚未回覆置評請求；實際證詞與企業對監管要求的立場，仍待後續確認。",
       "bullets_zh": [],
       "source": {
         "name": "中央社國際",
-        "url": "https://www.cna.com.tw/news/aopl/202612270159.aspx",
-        "published_at": "2026-12-27T20:08:34+08:00",
+        "url": "https://www.cna.com.tw/news/aopl/202612300007.aspx",
+        "published_at": "2026-12-30T03:08:27+08:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "本案的查核重點是人員與出貨管控是否遭不當介入，以及晶片實際流向；目前不能將供應鏈治理指控視為已確認的技術漏洞。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "取得資料為中央社報導節錄，內容轉述《星期日泰晤士報》的調查與指控；未取得英媒原始報導或相關文件。"
-    },
-    {
-      "id": "2026-12-28-morning:event-09",
-      "original_id": "event-09",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "Disrupt入選新創展現AI應用：從皮膚分析、音效工具到處方輔助",
-      "lede_zh": "人工智慧如何嵌入具體服務，是TechCrunch公布的Disrupt Startup Battlefield入選團隊介紹中一條共同主線。消費與健康領域的案例涵蓋皮膚分析、音效製作、個人對話建議，以及免疫療法研究、生理指標估測與處方輔助；各團隊切入的工作不同，不能僅憑競賽入選就推定產品效能或醫療效果已獲驗證。\n\n消費端的應用著重日常決策與創作流程。依介紹，Biuty.ai利用AI協助使用者評估膚質與需求，並記錄保養習慣、產品選擇及皮膚變化。Chaos Audio則製作可程式化吉他效果器與音箱，提供透過軟體加入音效的方式；其AI功能讓使用者以文字描述想要的效果，再由工具建立。\n\n對話服務Hot Girl Hotline以名為Shay的角色，讓使用者討論個人與關係問題，並將先前談話的細節延續到後續互動。這類產品介紹呈現的是服務設計，並不等於已證明對話建議能改善使用者的心理健康或人際關係。\n\n健康領域則從研究到臨床決策各有切入點。Alithea Biotechnology正在開發癌症疫苗相關方法，平台結合質譜與AI，協助研究人員比對潛在免疫療法與健康組織上的胜肽。BioTrillion利用手機相機與AI，從短自拍影片估測生命徵象及其他健康指標，將既有手機作為量測介面。\n\nBRAIV正在建置AI處方輔助平台，協助臨床人員選擇精神科藥物，並以過往病人的治療結果為依據，目標是減少反覆試藥。這些案例分別涉及研究比對、健康估測及用藥支援，應用層次並不相同；競賽介紹所描述的用途與目標，仍須與實際準確度、臨床效益的驗證分開看待。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-        "published_at": "2026-12-27T16:00:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-article",
-      "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "這批案例可供觀察AI產品如何切入既有工作流程，但評估商業價值時，仍應分清楚產品定位、開發目標與已驗證成果，尤其不能把健康功能介紹直接當成醫療效果證據。",
+      "editorial_analysis_zh": "這場聽證會可用來觀察國會如何把監管主張轉為具體要求，但安排企業作證與通過法案仍是不同階段，不宜將聽證規劃視為新規範已經定案。",
       "supporting_sources": [
         {
-          "source_name": "TechCrunch",
-          "source_title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-          "source_url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/"
+          "source_name": "Engadget",
+          "source_title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+          "source_url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/"
         }
       ],
-      "source_evidence_note_zh": "已取得TechCrunch兩篇入選團隊介紹的報導正文。本文選取其中部分人工智慧應用案例，非完整入選名單；來源屬競賽團隊介紹，不能視為獨立產品實測或臨床效果驗證。"
+      "source_evidence_note_zh": "本則依中央社與Engadget已取得的報導節錄整合，未直接取得委員會公告、正式議程或企業出席確認。Engadget對可能質詢方向及法案支持問題的描述屬預測，未當作已確定議程。"
     },
     {
-      "id": "2026-12-28-morning:event-02",
-      "original_id": "event-02",
-      "category": "security",
+      "id": "2026-12-30-morning:event-08",
+      "original_id": "event-08",
+      "category": "vc-business",
       "is_headline": false,
-      "title_zh": "Google為Gemini增設密碼學防護，從Carbon、Neon開始更新",
-      "lede_zh": "Google表示，正為最新的Gemini模型增設防護，從Carbon與Neon開始，避免模型被用來破解廣泛使用的密碼學機制。公司也將調整生成式人工智慧使用政策，更明確禁止使用模型降低這些機制的安全性。\n\n這次調整不只涉及使用規範，也包括模型本身的更新。Google表示，限制範圍涵蓋破解既有密碼學機制，以及削弱其所依賴的數學假設；公司稱，新增措施是在與防禦工作者廣泛討論、並與美國政府交流後推出。\n\nGoogle同時強調，開發者與研究人員仍可使用Gemini協助防禦性資安工作、教學與數學證明，也可用於將程式碼移轉至抗量子密碼學，以及透過密碼學函式庫保護軟體。公司預期，新限制只會影響少數非常特定的請求。\n\n不過，Google承認，防護措施可能造成不必要的拒絕，讓部分正當請求也遭到阻擋，並表示將持續調整以降低誤判。防護的適用範圍與實際誤拒情況，因此仍是這次更新需要關注的部分。",
+      "title_zh": "OpenAI據報調整上市前營運重心，營收與運算效率優先於用戶數",
+      "lede_zh": "OpenAI據報正將營運重心由用戶數轉向營收，並要求員工更有效率地使用運算資源，把更多算力投入能產生收入的用途。The Decoder報導，公司仍規劃於2027年上半年上市；這項時程來自知情人士說法，尚屬計畫。\n\n報導所述內部備忘錄顯示，OpenAI總裁Greg Brockman在12月告知員工，營收將優先於用戶數，成為最重要的商業指標。他將運算效率與營收能力連結：使用算力越有效率，就能把更多資源分配給創造收入的工作。備忘錄也提到，成為上市公司後，公司的營運指標將受到更多檢視。\n\n依知情人士所述規劃，OpenAI希望透過專用模型、廣告及自研晶片帶動2027年營收成長，也計畫擴大經由Microsoft、Amazon與Google等雲端合作夥伴銷售。這些布局涵蓋產品、運算資源與銷售通路，但目前呈現的是成長策略，並非已實現的營收成果。報導另提到，部分投資人對上市案抱持疑慮，並在多名高階主管離職後質疑公司的經營焦點與領導。",
       "bullets_zh": [],
       "source": {
         "name": "The Decoder",
-        "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-        "published_at": "2026-12-27T18:35:03+00:00",
+        "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+        "published_at": "2026-12-29T11:00:10+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這次更新的觀察重點，不只是禁止哪些用途，也包括防護能否在阻擋有害請求時，保留正常防禦與研究工作的可用性；政策宣示不能直接視為效果已獲驗證。",
-      "supporting_sources": [
-        {
-          "source_name": "TechCrunch AI",
-          "source_title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-          "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-        }
-      ],
-      "source_evidence_note_zh": "本則整合 The Decoder 與 TechCrunch AI 的報導節錄，未取得兩篇全文。防護範圍、預期影響與誤拒改善均為 Google 的說法；提供資料不含獨立防護測試結果。"
+      "editorial_analysis_zh": "這項策略調整的觀察重點，是OpenAI能否把運算效率改善轉化為營收，而不只是擴大使用人數；上市規劃與各項商業布局的實際成效仍待後續資料確認。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得The Decoder報導節錄，非全文。內部備忘錄、上市時程、商業規劃與投資人看法，均來自該報導所述的Financial Times文件及消息來源；未直接取得原始備忘錄或Financial Times全文。"
     },
     {
-      "id": "2026-12-28-morning:event-05",
-      "original_id": "event-05",
-      "category": "security",
+      "id": "2026-12-30-morning:event-09",
+      "original_id": "event-09",
+      "category": "vc-business",
       "is_headline": false,
-      "title_zh": "中國逾50家支付業者傳遭網攻，人工智慧角色與入侵途徑待釐清",
-      "lede_zh": "中國逾50家第三方支付業者據報在耶誕節當週遭到網路攻擊，至少一家業者損失數十萬美元。TechCrunch AI報導指出，這批攻擊疑似有人工智慧輔助，但使用哪些工具、人工智慧在攻擊中扮演多大角色，目前仍不清楚。\n\n報導描述的可能攻擊路徑，涉及企業內部系統與直接連接銀行的服務。攻擊者被認為先入侵企業系統，再利用銀行連線發起未經授權的交易。許多受影響業者使用Kingdee、Yony等供應商的軟體，以及企業系統直接連接銀行的服務；其中，企業資源規劃系統用於管理會計、付款等營運流程。\n\n不過，受害企業使用哪些產品，與產品本身是否存在遭利用的漏洞，是兩個不同問題。報導尚未確認軟體本身的漏洞是否促成攻擊，不能據此將Kingdee或Yony認定為已確認的漏洞來源。報導另指出，中國金融主管機關已呼籲加強資安防護；這批事件的具體入侵方式與人工智慧參與程度，仍待進一步釐清。",
+      "title_zh": "AI使用量增、支出未同步成長，產業面臨推論降價與建設成本壓力",
+      "lede_zh": "AI使用量增加，未必帶來等幅營收成長。TechCrunch的產業分析指出，自夏季以來，詞元消耗量增加89%，但整體詞元支出持平，主要原因是價格下降與效率提升。另一方面，GPU價格、供應短缺及融資利率上升，正推高AI基礎建設成本，形成使用端更便宜、供給端投資負擔更重的落差。\n\n企業端的投資報酬也尚未清楚。報導所述JPMorgan分析認為，即使企業已觀察到生產力效益，如何量化回報仍是難題。其引用的HFS與Rackspace於11月發布的調查顯示，58%的受訪高階決策者回報生產力提升，42%回報成本降低，僅21%回報營收成長。這些數據反映的是受訪者回報，不能直接當成所有企業導入AI後的普遍成果。\n\n模型選擇可能因此改變。GPU基礎建設公司Flume Fabric執行長暨共同創辦人Prashanth Vijay預測，企業對較便宜的開放權重模型越熟悉，對封閉式前沿模型的支出就可能降溫。他認為，部分替代模型已足以滿足多數需求；這是業者對市場的判斷，而非報導提供的獨立效能評測。\n\n供應端則不只有GPU成本。報導指出，電力、建設、網路及融資仍是重要支出；即使GPU租金下跌，也可能壓縮仰賴舉債擴建的AI雲端業者利潤。受訪投資人對2027年GPU供需與租金走勢並無一致看法，但多位受訪者預期，債務、利潤率與融資壓力可能促成業者整併。\n\n至於下一階段競爭，Premji Invest的Akshay Kini認為，重點將從更快的單一晶片，轉向整體AI運算系統的效率；Benhamou Global Ventures的Anik Bose則預測，模型業者將更積極走向應用與工作流程。兩者都指向同一道商業考題：當模型能力與詞元價格更具競爭性，業者要如何把使用需求轉為足以支撐投資的收益。",
       "bullets_zh": [],
       "source": {
         "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-        "published_at": "2026-12-27T17:00:00+00:00",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "published_at": "2026-12-29T15:45:00+00:00",
+        "reading_time_min": 2
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得TechCrunch報導正文。文中統計、企業調查及2027年展望，依報導提供的數據、研究歸屬與受訪者看法撰寫；未另取得原始調查資料，也未獨立驗證模型效能或市場預測。"
+    },
+    {
+      "id": "2026-12-30-morning:event-10",
+      "original_id": "event-10",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "小型模組化反應爐設計擴大，資料中心需求與成本考量成推力",
+      "lede_zh": "小型模組化反應爐以工廠製造、量產降本為發展方向，多家核能業者卻持續調高設計容量。資料中心等大型用電戶的需求，以及降低單位發電成本的考量，正推動部分設計走向更大的反應爐與多機組電廠；這些規劃容量並不代表已商轉供電。\n\nOklo的Aurora電廠是明顯案例：2019年公布時，規劃發電容量為1.5百萬瓦；到2024年，業者已規劃15與50百萬瓦兩種版本，2025年提交監管文件時，最大設計容量再增至75百萬瓦。共同創辦人暨執行長Jacob DeWitte表示，擴大至75百萬瓦的決定，來自大型能源用戶、尤其是資料中心的需求特性。\n\n其他業者也調整了規模。Holtec將原本160百萬瓦的設計擴至320百萬瓦；NuScale提高容量25%至77百萬瓦，主要是為了降低每度電成本；X-energy的Xe-100則從50增至80百萬瓦。電廠整體規模又比單一機組更大，例如NuScale規劃的12機組配置，合計容量達924百萬瓦。\n\nHoltec表示，共用基礎設施可減少每百萬瓦所需的混凝土、鋼材、管線等材料；NuScale也表示，開發初期便得出相同結論。不過，TechCrunch指出，量產小型機組、再將機組集中配置的方式，能否比傳統核電廠取得顯著成本優勢，仍不明朗。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+        "published_at": "2026-12-29T16:17:00+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
@@ -226,20 +228,20 @@
       "evidence_note_zh": "依來源文章整理。",
       "editorial_analysis_zh": "",
       "supporting_sources": [],
-      "source_evidence_note_zh": "已取得TechCrunch AI報導正文；其中中國支付業者事件的資訊轉述財新報導。本次未取得財新原文或事件調查文件，攻擊路徑屬報導所述的研判，並非已確認的完整調查結果。"
+      "source_evidence_note_zh": "已取得TechCrunch報導正文。文中成本效益說明包含業者主張，並非獨立成本驗證；設計與規劃容量不代表已商轉供電。"
     },
     {
-      "id": "2026-12-28-morning:event-06",
-      "original_id": "event-06",
-      "category": "security",
+      "id": "2026-12-30-morning:event-11",
+      "original_id": "event-11",
+      "category": "vc-business",
       "is_headline": false,
-      "title_zh": "Vodafone披露客戶資料遭未授權存取，稱影響少於2萬5千人",
-      "lede_zh": "Vodafone表示，12月22日發生的網路攻擊涉及部分客戶資料遭未授權存取，受影響客戶少於2萬5千人。公司稱，調查確認有未經授權的第三方存取客戶資訊，並將涉及範圍形容為部分客戶的有限資料。\n\nVodafone表示，已直接通知受影響客戶，說明可能遭存取的資訊、公司採取的應對措施，以及客戶可以採取的自我保護步驟。公司也已通報執法機關與監管單位，並稱事件發生後未再偵測到進一步的可疑活動。",
+      "title_zh": "Meta人工智慧主管私人談話外流，Wang為用語道歉並稱遭斷章取義",
+      "lede_zh": "Meta人工智慧主管Alexandr Wang在私人活動中的談話外流後，為使用的貶抑性措辭道歉，並表示相關言論遭斷章取義。依Engadget報導的外流談話，他曾預測人工智慧將比人類更擅長賺錢與創辦企業，也談到人工智慧可能帶來的就業及經濟變化。\n\n這場談話是在夏季一場新創執行長私人聚會中進行。Wang對Meta過往人工智慧研發工作的評價也相當負面，並稱希望大幅削弱參與先前研發工作者的權力。這些內容屬於報導中的私人談話與個人判斷，不能直接視為Meta已採行的人事措施或公司政策。\n\n針對爭議，Meta發言人向Engadget指向Wang的回應：相關發言出自一段45分鐘的討論，他當時被要求探討關於人工智慧未來、具有挑戰性的情境。Wang隨後在X發文，承認私人活動中的用語不當並致歉，同時表示，自己對人工智慧能為世界各地的人帶來的可能性仍非常樂觀。\n\n主辦活動的創投公司代表Lindsay McKinley也表示，將刻意挑戰既有想法的對話呈現為Wang實際的世界觀，令人失望。她並轉述對談者Neil Mehta的說法，指活動目的是鼓勵與會創辦人批判思考人工智慧對工作與社會的潛在影響。",
       "bullets_zh": [],
       "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-        "published_at": "2026-12-27T17:18:49+00:00",
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+        "published_at": "2026-12-29T22:49:58+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
@@ -247,25 +249,147 @@
       "evidence_note_zh": "依來源可讀節錄整理。",
       "editorial_analysis_zh": "",
       "supporting_sources": [],
-      "source_evidence_note_zh": "已取得TechCrunch報導節錄，非全文；節錄援引The Guardian及Vodafone說法。未取得公司原始公告或獨立調查資料；資料影響範圍與後續未發現可疑活動，均為公司說法。提供的節錄未交代具體資料種類或攻擊手法，也未確認本案涉及人工智慧。"
+      "source_evidence_note_zh": "取得資料為Engadget報導節錄。外流談話由該報導轉述《紐約時報》的錄音報導；本次未取得錄音、《紐約時報》原文或完整活動逐字稿。"
+    },
+    {
+      "id": "2026-12-30-morning:event-01",
+      "original_id": "event-01",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "Google揭露兩款Gemini模型程式碼遭竊，是否涉及模型權重仍不明",
+      "lede_zh": "Google於12月29日揭露，一名攻擊者利用涉及員工登入憑證的漏洞，入侵雲端測試環境，並在2026年12月24日及25日取得Gemini 4 Hydrogen與Gemini 4 Carbon兩款模型的程式碼副本。公司表示，安全團隊已封鎖攻擊者的存取權限，正與執法機關合作調查並追查身分。\n\n目前尚不清楚遭竊程式碼的完整範圍，也無法確認是否包含模型權重。資安公司SentinelOne研究員葛瑞羅-薩德指出，若遭竊內容是讓模型運作的推論軟體或周邊系統，與模型權重外洩的嚴重程度不同；後者濃縮了昂貴的訓練資料與運算成果，可能讓攻擊者複製部分產品或服務。\n\nGoogle表示，目前未發現模型遭竄改、內部人員涉入，或客戶、使用者及訓練資料遭未授權存取的跡象；也未發現攻擊者接觸其他模型，包括尚未發布的模型。公司稱產品與營運維持正常。這些仍是Google對調查進度的說明，不能解讀為外洩範圍已完全釐清。\n\nGoogle另表示，近期已見到多起試圖存取、蒸餾模型或竊取模型程式碼的行動，涉及自家與其他人工智慧實驗室。公司主張業界應共同防禦，並表示將持續分享威脅情報、與合作夥伴協調及強化防護。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社科技",
+        "url": "https://www.cna.com.tw/news/ait/202612300006.aspx",
+        "published_at": "2026-12-30T02:04:24+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "判斷這起事件的影響，關鍵在於釐清遭竊資產，而非僅以「模型程式碼」概括。現有資訊尚不足以將事件認定為模型權重外洩。",
+      "supporting_sources": [
+        {
+          "source_name": "The Decoder",
+          "source_title": "Hacker steals code from two of Google's Gemini AI models",
+          "source_url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
+        },
+        {
+          "source_name": "Engadget",
+          "source_title": "Google says a hacker stole code from two of its Gemini AI models",
+          "source_url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
+        }
+      ],
+      "source_evidence_note_zh": "本則依中央社、The Decoder與Engadget已取得的報導節錄整合，並非各篇全文；未直接取得Google公告。未遭竄改、資料未遭存取及營運正常等說法均為報導所載Google調查說明，未經獨立驗證。"
+    },
+    {
+      "id": "2026-12-30-morning:event-02",
+      "original_id": "event-02",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "Claude裝置指紋測試引爭議，Anthropic道歉並稱正刪除資料",
+      "lede_zh": "Anthropic因Claude應用程式的裝置指紋蒐集爭議道歉，並表示已停用名為Umber Finch的測試，正刪除相關資料。公司承認，程式碼能存取的資訊超出測試所需，將透過更新移除桌面版及手機版的相關程式碼。\n\n爭議源於一名使用Wild Variable名義的開發者，在Windows桌面版的離線測試中，發現該模組具備蒐集136項資訊欄位的能力，包括機器識別資訊及Windows授權狀態，也能計算Claude內的鍵盤與滑鼠活動；其測試未發現模組擷取按鍵內容或游標座標。這些發現涉及程式能力，並不等於所有欄位都已實際蒐集或傳送。\n\nAnthropic表示，桌面版測試於2026年12月15日至27日進行，涵蓋不到一成使用Free、Pro、Max及Ultra方案的帳號，未納入Team及Enterprise使用者。公司稱，測試是為了辨識大量建立帳號及轉售存取權限的濫用行為，沒有讀取對話、文件或使用者輸入內容。\n\n依公司說明，實際蒐集項目因裝置而異，包括機器識別碼、硬體序號、硬體規格，以及作業系統、網路與地區設定。Anthropic也確認，iOS及Android應用程式曾進行類似檢查，並稱已停用、正刪除相關資料。\n\nClaude Code團隊成員Addy Osmani為溝通不足致歉，表示使用者不應依賴額外工具或腳本才能了解資料用途。公司提醒，停用測試不代表程式碼已從裝置移除，使用者仍須更新應用程式；另依其說明，部分資料可能因法律義務而須保留。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+        "published_at": "2026-12-29T16:40:41+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "防止帳號濫用的目的，與蒐集範圍是否必要、告知是否充分，是不同問題。後續應分別檢視測試停用、用戶端程式碼移除及資料刪除，不能將三者視為同一項處置。",
+      "supporting_sources": [
+        {
+          "source_name": "The Decoder",
+          "source_title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+          "source_url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+        }
+      ],
+      "source_evidence_note_zh": "本則依Engadget與The Decoder已取得的報導節錄整合，未直接取得開發者測試資料或Anthropic支援文件。測試範圍、實際蒐集內容、停用及刪除進度均為報導所載公司說法；未獨立確認資料刪除情形。"
+    },
+    {
+      "id": "2026-12-30-morning:event-05",
+      "original_id": "event-05",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "特斯拉電子車門把手調查升級，美國擴大檢視370萬輛車",
+      "lede_zh": "美國國家公路交通安全管理局將特斯拉電子車門把手調查升級為「工程分析」，範圍擴大至370萬輛車，進一步釐清潛在安全缺陷的影響範圍與嚴重程度。調查焦點是這類設計在緊急情況下可能難以開啟，導致車內人員受困；此次進展並不等於已認定缺陷或宣布美國召回。\n\n這項調查原先於2025年9月針對17萬4000輛Model Y啟動初步評估，如今擴及Model S、Model X、Model 3、Model Y及Cybertruck。依監管機關說明，納入範圍的車輛配備電子車門把手，但沒有可從車外以機械方式解鎖開門的裝置。\n\n相關安全疑慮也已在中國引發處置。中國於2026年8月針對此類車門把手召回約430萬輛汽車，涵蓋特斯拉及另外八家車廠，其中特斯拉車款約298萬輛；中國另計畫自2027年起禁止使用嵌入式車門把手。\n\n特斯拉先前表示，在中國將加裝警示標籤，協助乘客找到緊急機械式車門開啟裝置，並透過空中下載軟體更新，讓車輛碰撞後自動降下車窗。這些是公司針對中國問題提出的處理方式，不能視為美國此次工程分析已確定的改善方案。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社財經",
+        "url": "https://www.cna.com.tw/news/aopl/202612290326.aspx",
+        "published_at": "2026-12-29T21:45:16+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這起調查凸顯電子化車門設計與緊急逃生、外部開門能力之間的安全課題；但仍須區分調查升級、缺陷認定與召回決定。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "已取得中央社報導節錄，非完整報導；未取得美國監管機關原始調查文件。中國改善措施為報導所載特斯拉說法，所提供資料未包含措施成效的獨立驗證。"
+    },
+    {
+      "id": "2026-12-30-morning:event-13",
+      "original_id": "event-13",
+      "category": "dev",
+      "is_headline": false,
+      "title_zh": "AWS介紹 Reuse Layer 架構，以審查狀態與使用紀錄管理可重用AI資產",
+      "lede_zh": "AWS在技術文章中介紹名為 Reuse Layer 的開發資產管理架構，將分散的程式碼與專案資產納入可治理的目錄，補上安全審查狀態、摘要與使用紀錄，讓工程師及AI代理能依需求尋找既有元件。AWS將問題定位在跨團隊的知識延續：資產即使存在，若難以找到或確認適用性，下一個團隊仍可能重建相同基礎。\n\n這套架構分成資料來源與匯入、智慧處理、探索與推薦，以及存取與使用四層。管理對象包括代理框架、提示詞庫與評估資料集；搜尋結合關鍵字、語意向量與結構化篩選，再將相關性、更新程度、安全狀態及重用紀錄納入排序。使用與成果資料也會回流，作為後續推薦的依據。\n\n在權限與審查分工上，AWS強調授權應由API執行，而非交給模型決定。模型產生的摘要與標籤只作為輔助資訊，安全審查狀態則由人工審查者設定；推薦結果也應呈現排序理由，讓使用者自行核對。工程師與代理可透過介面、API或MCP伺服器存取目錄，但仍須經過授權。\n\nAWS建議分階段建置，先建立中繼資料一致、可搜尋的資產登錄，再加入摘要、向量與混合檢索，之後補上深入檢視及使用回饋，最後讓程式代理以程式化方式查詢與採用資產。文章也要求以組織自己的標註樣本評估摘要、分類與推薦，並在更換模型或提示詞後重新評估。",
+      "bullets_zh": [],
+      "source": {
+        "name": "AWS Machine Learning",
+        "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+        "published_at": "2026-12-29T16:52:04+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依 AWS Machine Learning 官方技術文章的已取得正文節錄撰寫，未取得完整網頁。架構與經驗說法來自AWS，未經獨立部署或成效驗證。"
+    },
+    {
+      "id": "2026-12-30-morning:event-14",
+      "original_id": "event-14",
+      "category": "dev",
+      "is_headline": false,
+      "title_zh": "無人值守程式代理如何存取模型？AWS說明獨立身分與閘道架構",
+      "lede_zh": "AWS在技術文章中說明，如何讓無人值守的程式代理透過 Amazon Bedrock AgentCore 閘道存取模型，並由企業集中管理身分與權限。方案採用 OAuth 2.0 用戶端憑證授權流程，讓代理使用獨立於操作人員的機器身分，不必等待有人開啟瀏覽器完成登入，適用於持續整合等自動化工作流程。\n\n文章示範將代理或某類代理登錄為企業身分提供者的OAuth用戶端，再換取短效JWT權杖。在提供的架構中，AgentCore identity保管用戶端憑證並處理換取權杖的流程，代理程式不必直接接收用戶端密鑰。閘道驗證權杖的簽章、用戶端與授權範圍後，再使用自己的IAM角色呼叫 Amazon Bedrock；代理本身不持有該服務的存取權限。\n\n範例讓 Claude Code 以無互動介面的方式在 AgentCore runtime 執行，模型請求則經由閘道轉送。AWS指出，這種身分流程並非只能搭配AgentCore；既有的中央模型閘道若能驗證企業身分提供者簽發的權杖，並提供 Claude Code 支援的API，也可採用同樣模式。\n\n正式部署仍有工作階段與管理粒度的限制需要處理。AWS提醒，範例每次呼叫都取得新權杖，但長時間執行、超過權杖效期的工作階段需要另外處理更新；也建議依代理類型或團隊核發不同OAuth用戶端，以便歸屬用量及撤銷存取。若要限制代理可呼叫的模型，則須在推論目標上明確設定。",
+      "bullets_zh": [],
+      "source": {
+        "name": "AWS Machine Learning",
+        "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+        "published_at": "2026-12-29T16:50:05+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依 AWS Machine Learning 官方技術文章的已取得正文節錄撰寫，未取得完整網頁，也未另行取得或執行其連結的程式碼範例。文中流程為AWS提供的架構解說，不代表已獨立驗證安全性或部署成效。"
     }
   ],
   "breaking_news": [],
   "meta": {
-    "generated_at": "2026-12-28T07:09:43.678848+08:00",
-    "total_articles": 10,
+    "generated_at": "2026-12-30T07:12:24.518754+08:00",
+    "total_articles": 15,
     "schema_version": "2.0",
     "edition": "morning",
     "model": "gpt-6.1-sol",
     "source_mode": "publisher-articles",
     "reading_time_estimated": true
   },
-  "window_start": "2026-12-27T19:00:00+08:00",
-  "window_end": "2026-12-28T07:00:00+08:00",
+  "window_start": "2026-12-29T19:00:00+08:00",
+  "window_end": "2026-12-30T07:00:00+08:00",
   "publication": {
-    "published_at": "2026-12-28T08:00:18.084717+08:00",
-    "issue_sha256": "ffdf6ef5880c210b79a46da9dd9cc4c7ba35969058147ef6b477eab3ce06fa2f",
-    "identity": "2026-12-28-morning",
+    "published_at": "2026-12-30T08:00:23.272211+08:00",
+    "issue_sha256": "51c8306b9b53a413586620e891a613f735071711d2b3f51c01d02eeb913cf280",
+    "identity": "2026-12-30-morning",
     "legacy_archive_untouched": true
   }
 }

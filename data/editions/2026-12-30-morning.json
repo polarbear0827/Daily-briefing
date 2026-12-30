@@ -1,0 +1,3066 @@
+{
+  "articles": [
+    {
+      "body_provenance": {
+        "adapter": "cna-paragraph-v1",
+        "body_sha256": "911839b63f8d282942492fa18ca84800de4a7453d9276fdd96c0800be5a5a5aa",
+        "canonical_url": "https://www.cna.com.tw/news/ait/202612300006.aspx",
+        "completeness": "excerpt",
+        "extracted_chars": 947,
+        "extraction_completeness": "excerpt",
+        "observed_at": "2026-12-29T23:01:40.611775+00:00",
+        "page_published_at": "2026-12-30T02:04+08:00",
+        "page_title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+        "raw_sha256": "ede6d11d8ec798d1a4408c94cb48954cd37048024eacaac7dfd039765bdf3190",
+        "rss_origin_sha256": "4beae593d6583ec96445b9c4ac314069491109d3e0411c0d7f7eea8e9bf41114",
+        "source_url": "https://www.cna.com.tw/news/ait/202612300006.aspx",
+        "supplied_chars": 947,
+        "supplied_sha256": "911839b63f8d282942492fa18ca84800de4a7453d9276fdd96c0800be5a5a5aa"
+      },
+      "candidate_ids": [
+        "f237cd7628d274d37a29229e",
+        "d479941aad1fc23a54e554fe",
+        "b8b7f260ae0b7f3710574a53"
+      ],
+      "category": "security",
+      "claims": [
+        {
+          "evidence_id": "f237cd7628d274d37a29229e",
+          "quote": "phabet旗下的Google在部落格文章中指出，這名惡意行為者利用一項「涉及員工登入憑證」的漏洞，入侵託管Gemini模型的雲端測試環境，並於24日與25日取得程式碼。Google未詳細說明程式碼遭竊的範圍，也未立即回應針對這起入侵事件的"
+        },
+        {
+          "evidence_id": "b8b7f260ae0b7f3710574a53",
+          "quote": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,\""
+        }
+      ],
+      "editorial_analysis_zh": "判斷這起事件的影響，關鍵在於釐清遭竊資產，而非僅以「模型程式碼」概括。現有資訊尚不足以將事件認定為模型權重外洩。",
+      "evidence_field": "article_body",
+      "evidence_kind": "publisher-excerpt",
+      "id": "event-01",
+      "photo": null,
+      "published_at": "2026-12-30T02:04:24+08:00",
+      "source_access_note_zh": "本則依中央社、The Decoder與Engadget已取得的報導節錄整合，並非各篇全文；未直接取得Google公告。未遭竄改、資料未遭存取及營運正常等說法均為報導所載Google調查說明，未經獨立驗證。",
+      "source_id": "user-058",
+      "source_name": "中央社科技",
+      "source_title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+      "source_url": "https://www.cna.com.tw/news/ait/202612300006.aspx",
+      "summary_zh": "Google於12月29日揭露，一名攻擊者利用涉及員工登入憑證的漏洞，入侵雲端測試環境，並在2026年12月24日及25日取得Gemini 4 Hydrogen與Gemini 4 Carbon兩款模型的程式碼副本。公司表示，安全團隊已封鎖攻擊者的存取權限，正與執法機關合作調查並追查身分。\n\n目前尚不清楚遭竊程式碼的完整範圍，也無法確認是否包含模型權重。資安公司SentinelOne研究員葛瑞羅-薩德指出，若遭竊內容是讓模型運作的推論軟體或周邊系統，與模型權重外洩的嚴重程度不同；後者濃縮了昂貴的訓練資料與運算成果，可能讓攻擊者複製部分產品或服務。\n\nGoogle表示，目前未發現模型遭竄改、內部人員涉入，或客戶、使用者及訓練資料遭未授權存取的跡象；也未發現攻擊者接觸其他模型，包括尚未發布的模型。公司稱產品與營運維持正常。這些仍是Google對調查進度的說明，不能解讀為外洩範圍已完全釐清。\n\nGoogle另表示，近期已見到多起試圖存取、蒸餾模型或竊取模型程式碼的行動，涉及自家與其他人工智慧實驗室。公司主張業界應共同防禦，並表示將持續分享威脅情報、與合作夥伴協調及強化防護。",
+      "supporting_sources": [
+        {
+          "body_provenance": {
+            "adapter": "decoder-wrapper-v1",
+            "body_sha256": "bace43920d2aef1fedae01777bd6f3679264b86e7dd8fd60b2ea133e8ea59d19",
+            "canonical_url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+            "completeness": "excerpt",
+            "extracted_chars": 1433,
+            "extraction_completeness": "excerpt",
+            "observed_at": "2026-12-29T23:01:14.917457+00:00",
+            "page_published_at": "2026-12-29T17:35:23+00:00",
+            "page_title": "Hacker steals code from two of Google's Gemini AI models",
+            "raw_sha256": "9c50dafec0924afa69c58add2644f55884a01b19956df518f726ff3bd517d618",
+            "rss_origin_sha256": "f7eaac3fd68038e6e8fe7ff9025e5053224fae35055d0cb457ad0c86e2bfc6f2",
+            "source_url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+            "supplied_chars": 1433,
+            "supplied_sha256": "bace43920d2aef1fedae01777bd6f3679264b86e7dd8fd60b2ea133e8ea59d19"
+          },
+          "evidence_field": "article_body",
+          "evidence_kind": "publisher-excerpt",
+          "id": "d479941aad1fc23a54e554fe",
+          "published_at": "2026-12-29T17:35:23+00:00",
+          "source_name": "The Decoder",
+          "source_title": "Hacker steals code from two of Google's Gemini AI models",
+          "source_url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
+        },
+        {
+          "body_provenance": {
+            "adapter": "engadget-columns-v1",
+            "body_sha256": "98e55ceb31ede8c3bfcac9eafde50e63630c80849e4ead0a13830af49997a79f",
+            "canonical_url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+            "completeness": "excerpt",
+            "extracted_chars": 1749,
+            "extraction_completeness": "excerpt",
+            "observed_at": "2026-12-29T23:01:44.250687+00:00",
+            "page_published_at": "2026-12-29T16:10:24+00:00",
+            "page_title": "Google says a hacker stole code from two of its Gemini AI models",
+            "raw_sha256": "a60ea47cb5dd96272a8580ef97c0ba5d8e9687706a94be8a00b3a70c8f765646",
+            "rss_origin_sha256": "86281d008c3802984b6e94360815982d096d6572f1047c5e52bc2259f649c248",
+            "source_url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+            "supplied_chars": 1749,
+            "supplied_sha256": "98e55ceb31ede8c3bfcac9eafde50e63630c80849e4ead0a13830af49997a79f"
+          },
+          "evidence_field": "article_body",
+          "evidence_kind": "publisher-excerpt",
+          "id": "b8b7f260ae0b7f3710574a53",
+          "published_at": "2026-12-29T16:10:24+00:00",
+          "source_name": "Engadget",
+          "source_title": "Google says a hacker stole code from two of its Gemini AI models",
+          "source_url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
+        }
+      ],
+      "title_zh": "Google揭露兩款Gemini模型程式碼遭竊，是否涉及模型權重仍不明"
+    },
+    {
+      "body_provenance": {
+        "adapter": "engadget-columns-v1",
+        "body_sha256": "2555817b337abce6fb79ef238e37efbee8955141986a167c3c026114b5a0eed0",
+        "canonical_url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+        "completeness": "excerpt",
+        "extracted_chars": 3606,
+        "extraction_completeness": "excerpt",
+        "observed_at": "2026-12-29T23:01:41.248012+00:00",
+        "page_published_at": "2026-12-29T16:40:41+00:00",
+        "page_title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+        "raw_sha256": "6939e94dc9e31762cdfe408b92f9f6b4da7e8168746da6d4eefd42b69585419d",
+        "rss_origin_sha256": "4b44c3034f596abcc8edfc7f93244cdec7cf1ce28a0675c84d246e34550b13db",
+        "source_url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+        "supplied_chars": 3606,
+        "supplied_sha256": "2555817b337abce6fb79ef238e37efbee8955141986a167c3c026114b5a0eed0"
+      },
+      "candidate_ids": [
+        "23524e4483f1e463d9d32df5",
+        "4a1edeff793ec7cb0b28c296"
+      ],
+      "category": "security",
+      "claims": [
+        {
+          "evidence_id": "23524e4483f1e463d9d32df5",
+          "quote": "s by the X handle Wild Variable found the module could gather 136 fields of information, including unique machine identi"
+        },
+        {
+          "evidence_id": "4a1edeff793ec7cb0b28c296",
+          "quote": " for everyone and is deleting the data it collected. The company is rolling out an update to remove the inactive code fr"
+        }
+      ],
+      "editorial_analysis_zh": "防止帳號濫用的目的，與蒐集範圍是否必要、告知是否充分，是不同問題。後續應分別檢視測試停用、用戶端程式碼移除及資料刪除，不能將三者視為同一項處置。",
+      "evidence_field": "article_body",
+      "evidence_kind": "publisher-excerpt",
+      "id": "event-02",
+      "photo": null,
+      "published_at": "2026-12-29T16:40:41+00:00",
+      "source_access_note_zh": "本則依Engadget與The Decoder已取得的報導節錄整合，未直接取得開發者測試資料或Anthropic支援文件。測試範圍、實際蒐集內容、停用及刪除進度均為報導所載公司說法；未獨立確認資料刪除情形。",
+      "source_id": "agent-added-engadget",
+      "source_name": "Engadget",
+      "source_title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+      "source_url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "summary_zh": "Anthropic因Claude應用程式的裝置指紋蒐集爭議道歉，並表示已停用名為Umber Finch的測試，正刪除相關資料。公司承認，程式碼能存取的資訊超出測試所需，將透過更新移除桌面版及手機版的相關程式碼。\n\n爭議源於一名使用Wild Variable名義的開發者，在Windows桌面版的離線測試中，發現該模組具備蒐集136項資訊欄位的能力，包括機器識別資訊及Windows授權狀態，也能計算Claude內的鍵盤與滑鼠活動；其測試未發現模組擷取按鍵內容或游標座標。這些發現涉及程式能力，並不等於所有欄位都已實際蒐集或傳送。\n\nAnthropic表示，桌面版測試於2026年12月15日至27日進行，涵蓋不到一成使用Free、Pro、Max及Ultra方案的帳號，未納入Team及Enterprise使用者。公司稱，測試是為了辨識大量建立帳號及轉售存取權限的濫用行為，沒有讀取對話、文件或使用者輸入內容。\n\n依公司說明，實際蒐集項目因裝置而異，包括機器識別碼、硬體序號、硬體規格，以及作業系統、網路與地區設定。Anthropic也確認，iOS及Android應用程式曾進行類似檢查，並稱已停用、正刪除相關資料。\n\nClaude Code團隊成員Addy Osmani為溝通不足致歉，表示使用者不應依賴額外工具或腳本才能了解資料用途。公司提醒，停用測試不代表程式碼已從裝置移除，使用者仍須更新應用程式；另依其說明，部分資料可能因法律義務而須保留。",
+      "supporting_sources": [
+        {
+          "body_provenance": {
+            "adapter": "decoder-wrapper-v1",
+            "body_sha256": "c56367de0f2ea472808724ed2143f6180956f56f83b3a56581819afb12c8c424",
+            "canonical_url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+            "completeness": "excerpt",
+            "extracted_chars": 5113,
+            "extraction_completeness": "excerpt",
+            "observed_at": "2026-12-29T23:01:21.448658+00:00",
+            "page_published_at": "2026-12-29T14:02:07+00:00",
+            "page_title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+            "raw_sha256": "69a587e5a6623899e1fb162e95cf25ea40039dd48a0045e36f25455ee2f90101",
+            "rss_origin_sha256": "99ef1fbc7a18cc381298ce42c2e54f2ea1bf82d95d0711c043319da0015c4cd2",
+            "source_url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+            "supplied_chars": 5113,
+            "supplied_sha256": "c56367de0f2ea472808724ed2143f6180956f56f83b3a56581819afb12c8c424"
+          },
+          "evidence_field": "article_body",
+          "evidence_kind": "publisher-excerpt",
+          "id": "4a1edeff793ec7cb0b28c296",
+          "published_at": "2026-12-29T14:02:07+00:00",
+          "source_name": "The Decoder",
+          "source_title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+          "source_url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+        }
+      ],
+      "title_zh": "Claude裝置指紋測試引爭議，Anthropic道歉並稱正刪除資料"
+    },
+    {
+      "body_provenance": {
+        "adapter": "cna-paragraph-v1",
+        "body_sha256": "d9d32499f8563a4f24209908e65380982b891e8f8a827a464e1922048508a584",
+        "canonical_url": "https://www.cna.com.tw/news/aopl/202612300007.aspx",
+        "completeness": "excerpt",
+        "extracted_chars": 524,
+        "extraction_completeness": "excerpt",
+        "observed_at": "2026-12-29T23:01:30.054411+00:00",
+        "page_published_at": "2026-12-30T03:08+08:00",
+        "page_title": "民主黨擬加強AI審查　馬斯克等科技大咖明年2/9赴眾院作證",
+        "raw_sha256": "e2f8c202e515042a17533ea33e2312d5cc92e42cabea15e5c7dbd34cfa116bb1",
+        "rss_origin_sha256": "2aa41b56b9ddc0572e3fc4ab22eca284c3e01ff0f35afd3faedb8dd856d30515",
+        "source_url": "https://www.cna.com.tw/news/aopl/202612300007.aspx",
+        "supplied_chars": 524,
+        "supplied_sha256": "d9d32499f8563a4f24209908e65380982b891e8f8a827a464e1922048508a584"
+      },
+      "candidate_ids": [
+        "ab7af7ca90003d70a338158b",
+        "41bc1f5d69fdbe00301eb818"
+      ],
+      "category": "vc-business",
+      "claims": [
+        {
+          "evidence_id": "41bc1f5d69fdbe00301eb818",
+          "quote": "The CEOs of five leading AI companies will testify in Congress about AI safety on February 9. Representative Frank Pallo"
+        },
+        {
+          "evidence_id": "ab7af7ca90003d70a338158b",
+          "quote": "建立規則，我們已準備好制定一套強大且具執行力的安全護欄。」（編譯：洪啓原）1151230"
+        }
+      ],
+      "editorial_analysis_zh": "這場聽證會可用來觀察國會如何把監管主張轉為具體要求，但安排企業作證與通過法案仍是不同階段，不宜將聽證規劃視為新規範已經定案。",
+      "evidence_field": "article_body",
+      "evidence_kind": "publisher-excerpt",
+      "id": "event-03",
+      "photo": null,
+      "published_at": "2026-12-30T03:08:27+08:00",
+      "source_access_note_zh": "本則依中央社與Engadget已取得的報導節錄整合，未直接取得委員會公告、正式議程或企業出席確認。Engadget對可能質詢方向及法案支持問題的描述屬預測，未當作已確定議程。",
+      "source_id": "user-055",
+      "source_name": "中央社國際",
+      "source_title": "民主黨擬加強AI審查　馬斯克等科技大咖明年2/9赴眾院作證",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612300007.aspx",
+      "summary_zh": "美國眾議院能源和商務委員會規劃於2027年2月9日舉行人工智慧安全聽證會，馬斯克、OpenAI執行長阿特曼、Anthropic執行長阿莫戴、Google執行長皮查伊及Meta執行長祖克柏預計出席作證。這將是新一屆國會初期的重要聽證會之一。\n\n即將出任委員會主席的民主黨籍眾議員帕隆公布這項安排，表示國會有責任為人工智慧建立規則，並準備制定強而有力、具執行力的安全護欄。他也表示，希望科技公司能在制定規範的過程中扮演建設性角色。\n\n這場聽證會的背景，是民主黨在2026年11月期中選舉後取得參眾兩院多數席次。該黨在選舉期間主張收緊人工智慧監管，接下來如何透過委員會審查推進規範，將是觀察重點。\n\n目前可確認的進展是聽證規劃與預計出席名單，不能據此認定企業已承諾支持特定法案。中央社報導指出，獲安排出席的執行長當時尚未回覆置評請求；實際證詞與企業對監管要求的立場，仍待後續確認。",
+      "supporting_sources": [
+        {
+          "body_provenance": {
+            "adapter": "engadget-columns-v1",
+            "body_sha256": "3d8084382bc64d0fef8efcf916b52b2071417ab40873a73002275cae82c3f0ea",
+            "canonical_url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+            "completeness": "excerpt",
+            "extracted_chars": 1346,
+            "extraction_completeness": "excerpt",
+            "observed_at": "2026-12-29T23:01:29.504884+00:00",
+            "page_published_at": "2026-12-29T18:23:59+00:00",
+            "page_title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+            "raw_sha256": "5f490caf818b2f37a1abeb6fa06316692a45ffce281a2bb7ec34596c3b3033d7",
+            "rss_origin_sha256": "ae0cd19bf9a16fdf37711ac7c86f5d9211dd326b4f13ef757f0fad1df9f3078b",
+            "source_url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+            "supplied_chars": 1346,
+            "supplied_sha256": "3d8084382bc64d0fef8efcf916b52b2071417ab40873a73002275cae82c3f0ea"
+          },
+          "evidence_field": "article_body",
+          "evidence_kind": "publisher-excerpt",
+          "id": "41bc1f5d69fdbe00301eb818",
+          "published_at": "2026-12-29T18:23:59+00:00",
+          "source_name": "Engadget",
+          "source_title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+          "source_url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/"
+        }
+      ],
+      "title_zh": "美眾院規劃2027年2月9日人工智慧安全聽證，五位科技公司執行長預計出席"
+    },
+    {
+      "body_provenance": {
+        "adapter": "techcrunch-entry-v1",
+        "body_sha256": "db9aa7bdedc309e3a57c4efbcecd2c6cf59deefa3d26c34ff888a972ad4420c3",
+        "canonical_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "completeness": "full",
+        "extracted_chars": 4564,
+        "extraction_completeness": "full",
+        "observed_at": "2026-12-29T23:01:00.816109+00:00",
+        "page_published_at": "2026-12-29T20:15:00+00:00",
+        "page_title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "raw_sha256": "c6c5f50387de741cc5807604cc741bc8e0d0edd5dd9ab04a2265b2599a1b57ce",
+        "rss_origin_sha256": "7904da250f9c339b569f4442cd36da2a1e40d4d34b0d0530603c7c674c59c021",
+        "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "supplied_chars": 4564,
+        "supplied_sha256": "db9aa7bdedc309e3a57c4efbcecd2c6cf59deefa3d26c34ff888a972ad4420c3"
+      },
+      "candidate_ids": [
+        "aedbdae572fdea415c625892"
+      ],
+      "category": "robotics",
+      "claims": [
+        {
+          "evidence_id": "aedbdae572fdea415c625892",
+          "quote": "company’s humanoid robotics business to generate more profit than its automotive business within three to four years.\n\nI"
+        },
+        {
+          "evidence_id": "aedbdae572fdea415c625892",
+          "quote": " plans to begin mass production of its IRON humanoid robot in January 2027.\n\nXPeng’s push into robotics isn’t a recent p"
+        }
+      ],
+      "editorial_analysis_zh": "量產、交付與獲利是不同階段。評估這項布局時，應分開看待汽車技術共用的公司主張，以及機器人在商業場域的自主能力與交付進度。",
+      "evidence_field": "article_body",
+      "evidence_kind": "publisher-article",
+      "id": "event-04",
+      "photo": null,
+      "published_at": "2026-12-29T20:15:00+00:00",
+      "source_access_note_zh": "已取得TechCrunch訪談報導全文。量產時程、技術共用比例、產品能力目標與獲利展望均來自公司說法，所提供資料未包含獨立驗證。",
+      "source_id": "user-068",
+      "source_name": "TechCrunch",
+      "source_title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "summary_zh": "XPeng計畫於2027年1月開始量產IRON人形機器人，先鎖定企業客戶，再拓展消費市場。創辦人兼執行長何小鵬接受TechCrunch訪問時表示，預期機器人業務可在三至四年內創造高於汽車業務的獲利；這是公司的發展展望，並非已達成的營運成果。\n\n何小鵬表示，XPeng自2018年投入機器人領域，過去三至四年同步發展自動駕駛技術與車輛、機器人共用的實體人工智慧架構。他宣稱，約75%的汽車技術可用於人形機器人，包括導航、避障與人工智慧運算；兩者也共用視覺語言動作系統及運算基礎設施，但訓練所需資料不同。\n\nIRON的設計目標，是不依賴遠端操控或預先編寫指令執行日常任務，並以較柔軟、接近人體的機身服務商業場域。不過，何小鵬坦言，即使開始製造，軟體、動作控制與訓練資料仍須持續改善，機器人也不能直接套用汽車量產後的交付節奏。\n\n商業部署方面，XPeng正與潛在客戶洽談，應用情境包括迎賓、協助購物，以及在服飾店、藥局和博物館提供資訊。公司也在處理不同市場的法規與認證要求，並以2027年第一季支援30至40種語言、可離線進行多語互動為目標。",
+      "supporting_sources": [],
+      "title_zh": "XPeng規劃2027年1月量產IRON，執行長預期機器人獲利可超越汽車"
+    },
+    {
+      "body_provenance": {
+        "adapter": "cna-paragraph-v1",
+        "body_sha256": "984891821c6e0a1bb589bdfdc3b3b3114ae4fefdda6814db1fd8701ad176d265",
+        "canonical_url": "https://www.cna.com.tw/news/aopl/202612290326.aspx",
+        "completeness": "excerpt",
+        "extracted_chars": 712,
+        "extraction_completeness": "excerpt",
+        "observed_at": "2026-12-29T23:01:57.305888+00:00",
+        "page_published_at": "2026-12-29T21:45+08:00",
+        "page_title": "特斯拉車門把手設計恐使人受困　美擴大調查370萬輛車",
+        "raw_sha256": "3b852ff46b28a23187517498fb6547ec48858938f0700342a59f489afcb958cb",
+        "rss_origin_sha256": "b5e125b4db59b2a80355812dd77231b2823653565bca0b2539b86cd0fdebe49f",
+        "source_url": "https://www.cna.com.tw/news/aopl/202612290326.aspx",
+        "supplied_chars": 712,
+        "supplied_sha256": "984891821c6e0a1bb589bdfdc3b3b3114ae4fefdda6814db1fd8701ad176d265"
+      },
+      "candidate_ids": [
+        "b210d07a96eb050b8eac7ba5"
+      ],
+      "category": "security",
+      "claims": [
+        {
+          "evidence_id": "b210d07a96eb050b8eac7ba5",
+          "quote": "（中央社舊金山28日綜合外電報導）隨著全球監管機關日益嚴格審視隱藏式電子車門把手設計，因為這類設計可能導致車內人員受困，美國汽車安全監管機構已將特斯拉車門把手調查範圍擴大至370萬輛車，增加特斯拉召回車輛的可能性。\n\n路透社報導，美國國家公"
+        },
+        {
+          "evidence_id": "b210d07a96eb050b8eac7ba5",
+          "quote": "路交通安全管理局（NHTSA）瑕疵調查辦公室（Office of Defects Investigation）今天宣布，去年9月針對17萬4000輛特斯拉（Tesla）Model Y車款啟動的「初步評估」，將升級為更深入的「工程分析」調查。"
+        }
+      ],
+      "editorial_analysis_zh": "這起調查凸顯電子化車門設計與緊急逃生、外部開門能力之間的安全課題；但仍須區分調查升級、缺陷認定與召回決定。",
+      "evidence_field": "article_body",
+      "evidence_kind": "publisher-excerpt",
+      "id": "event-05",
+      "photo": null,
+      "published_at": "2026-12-29T21:45:16+08:00",
+      "source_access_note_zh": "已取得中央社報導節錄，非完整報導；未取得美國監管機關原始調查文件。中國改善措施為報導所載特斯拉說法，所提供資料未包含措施成效的獨立驗證。",
+      "source_id": "user-057",
+      "source_name": "中央社財經",
+      "source_title": "特斯拉車門把手設計恐使人受困　美擴大調查370萬輛車",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612290326.aspx",
+      "summary_zh": "美國國家公路交通安全管理局將特斯拉電子車門把手調查升級為「工程分析」，範圍擴大至370萬輛車，進一步釐清潛在安全缺陷的影響範圍與嚴重程度。調查焦點是這類設計在緊急情況下可能難以開啟，導致車內人員受困；此次進展並不等於已認定缺陷或宣布美國召回。\n\n這項調查原先於2025年9月針對17萬4000輛Model Y啟動初步評估，如今擴及Model S、Model X、Model 3、Model Y及Cybertruck。依監管機關說明，納入範圍的車輛配備電子車門把手，但沒有可從車外以機械方式解鎖開門的裝置。\n\n相關安全疑慮也已在中國引發處置。中國於2026年8月針對此類車門把手召回約430萬輛汽車，涵蓋特斯拉及另外八家車廠，其中特斯拉車款約298萬輛；中國另計畫自2027年起禁止使用嵌入式車門把手。\n\n特斯拉先前表示，在中國將加裝警示標籤，協助乘客找到緊急機械式車門開啟裝置，並透過空中下載軟體更新，讓車輛碰撞後自動降下車窗。這些是公司針對中國問題提出的處理方式，不能視為美國此次工程分析已確定的改善方案。",
+      "supporting_sources": [],
+      "title_zh": "特斯拉電子車門把手調查升級，美國擴大檢視370萬輛車"
+    },
+    {
+      "body_provenance": {
+        "adapter": "engadget-columns-v1",
+        "body_sha256": "cf3b18a4f0d429d694ea19ba7a32bb3678a8f21eee8d12a8354c64d0db9f4e0c",
+        "canonical_url": "https://www.engadget.com/2358915/lg-just-unveiled-several/",
+        "completeness": "excerpt",
+        "extracted_chars": 1947,
+        "extraction_completeness": "excerpt",
+        "observed_at": "2026-12-29T23:01:42.165877+00:00",
+        "page_published_at": "2026-12-29T16:21:06+00:00",
+        "page_title": "New LG Gram Pro laptops just dropped ahead of CES 2027",
+        "raw_sha256": "aa0bcf88ab97c6f447796314717b0538bce07b8167c144d86564c0c7e47af886",
+        "rss_origin_sha256": "2d6478ca5ff723584d438d62c6df1e5ef25b5fc9a18fa9efd9949aeceb2362eb",
+        "source_url": "https://www.engadget.com/2358915/lg-just-unveiled-several/",
+        "supplied_chars": 1947,
+        "supplied_sha256": "cf3b18a4f0d429d694ea19ba7a32bb3678a8f21eee8d12a8354c64d0db9f4e0c"
+      },
+      "candidate_ids": [
+        "38405dc87050a28ec2402203"
+      ],
+      "category": "tech-product",
+      "claims": [
+        {
+          "evidence_id": "38405dc87050a28ec2402203",
+          "quote": "el is a 17-inch laptop with bells and whistles to spare. It features the powerful NVIDIA GeForce RTX 5060 GPU and a WQXG"
+        },
+        {
+          "evidence_id": "38405dc87050a28ec2402203",
+          "quote": " the company's Claw AI agent that ensures everyday tasks are handled on the device first before being sent out to the cl"
+        }
+      ],
+      "editorial_analysis_zh": "新系列同時強調硬體選擇與裝置端人工智慧，但「裝置優先處理」不等於全功能離線。選購時仍須分別確認各機型配置、功能連線需求與實際供貨資訊。",
+      "evidence_field": "article_body",
+      "evidence_kind": "publisher-excerpt",
+      "id": "event-06",
+      "photo": null,
+      "published_at": "2026-12-29T16:21:06+00:00",
+      "source_access_note_zh": "已取得Engadget報導節錄，非完整報導。硬體數值為公布規格，人工智慧處理方式、離線功能與隱私定位為公司介紹，未取得獨立實測資料。",
+      "source_id": "agent-added-engadget",
+      "source_name": "Engadget",
+      "source_title": "New LG Gram Pro laptops just dropped ahead of CES 2027",
+      "source_url": "https://www.engadget.com/2358915/lg-just-unveiled-several/",
+      "summary_zh": "LG在CES 2027前公布多款Gram Pro筆電，涵蓋14吋、16吋與17吋機型，並將於展會展示。新系列除了提供不同顯示器與處理器配置，也搭載裝置端人工智慧工具；售價與供貨時間尚未公布。\n\n依公布規格，17吋旗艦機搭載NVIDIA GeForce RTX 5060顯示晶片與WQXGA+防眩光觸控螢幕，支援可變更新率，涵蓋99%的DCI-P3色域。機身採用鋁鎂混合的Aerominum合金，配置雙風扇，重量約三磅。另一款17吋機型則搭載Intel Core Ultra處理器與IPS觸控螢幕，同樣支援可變更新率。\n\nGram Pro 16採OLED螢幕，規格標示峰值亮度最高500尼特、涵蓋100%的DCI-P3色域，並支援可變更新率，處理器可選Intel或AMD。較小的Gram Pro 14也採OLED螢幕與Aerominum機身，重量約兩磅。\n\n人工智慧功能方面，LG表示，Claw AI代理會優先在裝置上處理日常工作，再送往雲端，目的是減少對詞元的依賴並支援隱私保護。部分功能如Note會議工具，可完全在裝置上離線運作；這不代表所有人工智慧功能都能脫離網路使用。新系列提供黑、白、銀與古銅四種配色，公司表示供貨情況將依機型而異。",
+      "supporting_sources": [],
+      "title_zh": "LG於CES 2027前公布Gram Pro新機，涵蓋14至17吋與裝置端AI工具"
+    },
+    {
+      "body_provenance": {
+        "adapter": "engadget-columns-v1",
+        "body_sha256": "6d713de0c8df3b9d6832c24242692353181a71b3288cb4f4d328f29863014906",
+        "canonical_url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
+        "completeness": "excerpt",
+        "extracted_chars": 1703,
+        "extraction_completeness": "excerpt",
+        "observed_at": "2026-12-29T23:01:36.906626+00:00",
+        "page_published_at": "2026-12-29T17:28:22+00:00",
+        "page_title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
+        "raw_sha256": "38814c985f0f0660dbdb7fef82bc43a7a867220c721e65e02f7cff7f1694d612",
+        "rss_origin_sha256": "c9017867e723e244549c80cbcbc260b2d1b12ea7e99f8596f105f359bc1e75e5",
+        "source_url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
+        "supplied_chars": 1703,
+        "supplied_sha256": "6d713de0c8df3b9d6832c24242692353181a71b3288cb4f4d328f29863014906"
+      },
+      "candidate_ids": [
+        "0403fbfa8be5824c979a8e97"
+      ],
+      "category": "tech-product",
+      "claims": [
+        {
+          "evidence_id": "0403fbfa8be5824c979a8e97",
+          "quote": "Samsung just rolled out a suite of hearing aid features to Galaxy Buds 3 Pro and Buds 4 Pro users in the US. The news fo"
+        },
+        {
+          "evidence_id": "0403fbfa8be5824c979a8e97",
+          "quote": "ey get above 80 decibels. Samsung says this tool can reduce perceived noise levels by up to 20 decibels.\n\nAll of this st"
+        }
+      ],
+      "evidence_field": "article_body",
+      "evidence_kind": "publisher-excerpt",
+      "id": "event-07",
+      "photo": null,
+      "published_at": "2026-12-29T17:28:22+00:00",
+      "source_access_note_zh": "已取得Engadget報導節錄，非全文；未另取得FDA核准文件或獨立測試資料。測試準確度與降噪幅度均為報導所載的Samsung主張。",
+      "source_id": "agent-added-engadget",
+      "source_name": "Engadget",
+      "source_title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
+      "source_url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
+      "summary_zh": "Samsung已在美國為Galaxy Buds 3 Pro與Buds 4 Pro推出聽力功能更新，整合助聽、聽力測試及高噪音環境下的聽力保護。這組功能先前已獲FDA核准，其中助聽功能的適用對象為自覺有輕度至中度聽力損失者。\n\n助聽軟體會依聽力測試結果提供個人化聲音放大，使用者也能進一步調整設定。測試將成人的聽力狀況分成七個等級，範圍從正常到重度至極重度聽力損失。Samsung表示，搭配相容耳機與手機，測試約需五分鐘；其宣稱結果準確度可與專業聽力評估相比，但這是公司對功能的描述，不能視為獨立醫療驗證。\n\n聽力保護功能則會量測環境噪音，在音量超過80分貝時自動降低聲音。Samsung宣稱，這項工具最多可將感受到的噪音降低20分貝。美國持有相容硬體的使用者目前可直接從Galaxy Buds設定選單啟用相關功能，不必另下載應用程式；測試結果可在Samsung Health查看。",
+      "supporting_sources": [],
+      "title_zh": "Samsung在美為兩款Galaxy Buds推出助聽、聽力測試與保護功能"
+    },
+    {
+      "body_provenance": {
+        "adapter": "decoder-wrapper-v1",
+        "body_sha256": "c7e78e13307ffdadcf71dfaf32b7afb861463617f7258e6a71d382a90d37ab1a",
+        "canonical_url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+        "completeness": "excerpt",
+        "extracted_chars": 1551,
+        "extraction_completeness": "excerpt",
+        "observed_at": "2026-12-29T23:01:28.897299+00:00",
+        "page_published_at": "2026-12-29T11:00:10+00:00",
+        "page_title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+        "raw_sha256": "cae02f7254a18729b7f2a465be668e0877a152d623c628a9c1350f6b241fc271",
+        "rss_origin_sha256": "c65a35b5677dc270ce856d4e7c83d173c13ffeeef7bd1dc4ba31cd5cc4ff6a79",
+        "source_url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+        "supplied_chars": 1551,
+        "supplied_sha256": "c7e78e13307ffdadcf71dfaf32b7afb861463617f7258e6a71d382a90d37ab1a"
+      },
+      "candidate_ids": [
+        "57147ff016be62ce83b70bf4"
+      ],
+      "category": "vc-business",
+      "claims": [
+        {
+          "evidence_id": "57147ff016be62ce83b70bf4",
+          "quote": "n told employees that revenue would now take priority over user numbers. \"Our most important business metric will be top"
+        },
+        {
+          "evidence_id": "57147ff016be62ce83b70bf4",
+          "quote": "nd its own chips to drive revenue growth in 2027, people familiar with the plans told the FT. The company also plans to "
+        }
+      ],
+      "editorial_analysis_zh": "這項策略調整的觀察重點，是OpenAI能否把運算效率改善轉化為營收，而不只是擴大使用人數；上市規劃與各項商業布局的實際成效仍待後續資料確認。",
+      "evidence_field": "article_body",
+      "evidence_kind": "publisher-excerpt",
+      "id": "event-08",
+      "photo": null,
+      "published_at": "2026-12-29T11:00:10+00:00",
+      "source_access_note_zh": "已取得The Decoder報導節錄，非全文。內部備忘錄、上市時程、商業規劃與投資人看法，均來自該報導所述的Financial Times文件及消息來源；未直接取得原始備忘錄或Financial Times全文。",
+      "source_id": "user-072",
+      "source_name": "The Decoder",
+      "source_title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+      "source_url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "summary_zh": "OpenAI據報正將營運重心由用戶數轉向營收，並要求員工更有效率地使用運算資源，把更多算力投入能產生收入的用途。The Decoder報導，公司仍規劃於2027年上半年上市；這項時程來自知情人士說法，尚屬計畫。\n\n報導所述內部備忘錄顯示，OpenAI總裁Greg Brockman在12月告知員工，營收將優先於用戶數，成為最重要的商業指標。他將運算效率與營收能力連結：使用算力越有效率，就能把更多資源分配給創造收入的工作。備忘錄也提到，成為上市公司後，公司的營運指標將受到更多檢視。\n\n依知情人士所述規劃，OpenAI希望透過專用模型、廣告及自研晶片帶動2027年營收成長，也計畫擴大經由Microsoft、Amazon與Google等雲端合作夥伴銷售。這些布局涵蓋產品、運算資源與銷售通路，但目前呈現的是成長策略，並非已實現的營收成果。報導另提到，部分投資人對上市案抱持疑慮，並在多名高階主管離職後質疑公司的經營焦點與領導。",
+      "supporting_sources": [],
+      "title_zh": "OpenAI據報調整上市前營運重心，營收與運算效率優先於用戶數"
+    },
+    {
+      "body_provenance": {
+        "adapter": "techcrunch-entry-v1",
+        "body_sha256": "779749823a23db45cd6ecacd4b0ef2f634c15e7ee61041cef1eeb79daa6d1189",
+        "canonical_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "completeness": "full",
+        "extracted_chars": 9556,
+        "extraction_completeness": "full",
+        "observed_at": "2026-12-29T23:01:31.496733+00:00",
+        "page_published_at": "2026-12-29T15:45:00+00:00",
+        "page_title": "AI will get cheaper to use, and pricier to build, in 2027",
+        "raw_sha256": "fd9a0964df4f9cf85cbf09815ff50edc8a1ddda799ed6fae2a7c4c88f394b1cd",
+        "rss_origin_sha256": "4b634cc046a6e66e94fef34c4ca6507b4fead37030cf3a93131e2a6bf49d93e5",
+        "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "supplied_chars": 9556,
+        "supplied_sha256": "779749823a23db45cd6ecacd4b0ef2f634c15e7ee61041cef1eeb79daa6d1189"
+      },
+      "candidate_ids": [
+        "9029bbdd3760f7fef05a30e1"
+      ],
+      "category": "vc-business",
+      "claims": [
+        {
+          "evidence_id": "9029bbdd3760f7fef05a30e1",
+          "quote": "onsumption has surged 89%, but overall token spending has remained flat, due in large part to the very affordability and"
+        },
+        {
+          "evidence_id": "9029bbdd3760f7fef05a30e1",
+          "quote": "ision-makers reported productivity gains and 42% reported cost reductions, with only 21% reporting revenue growth.\n\nBusi"
+        }
+      ],
+      "evidence_field": "article_body",
+      "evidence_kind": "publisher-article",
+      "id": "event-09",
+      "photo": null,
+      "published_at": "2026-12-29T15:45:00+00:00",
+      "source_access_note_zh": "已取得TechCrunch報導正文。文中統計、企業調查及2027年展望，依報導提供的數據、研究歸屬與受訪者看法撰寫；未另取得原始調查資料，也未獨立驗證模型效能或市場預測。",
+      "source_id": "user-069",
+      "source_name": "TechCrunch AI",
+      "source_title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary_zh": "AI使用量增加，未必帶來等幅營收成長。TechCrunch的產業分析指出，自夏季以來，詞元消耗量增加89%，但整體詞元支出持平，主要原因是價格下降與效率提升。另一方面，GPU價格、供應短缺及融資利率上升，正推高AI基礎建設成本，形成使用端更便宜、供給端投資負擔更重的落差。\n\n企業端的投資報酬也尚未清楚。報導所述JPMorgan分析認為，即使企業已觀察到生產力效益，如何量化回報仍是難題。其引用的HFS與Rackspace於11月發布的調查顯示，58%的受訪高階決策者回報生產力提升，42%回報成本降低，僅21%回報營收成長。這些數據反映的是受訪者回報，不能直接當成所有企業導入AI後的普遍成果。\n\n模型選擇可能因此改變。GPU基礎建設公司Flume Fabric執行長暨共同創辦人Prashanth Vijay預測，企業對較便宜的開放權重模型越熟悉，對封閉式前沿模型的支出就可能降溫。他認為，部分替代模型已足以滿足多數需求；這是業者對市場的判斷，而非報導提供的獨立效能評測。\n\n供應端則不只有GPU成本。報導指出，電力、建設、網路及融資仍是重要支出；即使GPU租金下跌，也可能壓縮仰賴舉債擴建的AI雲端業者利潤。受訪投資人對2027年GPU供需與租金走勢並無一致看法，但多位受訪者預期，債務、利潤率與融資壓力可能促成業者整併。\n\n至於下一階段競爭，Premji Invest的Akshay Kini認為，重點將從更快的單一晶片，轉向整體AI運算系統的效率；Benhamou Global Ventures的Anik Bose則預測，模型業者將更積極走向應用與工作流程。兩者都指向同一道商業考題：當模型能力與詞元價格更具競爭性，業者要如何把使用需求轉為足以支撐投資的收益。",
+      "supporting_sources": [],
+      "title_zh": "AI使用量增、支出未同步成長，產業面臨推論降價與建設成本壓力"
+    },
+    {
+      "body_provenance": {
+        "adapter": "techcrunch-entry-v1",
+        "body_sha256": "f2d00e72ebac11e8ad086d08293e164b7d8ff4a67411a3ff804e50ea3102553b",
+        "canonical_url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+        "completeness": "full",
+        "extracted_chars": 3886,
+        "extraction_completeness": "full",
+        "observed_at": "2026-12-29T23:01:23.912802+00:00",
+        "page_published_at": "2026-12-29T16:17:00+00:00",
+        "page_title": "Why nuclear startups are supersizing their small modular reactors",
+        "raw_sha256": "ebe321c45defef8b567fc6d032dcb2a8fef205dfb8e7c1fc176aa9c922edfd0d",
+        "rss_origin_sha256": "34dfc06de1993a54d56c72ad72e3342c1267916cf6ecc4a8220cd4c0db64f032",
+        "source_url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+        "supplied_chars": 3886,
+        "supplied_sha256": "f2d00e72ebac11e8ad086d08293e164b7d8ff4a67411a3ff804e50ea3102553b"
+      },
+      "candidate_ids": [
+        "69d3ac50a28095ea5e8ee099"
+      ],
+      "category": "vc-business",
+      "claims": [
+        {
+          "evidence_id": "69d3ac50a28095ea5e8ee099",
+          "quote": "maximum generating capacity had increased another 50% to 75 megawatts. “The decision to scale up to 75 megawatts was dri"
+        },
+        {
+          "evidence_id": "69d3ac50a28095ea5e8ee099",
+          "quote": "ven by demand characteristics from large energy users, particularly data centers,” DeWitte said in March 2025.\n\nOther co"
+        }
+      ],
+      "evidence_field": "article_body",
+      "evidence_kind": "publisher-article",
+      "id": "event-10",
+      "photo": null,
+      "published_at": "2026-12-29T16:17:00+00:00",
+      "source_access_note_zh": "已取得TechCrunch報導正文。文中成本效益說明包含業者主張，並非獨立成本驗證；設計與規劃容量不代表已商轉供電。",
+      "source_id": "user-068",
+      "source_name": "TechCrunch",
+      "source_title": "Why nuclear startups are supersizing their small modular reactors",
+      "source_url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "summary_zh": "小型模組化反應爐以工廠製造、量產降本為發展方向，多家核能業者卻持續調高設計容量。資料中心等大型用電戶的需求，以及降低單位發電成本的考量，正推動部分設計走向更大的反應爐與多機組電廠；這些規劃容量並不代表已商轉供電。\n\nOklo的Aurora電廠是明顯案例：2019年公布時，規劃發電容量為1.5百萬瓦；到2024年，業者已規劃15與50百萬瓦兩種版本，2025年提交監管文件時，最大設計容量再增至75百萬瓦。共同創辦人暨執行長Jacob DeWitte表示，擴大至75百萬瓦的決定，來自大型能源用戶、尤其是資料中心的需求特性。\n\n其他業者也調整了規模。Holtec將原本160百萬瓦的設計擴至320百萬瓦；NuScale提高容量25%至77百萬瓦，主要是為了降低每度電成本；X-energy的Xe-100則從50增至80百萬瓦。電廠整體規模又比單一機組更大，例如NuScale規劃的12機組配置，合計容量達924百萬瓦。\n\nHoltec表示，共用基礎設施可減少每百萬瓦所需的混凝土、鋼材、管線等材料；NuScale也表示，開發初期便得出相同結論。不過，TechCrunch指出，量產小型機組、再將機組集中配置的方式，能否比傳統核電廠取得顯著成本優勢，仍不明朗。",
+      "supporting_sources": [],
+      "title_zh": "小型模組化反應爐設計擴大，資料中心需求與成本考量成推力"
+    },
+    {
+      "body_provenance": {
+        "adapter": "engadget-columns-v1",
+        "body_sha256": "40a58deb9d12cc654bf13410984b6210f7ed525684dbe6085c637eee5d0717f3",
+        "canonical_url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+        "completeness": "excerpt",
+        "extracted_chars": 3678,
+        "extraction_completeness": "excerpt",
+        "observed_at": "2026-12-29T23:01:06.701921+00:00",
+        "page_published_at": "2026-12-29T22:49:58+00:00",
+        "page_title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+        "raw_sha256": "2be825c790a501bb60dbe8d51a5bf244669217cbea42d58c1c9c468d9a7ab8dc",
+        "rss_origin_sha256": "792034bddd421ebd797f89227e959772f7d4c50645d34292b6b9dfbab0bbf10b",
+        "source_url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+        "supplied_chars": 3678,
+        "supplied_sha256": "40a58deb9d12cc654bf13410984b6210f7ed525684dbe6085c637eee5d0717f3"
+      },
+      "candidate_ids": [
+        "d8b7e341472cba2953681fb7"
+      ],
+      "category": "vc-business",
+      "claims": [
+        {
+          "evidence_id": "d8b7e341472cba2953681fb7",
+          "quote": "initely going to be better at building businesses than humans.\"\n\nAccording to The New York Times, Wang was speaking duri"
+        },
+        {
+          "evidence_id": "d8b7e341472cba2953681fb7",
+          "quote": "uring which he was \"specifically asked to explore provocative scenarios about the future of AI.\" Wang later took to X wi"
+        }
+      ],
+      "evidence_field": "article_body",
+      "evidence_kind": "publisher-excerpt",
+      "id": "event-11",
+      "photo": null,
+      "published_at": "2026-12-29T22:49:58+00:00",
+      "source_access_note_zh": "取得資料為Engadget報導節錄。外流談話由該報導轉述《紐約時報》的錄音報導；本次未取得錄音、《紐約時報》原文或完整活動逐字稿。",
+      "source_id": "agent-added-engadget",
+      "source_name": "Engadget",
+      "source_title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+      "source_url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+      "summary_zh": "Meta人工智慧主管Alexandr Wang在私人活動中的談話外流後，為使用的貶抑性措辭道歉，並表示相關言論遭斷章取義。依Engadget報導的外流談話，他曾預測人工智慧將比人類更擅長賺錢與創辦企業，也談到人工智慧可能帶來的就業及經濟變化。\n\n這場談話是在夏季一場新創執行長私人聚會中進行。Wang對Meta過往人工智慧研發工作的評價也相當負面，並稱希望大幅削弱參與先前研發工作者的權力。這些內容屬於報導中的私人談話與個人判斷，不能直接視為Meta已採行的人事措施或公司政策。\n\n針對爭議，Meta發言人向Engadget指向Wang的回應：相關發言出自一段45分鐘的討論，他當時被要求探討關於人工智慧未來、具有挑戰性的情境。Wang隨後在X發文，承認私人活動中的用語不當並致歉，同時表示，自己對人工智慧能為世界各地的人帶來的可能性仍非常樂觀。\n\n主辦活動的創投公司代表Lindsay McKinley也表示，將刻意挑戰既有想法的對話呈現為Wang實際的世界觀，令人失望。她並轉述對談者Neil Mehta的說法，指活動目的是鼓勵與會創辦人批判思考人工智慧對工作與社會的潛在影響。",
+      "supporting_sources": [],
+      "title_zh": "Meta人工智慧主管私人談話外流，Wang為用語道歉並稱遭斷章取義"
+    },
+    {
+      "body_provenance": {
+        "adapter": "decoder-wrapper-v1",
+        "body_sha256": "ed50ab40885a13585b7ba064f6be9e2f18ba5b08c5cd8d306879cb8d9edd7444",
+        "canonical_url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+        "completeness": "excerpt",
+        "extracted_chars": 1448,
+        "extraction_completeness": "excerpt",
+        "observed_at": "2026-12-29T23:01:06.147358+00:00",
+        "page_published_at": "2026-12-29T19:06:07+00:00",
+        "page_title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+        "raw_sha256": "72c89aa3e64102ac69c63e13555ae1bd1d78615b02b5f27b234c8d60e1b65686",
+        "rss_origin_sha256": "75da1645c90024fb086f5fd419204917917ffd6d36440fd62282aa9eb725cb0e",
+        "source_url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+        "supplied_chars": 1448,
+        "supplied_sha256": "ed50ab40885a13585b7ba064f6be9e2f18ba5b08c5cd8d306879cb8d9edd7444"
+      },
+      "candidate_ids": [
+        "6315518fff30717e6668e17f"
+      ],
+      "category": "research-papers",
+      "claims": [
+        {
+          "evidence_id": "6315518fff30717e6668e17f",
+          "quote": "An anonymous author has published a proposed AI-assisted proof of part of the Langlands program. The GitHub repository c"
+        },
+        {
+          "evidence_id": "6315518fff30717e6668e17f",
+          "quote": "found any errors so far, but his review is still underway.\n\nOn social media, some suspect Anthropic mathematician Levent"
+        }
+      ],
+      "evidence_field": "article_body",
+      "evidence_kind": "publisher-excerpt",
+      "id": "event-12",
+      "photo": null,
+      "published_at": "2026-12-29T19:06:07+00:00",
+      "source_access_note_zh": "取得資料為The Decoder報導節錄，未取得原始證明、GitHub儲存庫內容或完整查核紀錄；程式碼與資料規模、查核進度均依該報導交代。",
+      "source_id": "user-072",
+      "source_name": "The Decoder",
+      "source_title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+      "source_url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "summary_zh": "一名匿名作者公開了人工智慧輔助的Langlands計畫部分證明提案，目前仍待驗證。The Decoder報導，相關GitHub儲存庫包含約1,800萬行程式碼及近100 GB資料，但尚不能據此認定證明已成立。\n\nLanglands計畫可追溯至1960年代，核心構想是連結數字問題與幾何圖樣、對稱性問題，讓數學家能以不同途徑處理難題。這份程式碼聲稱，能證明這類轉換在比過往已證實範圍更廣的情況下成立；這仍是提案的主張，而非已確認的研究結論。\n\n麻省理工學院數學家Andrew Sutherland正使用人工智慧進行獨立查核。依報導，他目前尚未發現錯誤，但審查仍在進行。現階段的關鍵進展，是證明提案已公開並接受查核，而不是Langlands計畫已獲解決。",
+      "supporting_sources": [],
+      "title_zh": "匿名作者提出人工智慧輔助Langlands部分證明，獨立查核仍在進行"
+    },
+    {
+      "body_provenance": {
+        "adapter": "aws-rdfa-body-v1",
+        "body_sha256": "2dc98747c45caad762634654b01fa8f664096fbdb6488dfe39919255cc7f9775",
+        "canonical_url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+        "completeness": "excerpt",
+        "extracted_chars": 20797,
+        "extraction_completeness": "excerpt",
+        "observed_at": "2026-12-29T23:01:03.609295+00:00",
+        "page_published_at": "2026-12-29T08:52:04-08:00",
+        "page_title": "Reuse Layer: What compounds when AI engineers leave the room",
+        "raw_sha256": "fc7898780923cae6ce75add3a04c263227ee74baf21ca720200f143ec020fe8a",
+        "rss_origin_sha256": "599e5d9652589906797130d1a8b38bf2a29cac1f801d188fee813329a4673da5",
+        "source_url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+        "supplied_chars": 20797,
+        "supplied_sha256": "2dc98747c45caad762634654b01fa8f664096fbdb6488dfe39919255cc7f9775"
+      },
+      "candidate_ids": [
+        "9946bd40ebdad60eddc899c5"
+      ],
+      "category": "dev",
+      "claims": [
+        {
+          "evidence_id": "9946bd40ebdad60eddc899c5",
+          "quote": "hes them with trust metadata, such as security-review status, summaries, and usage history. It makes assets discoverable"
+        },
+        {
+          "evidence_id": "9946bd40ebdad60eddc899c5",
+          "quote": "ted summaries and tags as advisory. Have a human reviewer set security-review status instead of deriving it from model o"
+        }
+      ],
+      "evidence_field": "article_body",
+      "evidence_kind": "publisher-excerpt",
+      "id": "event-13",
+      "photo": null,
+      "published_at": "2026-12-29T16:52:04+00:00",
+      "source_access_note_zh": "本則依 AWS Machine Learning 官方技術文章的已取得正文節錄撰寫，未取得完整網頁。架構與經驗說法來自AWS，未經獨立部署或成效驗證。",
+      "source_id": "user-082",
+      "source_name": "AWS Machine Learning",
+      "source_title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "summary_zh": "AWS在技術文章中介紹名為 Reuse Layer 的開發資產管理架構，將分散的程式碼與專案資產納入可治理的目錄，補上安全審查狀態、摘要與使用紀錄，讓工程師及AI代理能依需求尋找既有元件。AWS將問題定位在跨團隊的知識延續：資產即使存在，若難以找到或確認適用性，下一個團隊仍可能重建相同基礎。\n\n這套架構分成資料來源與匯入、智慧處理、探索與推薦，以及存取與使用四層。管理對象包括代理框架、提示詞庫與評估資料集；搜尋結合關鍵字、語意向量與結構化篩選，再將相關性、更新程度、安全狀態及重用紀錄納入排序。使用與成果資料也會回流，作為後續推薦的依據。\n\n在權限與審查分工上，AWS強調授權應由API執行，而非交給模型決定。模型產生的摘要與標籤只作為輔助資訊，安全審查狀態則由人工審查者設定；推薦結果也應呈現排序理由，讓使用者自行核對。工程師與代理可透過介面、API或MCP伺服器存取目錄，但仍須經過授權。\n\nAWS建議分階段建置，先建立中繼資料一致、可搜尋的資產登錄，再加入摘要、向量與混合檢索，之後補上深入檢視及使用回饋，最後讓程式代理以程式化方式查詢與採用資產。文章也要求以組織自己的標註樣本評估摘要、分類與推薦，並在更換模型或提示詞後重新評估。",
+      "supporting_sources": [],
+      "title_zh": "AWS介紹 Reuse Layer 架構，以審查狀態與使用紀錄管理可重用AI資產"
+    },
+    {
+      "body_provenance": {
+        "adapter": "aws-rdfa-body-v1",
+        "body_sha256": "7d5035627e189a48e419a83cf960b4a360f1b746ad8411db5b415594e825d2a6",
+        "canonical_url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+        "completeness": "excerpt",
+        "extracted_chars": 14280,
+        "extraction_completeness": "excerpt",
+        "observed_at": "2026-12-29T23:01:12.016412+00:00",
+        "page_published_at": "2026-12-29T08:50:05-08:00",
+        "page_title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+        "raw_sha256": "6c927b85910993e682a45375bcd72fef81770f9c1662ec8ddadd89eac5a9bc75",
+        "rss_origin_sha256": "1a67ccdda5b7dd23cd8835be9ec0ebfc2298633060ac074f9ee5ff77ee552e89",
+        "source_url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+        "supplied_chars": 14280,
+        "supplied_sha256": "7d5035627e189a48e419a83cf960b4a360f1b746ad8411db5b415594e825d2a6"
+      },
+      "candidate_ids": [
+        "42db885fcb72ade23767100e"
+      ],
+      "category": "dev",
+      "claims": [
+        {
+          "evidence_id": "42db885fcb72ade23767100e",
+          "quote": "e solution is to give the agent its own identity using the OAuth 2.0 client credentials grant, a widely used machine-to-"
+        },
+        {
+          "evidence_id": "42db885fcb72ade23767100e",
+          "quote": "he gateway validates the token’s signature, client, and scope, then calls Amazon Bedrock with its own IAM role.\n\nThrough"
+        }
+      ],
+      "evidence_field": "article_body",
+      "evidence_kind": "publisher-excerpt",
+      "id": "event-14",
+      "photo": null,
+      "published_at": "2026-12-29T16:50:05+00:00",
+      "source_access_note_zh": "本則依 AWS Machine Learning 官方技術文章的已取得正文節錄撰寫，未取得完整網頁，也未另行取得或執行其連結的程式碼範例。文中流程為AWS提供的架構解說，不代表已獨立驗證安全性或部署成效。",
+      "source_id": "user-082",
+      "source_name": "AWS Machine Learning",
+      "source_title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "summary_zh": "AWS在技術文章中說明，如何讓無人值守的程式代理透過 Amazon Bedrock AgentCore 閘道存取模型，並由企業集中管理身分與權限。方案採用 OAuth 2.0 用戶端憑證授權流程，讓代理使用獨立於操作人員的機器身分，不必等待有人開啟瀏覽器完成登入，適用於持續整合等自動化工作流程。\n\n文章示範將代理或某類代理登錄為企業身分提供者的OAuth用戶端，再換取短效JWT權杖。在提供的架構中，AgentCore identity保管用戶端憑證並處理換取權杖的流程，代理程式不必直接接收用戶端密鑰。閘道驗證權杖的簽章、用戶端與授權範圍後，再使用自己的IAM角色呼叫 Amazon Bedrock；代理本身不持有該服務的存取權限。\n\n範例讓 Claude Code 以無互動介面的方式在 AgentCore runtime 執行，模型請求則經由閘道轉送。AWS指出，這種身分流程並非只能搭配AgentCore；既有的中央模型閘道若能驗證企業身分提供者簽發的權杖，並提供 Claude Code 支援的API，也可採用同樣模式。\n\n正式部署仍有工作階段與管理粒度的限制需要處理。AWS提醒，範例每次呼叫都取得新權杖，但長時間執行、超過權杖效期的工作階段需要另外處理更新；也建議依代理類型或團隊核發不同OAuth用戶端，以便歸屬用量及撤銷存取。若要限制代理可呼叫的模型，則須在推論目標上明確設定。",
+      "supporting_sources": [],
+      "title_zh": "無人值守程式代理如何存取模型？AWS說明獨立身分與閘道架構"
+    },
+    {
+      "body_provenance": {
+        "adapter": "engadget-columns-v1",
+        "body_sha256": "e160f68c083561ec389065ebdc62730cdcc73a3791040e2b588d97af89516bbf",
+        "canonical_url": "https://www.engadget.com/2358912/polymega-remix-review/",
+        "completeness": "excerpt",
+        "extracted_chars": 8409,
+        "extraction_completeness": "excerpt",
+        "observed_at": "2026-12-29T23:01:39.110949+00:00",
+        "page_published_at": "2026-12-29T17:00:00+00:00",
+        "page_title": "Polymega Remix review: Retro console emulation made easy",
+        "raw_sha256": "ce7fdc7054a202f91216508d5bde1e8d966cc3217cc4c61854c2f083477fd2c7",
+        "rss_origin_sha256": "c8b1a6d88296f1aa3b7bac89f7f15a34d6d2d626de9161a90ef804181c270abf",
+        "source_url": "https://www.engadget.com/2358912/polymega-remix-review/",
+        "supplied_chars": 8409,
+        "supplied_sha256": "e160f68c083561ec389065ebdc62730cdcc73a3791040e2b588d97af89516bbf"
+      },
+      "candidate_ids": [
+        "5bd796220af8315808e279e5"
+      ],
+      "category": "tech-product",
+      "claims": [
+        {
+          "evidence_id": "5bd796220af8315808e279e5",
+          "quote": "about upscaling scan converters or leaking 30-year-old capacitors. Polymega's latest release, the $229 Remix, offers a f"
+        },
+        {
+          "evidence_id": "5bd796220af8315808e279e5",
+          "quote": " connected Windows PC, a separate system that then handles all the heavy lifting of playing them. (Apps for Mac, Steam D"
+        }
+      ],
+      "evidence_field": "article_body",
+      "evidence_kind": "publisher-excerpt",
+      "id": "event-15",
+      "photo": null,
+      "published_at": "2026-12-29T17:00:00+00:00",
+      "source_access_note_zh": "本則依Engadget評測的已取得正文節錄撰寫，未取得完整網頁，亦未自行實測。安裝時間、相容性及操作感受均為該評測者的測試觀察，不能推及所有遊戲與電腦配置；本文不採用來源對遊戲複製合法性的概括判斷。",
+      "source_id": "agent-added-engadget",
+      "source_name": "Engadget",
+      "source_title": "Polymega Remix review: Retro console emulation made easy",
+      "source_url": "https://www.engadget.com/2358912/polymega-remix-review/",
+      "summary_zh": "Polymega Remix以229美元售價，提供讀取復古實體遊戲、交由Windows電腦執行的使用方式。與售價599美元、可在內部儲存並執行遊戲的既有Polymega主機不同，Remix本身不能儲存或執行遊戲，也沒有HDMI連接埠；它主要負責讀取媒體，將遊戲映像檔存入連接的電腦，由電腦承擔後續運算。\n\nRemix原機可讀取的光碟平台包括 Sega CD、Saturn及初代PlayStation等，另可加購擴充模組，讀取NES、Genesis與Nintendo 64等平台的卡匣。Engadget報導，模組每個約100美元，Remix搭配六個轉接模組的套裝售價則為599美元，因此卡匣收藏者仍須把擴充成本納入考量。\n\nEngadget評測者表示，測試中的部分光碟遊戲安裝時間最長約五分鐘；完成安裝後，不必持續插著原始卡匣、光碟或Remix裝置即可遊玩。評測者以三台Windows裝置測試，多數受測遊戲能順利執行，但筆電在部分Saturn遊戲上出現卡頓。由於應用程式無法被所使用的幀率追蹤工具辨識，評測者未能驗證實際幀率。\n\n在呈現方式上，評測者認為Remix著重重現原有遊戲體驗，而非提供現代化的畫面或效能提升。應用程式提供近30種影像濾鏡組合，用來模擬不同顯示、連接方式與掃描線效果；控制器則可使用擴充模組上的對應接口，或採有線USB與無線藍牙連接。不過，評測也指出部分周邊支援仍有限，例如不支援Saturn Mouse。",
+      "supporting_sources": [],
+      "title_zh": "Polymega Remix售價229美元，以Windows電腦儲存與執行實體老遊戲"
+    }
+  ],
+  "brand_audit": {
+    "applied": 0,
+    "held": 15,
+    "preserved": 0
+  },
+  "canonical_url": "https://polarbear0827.github.io/Daily-briefing/briefings/2026-12-30-morning.html",
+  "date": "2026-12-30",
+  "edition": "morning",
+  "editorial_note": "本次選入15個事件，不以篇數目標補入一般政治、戰爭、醫療、材料研究、例行股市行情或缺乏新進展的操作教學。Ars Technica候選以一般科學與電影盤點為主，未選入；本批亦無足夠合適的台灣在地科技事件。證據來源為已取得的報導正文、報導節錄及AWS官方技術文章節錄，未提供RSS摘要；部分內容已截斷，後續撰稿僅能使用已取得段落，不能視為已閱讀全文或查閱報導提及的原始文件。",
+  "editorial_profile": "september-tech-ai",
+  "evidence_notice": "本期依實際取得的來源整合撰寫；各篇來源資訊區分報導正文、可讀節錄與訂閱文字，並附原始連結。",
+  "generated_at": "2026-12-30T07:12:24.518754+08:00",
+  "model": "gpt-6.1-sol",
+  "photo_audit": {
+    "approved": 0,
+    "held": 15,
+    "source_references": 0
+  },
+  "preview": false,
+  "provider": "openai-codex",
+  "publication": {
+    "identity": "2026-12-30-morning",
+    "issue_sha256": "51c8306b9b53a413586620e891a613f735071711d2b3f51c01d02eeb913cf280",
+    "legacy_archive_untouched": true,
+    "published_at": "2026-12-30T08:00:23.272211+08:00"
+  },
+  "reasoning_effort": "high",
+  "review": {
+    "_model": {
+      "client_class": "CodexAuxiliaryClient",
+      "elapsed_seconds": 45.836,
+      "endpoint": "https://chatgpt.com/backend-api/codex",
+      "fallback": false,
+      "max_retries": 0,
+      "provider": "openai-codex",
+      "reported_model": "gpt-6.1-sol",
+      "reported_reasoning": "high",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "resolved_model": "gpt-6.1-sol",
+      "server_token_cap": null,
+      "wire_byte_cap": 4194304,
+      "wire_bytes": 73881,
+      "wire_events": 60,
+      "wire_reasoning": "high"
+    },
+    "approved": true,
+    "independent_external_fact_check": false,
+    "note": "審核僅限所提供證據，不是獨立外部查證",
+    "problems": [],
+    "reviewer": "gpt-6.1-sol",
+    "reviewer_type": "model_editorial_review"
+  },
+  "schema_version": "2.0",
+  "source_health": [
+    {
+      "bytes_received": 43249,
+      "content_type": "application/xml",
+      "counts": {
+        "eligible_candidates": 16,
+        "entries_seen": 20,
+        "outside_window": 4
+      },
+      "elapsed_seconds": 1.052,
+      "feed_observation": {
+        "bytes_received": 43249,
+        "content_type": "application/xml",
+        "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+        "final_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-osdi860y/observation.json",
+        "observed_at": "2026-12-29T23:00:35.697235+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-osdi860y/raw.xml",
+        "sha256": "de77712490f43f2b850f0f7bee9d5aea6b0f4b3281a06ca945a0880fcee654b5",
+        "source_id": "user-037",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+      "selected_candidates": 14,
+      "source_id": "user-037",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "NYT",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 117678,
+      "content_type": "application/xml",
+      "counts": {
+        "eligible_candidates": 24,
+        "entries_seen": 58,
+        "outside_window": 34
+      },
+      "elapsed_seconds": 1.196,
+      "feed_observation": {
+        "bytes_received": 117678,
+        "content_type": "application/xml",
+        "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+        "final_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-wkxrp64s/observation.json",
+        "observed_at": "2026-12-29T23:00:35.793304+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-wkxrp64s/raw.xml",
+        "sha256": "6fcfcfdd385dbad904db70eda26f9d73ca09f312da11a6c68fc89a261207e27f",
+        "source_id": "user-038",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "selected_candidates": 21,
+      "source_id": "user-038",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "NYT World",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 26765,
+      "content_type": "text/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 23,
+        "entries_seen": 34,
+        "outside_window": 11
+      },
+      "elapsed_seconds": 2.134,
+      "feed_observation": {
+        "bytes_received": 26765,
+        "content_type": "text/xml; charset=utf-8",
+        "feed_url": "https://feeds.bbci.co.uk/news/rss.xml",
+        "final_url": "https://feeds.bbci.co.uk/news/rss.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-ls3bsl0z/observation.json",
+        "observed_at": "2026-12-29T23:00:36.747388+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-ls3bsl0z/raw.xml",
+        "sha256": "7ddaa1385ad62c1696a191ec7dbb3377420e023fd366d8722f99f5839c0ecc04",
+        "source_id": "user-039",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://feeds.bbci.co.uk/news/rss.xml",
+      "selected_candidates": 17,
+      "source_id": "user-039",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "BBC News",
+      "source_url": "https://feeds.bbci.co.uk/news/rss.xml",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 21665,
+      "content_type": "text/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 13,
+        "entries_seen": 28,
+        "outside_window": 15
+      },
+      "elapsed_seconds": 0.928,
+      "feed_observation": {
+        "bytes_received": 21665,
+        "content_type": "text/xml; charset=utf-8",
+        "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "final_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-ueisw_0t/observation.json",
+        "observed_at": "2026-12-29T23:00:35.560136+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-ueisw_0t/raw.xml",
+        "sha256": "fb495fc11654f1c55408bc568cf947f7f2a33398e5e50f5285e539bc336e2249",
+        "source_id": "user-040",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "selected_candidates": 11,
+      "source_id": "user-040",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "BBC World",
+      "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 110190,
+      "content_type": "text/xml; charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 12,
+        "entries_seen": 123,
+        "outside_window": 111
+      },
+      "elapsed_seconds": 0.663,
+      "feed_observation": {
+        "bytes_received": 110190,
+        "content_type": "text/xml; charset=UTF-8",
+        "feed_url": "https://rss.dw.com/rdf/rss-en-all",
+        "final_url": "https://rss.dw.com/rdf/rss-en-all",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-xty9wr0_/observation.json",
+        "observed_at": "2026-12-29T23:00:36.209881+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-xty9wr0_/raw.xml",
+        "sha256": "37f437bba3cfc95f5b72ef99b7d6edebcdc03b1ef889b04bb1ea1d447a9ad428",
+        "source_id": "user-041",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://rss.dw.com/rdf/rss-en-all",
+      "selected_candidates": 12,
+      "source_id": "user-041",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Deutsche Welle",
+      "source_url": "https://rss.dw.com/rdf/rss-en-all",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 7997,
+      "content_type": "application/xml; charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 9,
+        "entries_seen": 12,
+        "outside_window": 3
+      },
+      "elapsed_seconds": 0.897,
+      "feed_observation": {
+        "bytes_received": 7997,
+        "content_type": "application/xml; charset=UTF-8",
+        "feed_url": "https://rss.dw.com/xml/rss-en-world",
+        "final_url": "https://rss.dw.com/xml/rss-en-world",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-5du3ckns/observation.json",
+        "observed_at": "2026-12-29T23:00:36.596450+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-5du3ckns/raw.xml",
+        "sha256": "d0a4cb7011133e17807f8d1087d14f0765df0601fc95b4f869da98544dc383aa",
+        "source_id": "user-042",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://rss.dw.com/xml/rss-en-world",
+      "selected_candidates": 9,
+      "source_id": "user-042",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "DW World",
+      "source_url": "https://rss.dw.com/xml/rss-en-world",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 146173,
+      "content_type": "text/xml; charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 18,
+        "entries_seen": 45,
+        "outside_window": 27
+      },
+      "elapsed_seconds": 1.198,
+      "feed_observation": {
+        "bytes_received": 146173,
+        "content_type": "text/xml; charset=UTF-8",
+        "feed_url": "https://www.theguardian.com/world/rss",
+        "final_url": "https://www.theguardian.com/world/rss",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-vpa_vgfv/observation.json",
+        "observed_at": "2026-12-29T23:00:36.944660+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-vpa_vgfv/raw.xml",
+        "sha256": "8bfe9413fe6b740475617e98017de52810e55be629bf81094a827e2b35c92693",
+        "source_id": "user-043",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://www.theguardian.com/world/rss",
+      "selected_candidates": 18,
+      "source_id": "user-043",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/rss",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 150127,
+      "content_type": "text/xml",
+      "counts": {
+        "eligible_candidates": 7,
+        "entries_seen": 200,
+        "entry_cap_reached": 1,
+        "outside_window": 193
+      },
+      "elapsed_seconds": 0.758,
+      "feed_observation": {
+        "bytes_received": 150127,
+        "content_type": "text/xml",
+        "feed_url": "https://www.economist.com/latest/rss.xml",
+        "final_url": "https://www.economist.com/latest/rss.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-5gocbk_j/observation.json",
+        "observed_at": "2026-12-29T23:00:36.951358+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-5gocbk_j/raw.xml",
+        "sha256": "e5334bc90d31b2fb58a08515ec1cbc0b5418fbc45816018b06fe8e2ac3f97063",
+        "source_id": "user-044",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://www.economist.com/latest/rss.xml",
+      "selected_candidates": 7,
+      "source_id": "user-044",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "The Economist",
+      "source_url": "https://www.economist.com/latest/rss.xml",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 112298,
+      "content_type": "text/xml",
+      "counts": {
+        "eligible_candidates": 0,
+        "entries_seen": 200,
+        "entry_cap_reached": 1,
+        "outside_window": 200
+      },
+      "elapsed_seconds": 0.898,
+      "feed_observation": {
+        "bytes_received": 112298,
+        "content_type": "text/xml",
+        "feed_url": "https://www.economist.com/the-world-this-week/rss.xml",
+        "final_url": "https://www.economist.com/the-world-this-week/rss.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-m8zc1vmp/observation.json",
+        "observed_at": "2026-12-29T23:00:37.450804+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-m8zc1vmp/raw.xml",
+        "sha256": "e30ad48c9e4fce32d455582ad28b343121c0916cdb7538d9dd75430fc0a605c3",
+        "source_id": "user-045",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://www.economist.com/the-world-this-week/rss.xml",
+      "selected_candidates": 0,
+      "source_id": "user-045",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "The Economist Weekly",
+      "source_url": "https://www.economist.com/the-world-this-week/rss.xml",
+      "status": "ok_no_eligible"
+    },
+    {
+      "counts": {},
+      "elapsed_seconds": 18.699,
+      "reason": "network_timeout",
+      "selected_candidates": 0,
+      "source_id": "user-046",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Washington Post",
+      "source_url": "https://www.washingtonpost.com/arcio/rss/",
+      "status": "timeout"
+    },
+    {
+      "bytes_received": 10564,
+      "content_type": "text/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 8,
+        "entries_seen": 16,
+        "outside_window": 8
+      },
+      "elapsed_seconds": 9.986,
+      "feed_observation": {
+        "bytes_received": 10564,
+        "content_type": "text/xml; charset=utf-8",
+        "feed_url": "https://feeds.washingtonpost.com/rss/world",
+        "final_url": "https://feeds.washingtonpost.com/rss/world",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-q2q7v_wg/observation.json",
+        "observed_at": "2026-12-29T23:00:46.996583+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-q2q7v_wg/raw.xml",
+        "sha256": "45cd278a13f960e6c74da6cf05def4c6693eebc773db2b7d3a74c267d521fcc3",
+        "source_id": "user-047",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://feeds.washingtonpost.com/rss/world",
+      "selected_candidates": 8,
+      "source_id": "user-047",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Washington Post World",
+      "source_url": "https://feeds.washingtonpost.com/rss/world",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 182269,
+      "content_type": "text/xml;charset=utf-8",
+      "counts": {
+        "eligible_candidates": 25,
+        "entries_seen": 25
+      },
+      "elapsed_seconds": 1.295,
+      "feed_observation": {
+        "bytes_received": 182269,
+        "content_type": "text/xml;charset=utf-8",
+        "feed_url": "https://moxie.foxnews.com/google-publisher/latest.xml",
+        "final_url": "https://moxie.foxnews.com/google-publisher/latest.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-8ir990r5/observation.json",
+        "observed_at": "2026-12-29T23:00:38.249191+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-8ir990r5/raw.xml",
+        "sha256": "92a8cac5a0eb31db3c8aa0f1888c10554242e05867f266e31788b7f43892b786",
+        "source_id": "user-048",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://moxie.foxnews.com/google-publisher/latest.xml",
+      "selected_candidates": 23,
+      "source_id": "user-048",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "FOX News",
+      "source_url": "https://moxie.foxnews.com/google-publisher/latest.xml",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 209885,
+      "content_type": "text/xml;charset=utf-8",
+      "counts": {
+        "eligible_candidates": 4,
+        "entries_seen": 25,
+        "outside_window": 21
+      },
+      "elapsed_seconds": 0.901,
+      "feed_observation": {
+        "bytes_received": 209885,
+        "content_type": "text/xml;charset=utf-8",
+        "feed_url": "https://moxie.foxnews.com/google-publisher/world.xml",
+        "final_url": "https://moxie.foxnews.com/google-publisher/world.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-rd9i3dgi/observation.json",
+        "observed_at": "2026-12-29T23:00:38.358939+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-rd9i3dgi/raw.xml",
+        "sha256": "22b7d727b45825bc8cdc1789856635221b34141dc9069f33a5e9af4c82942e3d",
+        "source_id": "user-049",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://moxie.foxnews.com/google-publisher/world.xml",
+      "selected_candidates": 4,
+      "source_id": "user-049",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "FOX World",
+      "source_url": "https://moxie.foxnews.com/google-publisher/world.xml",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 16995,
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 25,
+        "entries_seen": 25
+      },
+      "elapsed_seconds": 0.659,
+      "feed_observation": {
+        "bytes_received": 16995,
+        "content_type": "application/rss+xml; charset=UTF-8",
+        "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+        "final_url": "https://www.aljazeera.com/xml/rss/all.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-q8jhnzjm/observation.json",
+        "observed_at": "2026-12-29T23:00:38.995839+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-q8jhnzjm/raw.xml",
+        "sha256": "10ce558126964586517cdfaeeeece6669d1adef2aa35026a2dd64a4f2252f2ab",
+        "source_id": "user-050",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "selected_candidates": 25,
+      "source_id": "user-050",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "status": "ok"
+    },
+    {
+      "counts": {},
+      "elapsed_seconds": 0.74,
+      "reason": "redirect_host_not_allowlisted",
+      "selected_candidates": 0,
+      "source_id": "user-051",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "NHK News",
+      "source_url": "https://www.nhk.or.jp/rss/news/cat0.xml",
+      "status": "fetch_error"
+    },
+    {
+      "bytes_received": 61020,
+      "content_type": "application/xml;charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 11,
+        "entries_seen": 97,
+        "outside_window": 86
+      },
+      "elapsed_seconds": 0.8,
+      "feed_observation": {
+        "bytes_received": 61020,
+        "content_type": "application/xml;charset=UTF-8",
+        "feed_url": "https://en.yna.co.kr/RSS/news.xml",
+        "final_url": "https://en.yna.co.kr/RSS/news.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-fh4ueyc_/observation.json",
+        "observed_at": "2026-12-29T23:00:39.796508+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-fh4ueyc_/raw.xml",
+        "sha256": "a472ed9a2014d3cd1b0ac7899a2d5abef568e4af0b674917aac144b3d77dcd3d",
+        "source_id": "user-052",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://en.yna.co.kr/RSS/news.xml",
+      "selected_candidates": 11,
+      "source_id": "user-052",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Yonhap English",
+      "source_url": "https://en.yna.co.kr/RSS/news.xml",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 105690,
+      "content_type": "application/xml;charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 120,
+        "entries_seen": 120
+      },
+      "elapsed_seconds": 1.001,
+      "feed_observation": {
+        "bytes_received": 105690,
+        "content_type": "application/xml;charset=UTF-8",
+        "feed_url": "https://www.yna.co.kr/rss/news.xml",
+        "final_url": "https://www.yna.co.kr/rss/news.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-2vif8ykg/observation.json",
+        "observed_at": "2026-12-29T23:00:39.951597+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-2vif8ykg/raw.xml",
+        "sha256": "df4b6a5f7355cd0beefa82da95d15cb67c4078b53f294758354b0396b7353158",
+        "source_id": "user-053",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://www.yna.co.kr/rss/news.xml",
+      "selected_candidates": 28,
+      "source_id": "user-053",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Yonhap Korean",
+      "source_url": "https://www.yna.co.kr/rss/news.xml",
+      "status": "ok"
+    },
+    {
+      "counts": {},
+      "reason": "rss_only_feed_directory_candidate",
+      "selected_candidates": 0,
+      "source_id": "user-054",
+      "source_kind": "feed_directory_candidate",
+      "source_name": "IPS",
+      "source_url": "https://www.ipsnews.net/rss-feeds/",
+      "status": "skipped"
+    },
+    {
+      "bytes_received": 13475,
+      "content_type": "text/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 20,
+        "entries_seen": 20
+      },
+      "elapsed_seconds": 1.747,
+      "feed_observation": {
+        "bytes_received": 13475,
+        "content_type": "text/xml; charset=utf-8",
+        "feed_url": "https://feeds.feedburner.com/rsscna/intworld",
+        "final_url": "https://feeds.feedburner.com/rsscna/intworld",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-j59n7vn3/observation.json",
+        "observed_at": "2026-12-29T23:00:41.547356+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-j59n7vn3/raw.xml",
+        "sha256": "e86480c88fd43453458cb3bfe8e4055de34eef0c290494e5793af4a1d85a95a7",
+        "source_id": "user-055",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://feeds.feedburner.com/rsscna/intworld",
+      "selected_candidates": 18,
+      "source_id": "user-055",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "中央社國際",
+      "source_url": "https://feeds.feedburner.com/rsscna/intworld",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 14155,
+      "content_type": "text/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 5,
+        "entries_seen": 20,
+        "outside_window": 15
+      },
+      "elapsed_seconds": 1.701,
+      "feed_observation": {
+        "bytes_received": 14155,
+        "content_type": "text/xml; charset=utf-8",
+        "feed_url": "https://feeds.feedburner.com/rsscna/politics",
+        "final_url": "https://feeds.feedburner.com/rsscna/politics",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-ixl4uum9/observation.json",
+        "observed_at": "2026-12-29T23:00:41.845232+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-ixl4uum9/raw.xml",
+        "sha256": "dc28bb6209d894e3b74b243952e0550d047fffa1135b5bcd5512d8ee60e65c33",
+        "source_id": "user-056",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://feeds.feedburner.com/rsscna/politics",
+      "selected_candidates": 5,
+      "source_id": "user-056",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "中央社政治",
+      "source_url": "https://feeds.feedburner.com/rsscna/politics",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 13241,
+      "content_type": "text/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 20,
+        "entries_seen": 20
+      },
+      "elapsed_seconds": 1.738,
+      "feed_observation": {
+        "bytes_received": 13241,
+        "content_type": "text/xml; charset=utf-8",
+        "feed_url": "https://feeds.feedburner.com/rsscna/finance",
+        "final_url": "https://feeds.feedburner.com/rsscna/finance",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-fi4mwqts/observation.json",
+        "observed_at": "2026-12-29T23:00:43.261022+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-fi4mwqts/raw.xml",
+        "sha256": "c1acf525a9c8b586594630746a669e350652f8db44c85f0e4c09ca30348ce23f",
+        "source_id": "user-057",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://feeds.feedburner.com/rsscna/finance",
+      "selected_candidates": 19,
+      "source_id": "user-057",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "中央社財經",
+      "source_url": "https://feeds.feedburner.com/rsscna/finance",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 13330,
+      "content_type": "text/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 3,
+        "entries_seen": 20,
+        "outside_window": 17
+      },
+      "elapsed_seconds": 1.654,
+      "feed_observation": {
+        "bytes_received": 13330,
+        "content_type": "text/xml; charset=utf-8",
+        "feed_url": "https://feeds.feedburner.com/rsscna/technology",
+        "final_url": "https://feeds.feedburner.com/rsscna/technology",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-qay52wxd/observation.json",
+        "observed_at": "2026-12-29T23:00:43.498509+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-qay52wxd/raw.xml",
+        "sha256": "23bb64f0bfed84866964cb90d0c4a1252776c951aec0bcc0bbf414f92a961e7f",
+        "source_id": "user-058",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://feeds.feedburner.com/rsscna/technology",
+      "selected_candidates": 3,
+      "source_id": "user-058",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "中央社科技",
+      "source_url": "https://feeds.feedburner.com/rsscna/technology",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 8922,
+      "content_type": "application/rss+xml",
+      "counts": {
+        "eligible_candidates": 0,
+        "entries_seen": 10,
+        "outside_window": 10
+      },
+      "elapsed_seconds": 0.611,
+      "feed_observation": {
+        "bytes_received": 8922,
+        "content_type": "application/rss+xml",
+        "feed_url": "https://public.twreporter.org/rss/twreporter-rss.xml",
+        "final_url": "https://public.twreporter.org/rss/twreporter-rss.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-0cekp4zj/observation.json",
+        "observed_at": "2026-12-29T23:00:43.898710+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-0cekp4zj/raw.xml",
+        "sha256": "a60c2460c652b493320fff474ca984c75c49b1dac8db0cf570a5ac696f54c5cf",
+        "source_id": "user-059",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://public.twreporter.org/rss/twreporter-rss.xml",
+      "selected_candidates": 0,
+      "source_id": "user-059",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "報導者",
+      "source_url": "https://public.twreporter.org/rss/twreporter-rss.xml",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 24378,
+      "content_type": "application/rss+xml; charset=utf-8",
+      "counts": {
+        "date_invalid": 30,
+        "eligible_candidates": 0,
+        "entries_seen": 30
+      },
+      "elapsed_seconds": 0.66,
+      "feed_observation": {
+        "bytes_received": 24378,
+        "content_type": "application/rss+xml; charset=utf-8",
+        "feed_url": "https://www.ithome.com.tw/rss",
+        "final_url": "https://www.ithome.com.tw/rss",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-kh06a7oo/observation.json",
+        "observed_at": "2026-12-29T23:00:44.160099+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-kh06a7oo/raw.xml",
+        "sha256": "549b6dffabebfd2e0a1885d419e156a21b868451d71aac654a5efe2c51019f6d",
+        "source_id": "user-060",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://www.ithome.com.tw/rss",
+      "selected_candidates": 0,
+      "source_id": "user-060",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "iThome",
+      "source_url": "https://www.ithome.com.tw/rss",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 139869,
+      "content_type": "application/rss+xml; charset=utf-8",
+      "counts": {
+        "date_timezone_missing": 30,
+        "eligible_candidates": 0,
+        "entries_seen": 30
+      },
+      "elapsed_seconds": 0.699,
+      "feed_observation": {
+        "bytes_received": 139869,
+        "content_type": "application/rss+xml; charset=utf-8",
+        "feed_url": "https://www.ithome.com.tw/rss/security",
+        "final_url": "https://www.ithome.com.tw/rss/security",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-mo93z9t3/observation.json",
+        "observed_at": "2026-12-29T23:00:44.600054+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-mo93z9t3/raw.xml",
+        "sha256": "5455d0d946797e923b19c795bfa5cf9d812054e0c84f7780bbd795352c89f03c",
+        "source_id": "user-061",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://www.ithome.com.tw/rss/security",
+      "selected_candidates": 0,
+      "source_id": "user-061",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "iThome 資安",
+      "source_url": "https://www.ithome.com.tw/rss/security",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 9909,
+      "content_type": "text/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 11,
+        "entries_seen": 13,
+        "outside_window": 2
+      },
+      "elapsed_seconds": 1.141,
+      "feed_observation": {
+        "bytes_received": 9909,
+        "content_type": "text/xml; charset=utf-8",
+        "feed_url": "https://www.ft.com/?format=rss",
+        "final_url": "https://www.ft.com/rss/home/international",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-xomao58x/observation.json",
+        "observed_at": "2026-12-29T23:00:45.296988+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-xomao58x/raw.xml",
+        "sha256": "c5a8da9ffc0bd9d68fa63d3836ffd08fa429da4c598c1c9092f02eb2bf32d033",
+        "source_id": "user-062",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://www.ft.com/rss/home/international",
+      "selected_candidates": 10,
+      "source_id": "user-062",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Financial Times",
+      "source_url": "https://www.ft.com/?format=rss",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 12025,
+      "content_type": "text/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 3,
+        "entries_seen": 25,
+        "outside_window": 22
+      },
+      "elapsed_seconds": 0.949,
+      "feed_observation": {
+        "bytes_received": 12025,
+        "content_type": "text/xml; charset=utf-8",
+        "feed_url": "https://www.ft.com/markets?format=rss",
+        "final_url": "https://www.ft.com/markets?format=rss",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-6wylo10w/observation.json",
+        "observed_at": "2026-12-29T23:00:45.547358+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-6wylo10w/raw.xml",
+        "sha256": "a82d325658eb928d5802bb7f51ee56dc992043df3bd7a9abfb7c6cc2f1dfdace",
+        "source_id": "user-063",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://www.ft.com/markets?format=rss",
+      "selected_candidates": 3,
+      "source_id": "user-063",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "FT Markets",
+      "source_url": "https://www.ft.com/markets?format=rss",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 14213,
+      "content_type": "text/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 18,
+        "entries_seen": 20,
+        "outside_window": 2
+      },
+      "elapsed_seconds": 1.753,
+      "feed_observation": {
+        "bytes_received": 14213,
+        "content_type": "text/xml; charset=utf-8",
+        "feed_url": "https://www.bloomberg.com/feeds/news.rss",
+        "final_url": "https://www.bloomberg.com/feeds/news.rss",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-jlo8fpif/observation.json",
+        "observed_at": "2026-12-29T23:00:47.048369+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-jlo8fpif/raw.xml",
+        "sha256": "9ff82cd9f20db29fd40756e98f0127ac3a00c2ce9b8a1e59e075241dcd5daebf",
+        "source_id": "user-064",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://www.bloomberg.com/feeds/news.rss",
+      "selected_candidates": 13,
+      "source_id": "user-064",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Bloomberg",
+      "source_url": "https://www.bloomberg.com/feeds/news.rss",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 15312,
+      "content_type": "text/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 13,
+        "entries_seen": 20,
+        "outside_window": 7
+      },
+      "elapsed_seconds": 0.8,
+      "feed_observation": {
+        "bytes_received": 15312,
+        "content_type": "text/xml; charset=utf-8",
+        "feed_url": "https://www.bloomberg.com/feeds/markets/news.rss",
+        "final_url": "https://www.bloomberg.com/feeds/markets/news.rss",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-rezj08xu/observation.json",
+        "observed_at": "2026-12-29T23:00:46.346181+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-rezj08xu/raw.xml",
+        "sha256": "4043901a752cdb32edb2d83e4d71511b3ef5c5b470bbc4cc3a111e6c0cefe99a",
+        "source_id": "user-065",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://www.bloomberg.com/feeds/markets/news.rss",
+      "selected_candidates": 13,
+      "source_id": "user-065",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/feeds/markets/news.rss",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 16561,
+      "content_type": "text/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 16,
+        "entries_seen": 20,
+        "outside_window": 4
+      },
+      "elapsed_seconds": 0.86,
+      "feed_observation": {
+        "bytes_received": 16561,
+        "content_type": "text/xml; charset=utf-8",
+        "feed_url": "https://www.bloomberg.com/feeds/technology/news.rss",
+        "final_url": "https://www.bloomberg.com/feeds/technology/news.rss",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-lgd9zyr6/observation.json",
+        "observed_at": "2026-12-29T23:00:47.197693+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-lgd9zyr6/raw.xml",
+        "sha256": "5710fe3ed1262930b0ad1acdf6deb52cf2bcf9998aeb5323fa243fb2a5d65ce3",
+        "source_id": "user-066",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://www.bloomberg.com/feeds/technology/news.rss",
+      "selected_candidates": 16,
+      "source_id": "user-066",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Bloomberg Technology",
+      "source_url": "https://www.bloomberg.com/feeds/technology/news.rss",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 5207,
+      "content_type": "text/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 5,
+        "entries_seen": 6,
+        "outside_window": 1
+      },
+      "elapsed_seconds": 1.201,
+      "feed_observation": {
+        "bytes_received": 5207,
+        "content_type": "text/xml; charset=utf-8",
+        "feed_url": "https://www.bloomberg.com/feeds/economics/news.rss",
+        "final_url": "https://www.bloomberg.com/feeds/economics/news.rss",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-v4fkddiz/observation.json",
+        "observed_at": "2026-12-29T23:00:48.199862+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-v4fkddiz/raw.xml",
+        "sha256": "e238b8157b59714a9ad755b49d5f5dc6dd566ec36673f44a9cd5f123e396bb3a",
+        "source_id": "user-067",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://www.bloomberg.com/feeds/economics/news.rss",
+      "selected_candidates": 5,
+      "source_id": "user-067",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Bloomberg Economics",
+      "source_url": "https://www.bloomberg.com/feeds/economics/news.rss",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 17573,
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 7,
+        "entries_seen": 20,
+        "outside_window": 13
+      },
+      "elapsed_seconds": 1.196,
+      "feed_observation": {
+        "bytes_received": 17573,
+        "content_type": "application/rss+xml; charset=UTF-8",
+        "feed_url": "https://techcrunch.com/feed/",
+        "final_url": "https://techcrunch.com/feed/",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-k24mkpwx/observation.json",
+        "observed_at": "2026-12-29T23:00:48.247178+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-k24mkpwx/raw.xml",
+        "sha256": "34604eb86489be4d36dd23c7a5b4aa130f6b67bb2fb92d4df17a77708a989007",
+        "source_id": "user-068",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://techcrunch.com/feed/",
+      "selected_candidates": 5,
+      "source_id": "user-068",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/feed/",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 17413,
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 3,
+        "entries_seen": 20,
+        "outside_window": 17
+      },
+      "elapsed_seconds": 1.102,
+      "feed_observation": {
+        "bytes_received": 17413,
+        "content_type": "application/rss+xml; charset=UTF-8",
+        "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "final_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-rhirongl/observation.json",
+        "observed_at": "2026-12-29T23:00:48.306552+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-rhirongl/raw.xml",
+        "sha256": "75f49089f293111b49552108face8550f0870bbb5de6b41fa8dfd85dc07dfb38",
+        "source_id": "user-069",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "selected_candidates": 2,
+      "source_id": "user-069",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 160479,
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 0,
+        "entries_seen": 10,
+        "outside_window": 10
+      },
+      "elapsed_seconds": 1.1,
+      "feed_observation": {
+        "bytes_received": 160479,
+        "content_type": "application/rss+xml; charset=UTF-8",
+        "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "final_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-y9dai5or/observation.json",
+        "observed_at": "2026-12-29T23:00:49.298922+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-y9dai5or/raw.xml",
+        "sha256": "585a9d1567521faed5bc102595c55647b906675bc41b60c8a43ac5745794f98a",
+        "source_id": "user-070",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "selected_candidates": 0,
+      "source_id": "user-070",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "MIT Technology Review AI",
+      "source_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 76713,
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 4,
+        "entries_seen": 20,
+        "outside_window": 16
+      },
+      "elapsed_seconds": 0.697,
+      "feed_observation": {
+        "bytes_received": 76713,
+        "content_type": "application/rss+xml; charset=UTF-8",
+        "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+        "final_url": "https://feeds.arstechnica.com/arstechnica/index",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-fqtwmfj5/observation.json",
+        "observed_at": "2026-12-29T23:00:48.942303+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-fqtwmfj5/raw.xml",
+        "sha256": "2065e05caf71e8efac23cff0fcd0e044f270585f953f3fc49e885afa3a9c1bcf",
+        "source_id": "user-071",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "selected_candidates": 4,
+      "source_id": "user-071",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Ars Technica",
+      "source_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 20229,
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 4,
+        "entries_seen": 10,
+        "outside_window": 6
+      },
+      "elapsed_seconds": 2.239,
+      "feed_observation": {
+        "bytes_received": 20229,
+        "content_type": "application/rss+xml; charset=UTF-8",
+        "feed_url": "https://the-decoder.com/feed/",
+        "final_url": "https://the-decoder.com/feed/",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-yn8xvpn4/observation.json",
+        "observed_at": "2026-12-29T23:00:50.549103+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-yn8xvpn4/raw.xml",
+        "sha256": "47035937b2cec78d75f2f7f310cb98ff66e274e667f4be7235e9f11129a5788c",
+        "source_id": "user-072",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://the-decoder.com/feed/",
+      "selected_candidates": 4,
+      "source_id": "user-072",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "The Decoder",
+      "source_url": "https://the-decoder.com/feed/",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 918604,
+      "content_type": "text/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 0,
+        "entries_seen": 200,
+        "entry_cap_reached": 1,
+        "outside_window": 200
+      },
+      "elapsed_seconds": 0.711,
+      "feed_observation": {
+        "bytes_received": 918604,
+        "content_type": "text/xml; charset=utf-8",
+        "feed_url": "https://openai.com/news/rss.xml",
+        "final_url": "https://openai.com/news/rss.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-w_ol3ocf/observation.json",
+        "observed_at": "2026-12-29T23:00:49.552141+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-w_ol3ocf/raw.xml",
+        "sha256": "1818a2a88ff1aae1904690e9a70d610da7f09650f00c2927afe3807a8311ffd7",
+        "source_id": "user-073",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://openai.com/news/rss.xml",
+      "selected_candidates": 0,
+      "source_id": "user-073",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/news/rss.xml",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 62006,
+      "content_type": "application/xml",
+      "counts": {
+        "eligible_candidates": 0,
+        "entries_seen": 100,
+        "outside_window": 100
+      },
+      "elapsed_seconds": 0.602,
+      "feed_observation": {
+        "bytes_received": 62006,
+        "content_type": "application/xml",
+        "feed_url": "https://deepmind.google/blog/rss.xml",
+        "final_url": "https://deepmind.google/blog/rss.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-v72ydjp3/observation.json",
+        "observed_at": "2026-12-29T23:00:49.899331+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-v72ydjp3/raw.xml",
+        "sha256": "f66b2890b0b554a9b99d8e1d563b2b5fe202f35bca0ad3473bca81b73e7794bd",
+        "source_id": "user-074",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://deepmind.google/blog/rss.xml",
+      "selected_candidates": 0,
+      "source_id": "user-074",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Google DeepMind",
+      "source_url": "https://deepmind.google/blog/rss.xml",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 31822,
+      "content_type": "application/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 2,
+        "entries_seen": 20,
+        "outside_window": 18
+      },
+      "elapsed_seconds": 0.802,
+      "feed_observation": {
+        "bytes_received": 31822,
+        "content_type": "application/xml; charset=utf-8",
+        "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+        "final_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-5xrqhp84/observation.json",
+        "observed_at": "2026-12-29T23:00:50.462997+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-5xrqhp84/raw.xml",
+        "sha256": "a97680edccff577e004ae4a2265872c0a91057b5c2e0de44c01c7f78d1847970",
+        "source_id": "user-075",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "selected_candidates": 2,
+      "source_id": "user-075",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 78482,
+      "content_type": "application/rss+xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 0,
+        "entries_seen": 100,
+        "outside_window": 100
+      },
+      "elapsed_seconds": 1.348,
+      "feed_observation": {
+        "bytes_received": 78482,
+        "content_type": "application/rss+xml; charset=utf-8",
+        "feed_url": "https://research.google/blog/rss/",
+        "final_url": "https://research.google/blog/rss/",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-7iohe_dh/observation.json",
+        "observed_at": "2026-12-29T23:00:51.246936+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-7iohe_dh/raw.xml",
+        "sha256": "1c3f9330812ceb3cb8c4df502653c625b3ae45186f0074c2675eba9aa1c6ffb7",
+        "source_id": "user-076",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://research.google/blog/rss/",
+      "selected_candidates": 0,
+      "source_id": "user-076",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Google Research",
+      "source_url": "https://research.google/blog/rss/",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 222048,
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 0,
+        "entries_seen": 9,
+        "outside_window": 9
+      },
+      "elapsed_seconds": 0.936,
+      "feed_observation": {
+        "bytes_received": 222048,
+        "content_type": "application/rss+xml; charset=UTF-8",
+        "feed_url": "https://engineering.fb.com/feed/",
+        "final_url": "https://engineering.fb.com/feed/",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-tzogerzn/observation.json",
+        "observed_at": "2026-12-29T23:00:51.365694+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-tzogerzn/raw.xml",
+        "sha256": "1200155010750ff77689290af0235f650b4f4e668f0cdb704f7e76f43d8f5a4d",
+        "source_id": "user-077",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://engineering.fb.com/feed/",
+      "selected_candidates": 0,
+      "source_id": "user-077",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Meta Engineering",
+      "source_url": "https://engineering.fb.com/feed/",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 279251,
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 0,
+        "entries_seen": 18,
+        "outside_window": 18
+      },
+      "elapsed_seconds": 1.107,
+      "feed_observation": {
+        "bytes_received": 279251,
+        "content_type": "application/rss+xml; charset=UTF-8",
+        "feed_url": "https://blogs.nvidia.com/feed/",
+        "final_url": "https://blogs.nvidia.com/feed/",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-22c3gpz0/observation.json",
+        "observed_at": "2026-12-29T23:00:51.651168+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-22c3gpz0/raw.xml",
+        "sha256": "0c40f8bdcb70e6ed40cae5a531f7ce120ffec0f54c529bbf9aa9cffa8e25de22",
+        "source_id": "user-078",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://blogs.nvidia.com/feed/",
+      "selected_candidates": 0,
+      "source_id": "user-078",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "NVIDIA",
+      "source_url": "https://blogs.nvidia.com/feed/",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 755745,
+      "content_type": "application/atom+xml; charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 0,
+        "entries_seen": 100,
+        "outside_window": 100
+      },
+      "elapsed_seconds": 1.512,
+      "feed_observation": {
+        "bytes_received": 755745,
+        "content_type": "application/atom+xml; charset=UTF-8",
+        "feed_url": "https://developer.nvidia.com/blog/feed/",
+        "final_url": "https://developer.nvidia.com/blog/feed/",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-7ekatbvh/observation.json",
+        "observed_at": "2026-12-29T23:00:52.715371+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-7ekatbvh/raw.xml",
+        "sha256": "56f8059af5292957d389dc084bc2be5261d428948f57dca6ec0383f54b01adea",
+        "source_id": "user-079",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://developer.nvidia.com/blog/feed/",
+      "selected_candidates": 0,
+      "source_id": "user-079",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "NVIDIA Developer",
+      "source_url": "https://developer.nvidia.com/blog/feed/",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 441312,
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 0,
+        "entries_seen": 10,
+        "outside_window": 10
+      },
+      "elapsed_seconds": 3.609,
+      "feed_observation": {
+        "bytes_received": 441312,
+        "content_type": "application/rss+xml; charset=UTF-8",
+        "feed_url": "https://www.microsoft.com/en-us/research/feed/",
+        "final_url": "https://www.microsoft.com/en-us/research/feed/",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-inq_zrfm/observation.json",
+        "observed_at": "2026-12-29T23:00:54.999938+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-inq_zrfm/raw.xml",
+        "sha256": "b33276f121037fc86658a80f67d2c07675f6eb404802c8982b26afe88b5595b1",
+        "source_id": "user-080",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://www.microsoft.com/en-us/research/feed/",
+      "selected_candidates": 0,
+      "source_id": "user-080",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Microsoft Research",
+      "source_url": "https://www.microsoft.com/en-us/research/feed/",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 9958,
+      "content_type": "text/xml",
+      "counts": {
+        "eligible_candidates": 0,
+        "entries_seen": 10,
+        "outside_window": 10
+      },
+      "elapsed_seconds": 0.68,
+      "feed_observation": {
+        "bytes_received": 9958,
+        "content_type": "text/xml",
+        "feed_url": "https://machinelearning.apple.com/rss.xml",
+        "final_url": "https://machinelearning.apple.com/rss.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-65dzb9gd/observation.json",
+        "observed_at": "2026-12-29T23:00:52.346664+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-65dzb9gd/raw.xml",
+        "sha256": "f1c0cbc893b71f42405b89b8850f51c0cb46d2ce0221f0416026c319549bee9f",
+        "source_id": "user-081",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://machinelearning.apple.com/rss.xml",
+      "selected_candidates": 0,
+      "source_id": "user-081",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Apple Machine Learning",
+      "source_url": "https://machinelearning.apple.com/rss.xml",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 607508,
+      "content_type": "application/rss+xml;charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 2,
+        "entries_seen": 20,
+        "outside_window": 18
+      },
+      "elapsed_seconds": 2.065,
+      "feed_observation": {
+        "bytes_received": 607508,
+        "content_type": "application/rss+xml;charset=UTF-8",
+        "feed_url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+        "final_url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-imltapdq/observation.json",
+        "observed_at": "2026-12-29T23:00:54.352786+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-imltapdq/raw.xml",
+        "sha256": "f423b7d798abc74be07e814ae7321f495ca7d28590b55072a544b2f9226aa9b4",
+        "source_id": "user-082",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "selected_candidates": 2,
+      "source_id": "user-082",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "AWS Machine Learning",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 31414,
+      "content_type": "application/rss+xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 0,
+        "entries_seen": 100,
+        "outside_window": 100
+      },
+      "elapsed_seconds": 0.785,
+      "feed_observation": {
+        "bytes_received": 31414,
+        "content_type": "application/rss+xml; charset=utf-8",
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "final_url": "https://huggingface.co/blog/feed.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-dzdmf_jn/observation.json",
+        "observed_at": "2026-12-29T23:00:53.546393+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-dzdmf_jn/raw.xml",
+        "sha256": "709423aabb8182fe9f3c9d6ce8614787f8687382f97c60d0014605b4a8edc9cf",
+        "source_id": "user-083",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://huggingface.co/blog/feed.xml",
+      "selected_candidates": 0,
+      "source_id": "user-083",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 30528,
+      "content_type": "text/plain; charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 0,
+        "entries_seen": 101,
+        "outside_window": 101
+      },
+      "elapsed_seconds": 0.615,
+      "feed_observation": {
+        "bytes_received": 30528,
+        "content_type": "text/plain; charset=UTF-8",
+        "feed_url": "https://mistral.ai/news/rss",
+        "final_url": "https://mistral.ai/news/rss",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-imsh5_i0/observation.json",
+        "observed_at": "2026-12-29T23:00:54.196057+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-imsh5_i0/raw.xml",
+        "sha256": "eda5df1ceebebf9ebbcb0a4da2d85f443f9f35bada27f419fa6cefa0c3a3affe",
+        "source_id": "user-084",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://mistral.ai/news/rss",
+      "selected_candidates": 0,
+      "source_id": "user-084",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Mistral AI",
+      "source_url": "https://mistral.ai/news/rss",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 892,
+      "content_type": "application/rss+xml",
+      "counts": {
+        "eligible_candidates": 0
+      },
+      "elapsed_seconds": 1.835,
+      "feed_observation": {
+        "bytes_received": 892,
+        "content_type": "application/rss+xml",
+        "feed_url": "https://export.arxiv.org/rss/cs.AI",
+        "final_url": "https://export.arxiv.org/rss/cs.AI",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-gg1oo44r/observation.json",
+        "observed_at": "2026-12-29T23:00:55.998178+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-gg1oo44r/raw.xml",
+        "sha256": "6c644fa029e28c73ad06589ecb9518a105afc0388ca3bec32aef8317e2faba3c",
+        "source_id": "user-085",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://export.arxiv.org/rss/cs.AI",
+      "selected_candidates": 0,
+      "source_id": "user-085",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "arXiv Artificial Intelligence",
+      "source_url": "https://export.arxiv.org/rss/cs.AI",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 892,
+      "content_type": "application/rss+xml",
+      "counts": {
+        "eligible_candidates": 0
+      },
+      "elapsed_seconds": 1.696,
+      "feed_observation": {
+        "bytes_received": 892,
+        "content_type": "application/rss+xml",
+        "feed_url": "https://export.arxiv.org/rss/cs.LG",
+        "final_url": "https://export.arxiv.org/rss/cs.LG",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-dmrdwlql/observation.json",
+        "observed_at": "2026-12-29T23:00:56.094106+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-dmrdwlql/raw.xml",
+        "sha256": "358d6c9552a52636b0f7315bccd16ca7a965150b214fdb432ad397292db10576",
+        "source_id": "user-086",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://export.arxiv.org/rss/cs.LG",
+      "selected_candidates": 0,
+      "source_id": "user-086",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "arXiv Machine Learning",
+      "source_url": "https://export.arxiv.org/rss/cs.LG",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 892,
+      "content_type": "application/rss+xml",
+      "counts": {
+        "eligible_candidates": 0
+      },
+      "elapsed_seconds": 1.031,
+      "feed_observation": {
+        "bytes_received": 892,
+        "content_type": "application/rss+xml",
+        "feed_url": "https://export.arxiv.org/rss/cs.CL",
+        "final_url": "https://export.arxiv.org/rss/cs.CL",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-07cv26x3/observation.json",
+        "observed_at": "2026-12-29T23:00:56.014661+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-07cv26x3/raw.xml",
+        "sha256": "ebc8c5e17eeac74cde8da6e29d5e3b3acce670a44b2c2f7cafa2ef941ae12d0a",
+        "source_id": "user-087",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://export.arxiv.org/rss/cs.CL",
+      "selected_candidates": 0,
+      "source_id": "user-087",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "arXiv NLP",
+      "source_url": "https://export.arxiv.org/rss/cs.CL",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 892,
+      "content_type": "application/rss+xml",
+      "counts": {
+        "eligible_candidates": 0
+      },
+      "elapsed_seconds": 0.772,
+      "feed_observation": {
+        "bytes_received": 892,
+        "content_type": "application/rss+xml",
+        "feed_url": "https://export.arxiv.org/rss/cs.CV",
+        "final_url": "https://export.arxiv.org/rss/cs.CV",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-pk2bmev7/observation.json",
+        "observed_at": "2026-12-29T23:00:56.255046+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-pk2bmev7/raw.xml",
+        "sha256": "8393ef26ac5fdbfe81d98006c2ff89e3e2908339c69fa73f115480b794a2cc28",
+        "source_id": "user-088",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://export.arxiv.org/rss/cs.CV",
+      "selected_candidates": 0,
+      "source_id": "user-088",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "arXiv Computer Vision",
+      "source_url": "https://export.arxiv.org/rss/cs.CV",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 45483,
+      "content_type": "application/rss+xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 8,
+        "entries_seen": 29,
+        "outside_window": 21
+      },
+      "elapsed_seconds": 1.756,
+      "feed_observation": {
+        "bytes_received": 45483,
+        "content_type": "application/rss+xml; charset=utf-8",
+        "feed_url": "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss",
+        "final_url": "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-j5o_9pp6/observation.json",
+        "observed_at": "2026-12-29T23:00:57.709470+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-j5o_9pp6/raw.xml",
+        "sha256": "b0c8b2c8973181298aade0888148f1bae4014c1aae4fb5a8483d6b40ba25f440",
+        "source_id": "user-089",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss",
+      "selected_candidates": 8,
+      "source_id": "user-089",
+      "source_kind": "distribution_feed_candidate",
+      "source_name": "AP",
+      "source_url": "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss",
+      "status": "ok"
+    },
+    {
+      "bytes_received": 128775,
+      "content_type": "application/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 0,
+        "entries_seen": 100,
+        "outside_window": 28,
+        "unresolved_aggregator": 72
+      },
+      "elapsed_seconds": 1.449,
+      "feed_observation": {
+        "bytes_received": 128775,
+        "content_type": "application/xml; charset=utf-8",
+        "feed_url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com&hl=en-US&gl=US&ceid=US:en",
+        "final_url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com&hl=en-US&gl=US&ceid=US:en",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-doxbblsw/observation.json",
+        "observed_at": "2026-12-29T23:00:57.449249+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-doxbblsw/raw.xml",
+        "sha256": "00bbea2f8657376d48d68456564661d9d6f907d503a4b929dcb919810e8aecfb",
+        "source_id": "user-090",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com&hl=en-US&gl=US&ceid=US:en",
+      "selected_candidates": 0,
+      "source_id": "user-090",
+      "source_kind": "third_party_discovery_feed",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 111025,
+      "content_type": "application/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 0,
+        "entries_seen": 100,
+        "outside_window": 50,
+        "unresolved_aggregator": 50
+      },
+      "elapsed_seconds": 1.311,
+      "feed_observation": {
+        "bytes_received": 111025,
+        "content_type": "application/xml; charset=utf-8",
+        "feed_url": "https://news.google.com/rss/search?q=when:24h+site:cnn.com&hl=en-US&gl=US&ceid=US:en",
+        "final_url": "https://news.google.com/rss/search?q=when:24h+site:cnn.com&hl=en-US&gl=US&ceid=US:en",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-kr0cx88d/observation.json",
+        "observed_at": "2026-12-29T23:00:57.398396+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-kr0cx88d/raw.xml",
+        "sha256": "202900cfa993af7649bc0292c8700f2aaee5b85d744b113a4d1bc352504cb34c",
+        "source_id": "user-091",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://news.google.com/rss/search?q=when:24h+site:cnn.com&hl=en-US&gl=US&ceid=US:en",
+      "selected_candidates": 0,
+      "source_id": "user-091",
+      "source_kind": "third_party_discovery_feed",
+      "source_name": "CNN",
+      "source_url": "https://news.google.com/rss/search?q=when:24h+site:cnn.com&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok_no_eligible"
+    },
+    {
+      "bytes_received": 106312,
+      "content_type": "application/xml; charset=utf-8",
+      "counts": {
+        "eligible_candidates": 0,
+        "entries_seen": 100,
+        "outside_window": 94,
+        "unresolved_aggregator": 6
+      },
+      "elapsed_seconds": 1.49,
+      "feed_observation": {
+        "bytes_received": 106312,
+        "content_type": "application/xml; charset=utf-8",
+        "feed_url": "https://news.google.com/rss/search?q=when:7d+site:afp.com&hl=en-US&gl=US&ceid=US:en",
+        "final_url": "https://news.google.com/rss/search?q=when:7d+site:afp.com&hl=en-US&gl=US&ceid=US:en",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-cx41hedn/observation.json",
+        "observed_at": "2026-12-29T23:00:57.710779+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-cx41hedn/raw.xml",
+        "sha256": "95a1ac73962643262c15ff034db9e4ec8408fc435af8642d9be3cd4fbad6b71e",
+        "source_id": "user-092",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://news.google.com/rss/search?q=when:7d+site:afp.com&hl=en-US&gl=US&ceid=US:en",
+      "selected_candidates": 0,
+      "source_id": "user-092",
+      "source_kind": "third_party_discovery_feed",
+      "source_name": "AFP",
+      "source_url": "https://news.google.com/rss/search?q=when:7d+site:afp.com&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok_no_eligible"
+    },
+    {
+      "counts": {},
+      "reason": "rss_only_official_webpage_candidate",
+      "selected_candidates": 0,
+      "source_id": "user-093",
+      "source_kind": "official_webpage_candidate",
+      "source_name": "Anthropic",
+      "source_url": "https://www.anthropic.com/news",
+      "status": "skipped"
+    },
+    {
+      "counts": {},
+      "reason": "rss_only_official_webpage_candidate",
+      "selected_candidates": 0,
+      "source_id": "user-094",
+      "source_kind": "official_webpage_candidate",
+      "source_name": "Meta AI",
+      "source_url": "https://ai.meta.com/blog/",
+      "status": "skipped"
+    },
+    {
+      "counts": {},
+      "reason": "rss_only_official_webpage_candidate",
+      "selected_candidates": 0,
+      "source_id": "user-095",
+      "source_kind": "official_webpage_candidate",
+      "source_name": "xAI",
+      "source_url": "https://x.ai/news",
+      "status": "skipped"
+    },
+    {
+      "bytes_received": 36827,
+      "content_type": "text/xml; charset=UTF-8",
+      "counts": {
+        "eligible_candidates": 20,
+        "entries_seen": 20
+      },
+      "elapsed_seconds": 0.749,
+      "feed_observation": {
+        "bytes_received": 36827,
+        "content_type": "text/xml; charset=UTF-8",
+        "feed_url": "https://www.engadget.com/rss.xml",
+        "final_url": "https://www.engadget.com/rss.xml",
+        "metadata_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-yscxjfz7/observation.json",
+        "observed_at": "2026-12-29T23:00:58.147990+00:00",
+        "parser": {
+          "max_bytes": 2000000,
+          "max_entries": 200,
+          "max_evidence_chars": 4000,
+          "name": "collector.parse_feed",
+          "publication_policy": "aware_observed_publication_half_open_v1",
+          "version": 1,
+          "xml_engine": "xml.etree.ElementTree"
+        },
+        "raw_path": "/Users/linweijie/.hermes/projects/editorial-pipeline/state/news/2026-12-30/morning/collection/feed-observations/feed-yscxjfz7/raw.xml",
+        "sha256": "9a079284f1b185c523170c218afc633591d8db1701f53bf4cb19f4bb6f5373cc",
+        "source_id": "agent-added-engadget",
+        "version": 1,
+        "window_end": "2026-12-30T07:00:00+08:00",
+        "window_start": "2026-12-29T19:00:00+08:00"
+      },
+      "final_feed_url": "https://www.engadget.com/rss.xml",
+      "selected_candidates": 20,
+      "source_id": "agent-added-engadget",
+      "source_kind": "rss_atom_candidate",
+      "source_name": "Engadget",
+      "source_url": "https://www.engadget.com/rss.xml",
+      "status": "ok"
+    }
+  ],
+  "title": "人工智慧資安與監管動態、產業投資及科技新品",
+  "window_end": "2026-12-30T07:00:00+08:00",
+  "window_start": "2026-12-29T19:00:00+08:00"
+}
