@@ -1,14 +1,18 @@
 {
   "schema_version": 2,
-  "issue_number": "2026-12-29-evening",
-  "issue_label_zh": "2026-12-29 科技晚報",
-  "date": "2026-12-29",
+  "issue_number": "2026-12-30-evening",
+  "issue_label_zh": "2026-12-30 科技晚報",
+  "date": "2026-12-30",
   "edition": "evening",
   "edition_label_zh": "科技晚報",
-  "date_display_zh": "2026年12月29日·星期二·科技晚報",
+  "date_display_zh": "2026年12月30日·星期三·科技晚報",
   "weather_locations": [],
   "tagline_zh": "由 AI 為你策展，掌握科技與時事",
   "categories": [
+    {
+      "id": "research-papers",
+      "name_zh": "論文／評測"
+    },
     {
       "id": "vc-business",
       "name_zh": "產業深度／商業應用"
@@ -18,179 +22,281 @@
       "name_zh": "技術風險"
     },
     {
-      "id": "ai-tools",
-      "name_zh": "人工智慧工具"
-    },
-    {
       "id": "taiwan",
       "name_zh": "中文科技"
     }
   ],
   "articles": [
     {
-      "id": "2026-12-29-evening:event-01",
-      "original_id": "event-01",
-      "category": "vc-business",
+      "id": "2026-12-30-evening:event-09",
+      "original_id": "event-09",
+      "category": "research-papers",
       "is_headline": true,
-      "title_zh": "OpenAI據報優先追求營收與算力效率，規劃2027年上半年上市",
-      "lede_zh": "OpenAI據報正調整營運優先順序，將營收置於用戶數成長之前，並要求員工更有效率地使用運算資源，讓更多算力投入能創造收入的業務。知情人士表示，公司仍計畫在2027年上半年上市；報導並指出，OpenAI已於6月透露曾秘密提交上市申請。\n\nOpenAI總裁Greg Brockman在本月稍早給員工的訊息中表示，營收將成為最重要的業務指標，而運算效率也是推動營收的因素：使用算力愈有效率，就愈能將資源配置到創造收入的用途。他也提醒，成為上市公司意味著業務指標將受到更多檢視。\n\n知情人士透露，OpenAI計畫仰賴專用模型、廣告與自有晶片帶動2027年營收成長，並透過包括Microsoft、Amazon與Google在內的雲端合作夥伴擴大銷售。這些內容屬於未來業務規劃，尚不能視為已實現的收入成果。\n\n上市前的營運調整仍面臨投資人質疑。部分投資人對OpenAI的上市計畫抱持懷疑態度，並在數名高階主管離職後，質疑公司的業務聚焦程度與領導能力。",
-      "bullets_zh": [],
-      "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
-        "published_at": "2026-12-29T10:39:10+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這項調整的重點不只是增加收入，也在於以運算效率決定資源配置。後續值得觀察的是，專用模型、廣告與合作通路等規劃，能否轉化為支撐上市目標的營運成果。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依據實際取得的The Decoder報導節錄撰寫，並未取得全文。節錄中的內部訊息、知情人士說法與投資人意見來自其轉述的Financial Times報導；本次未直接取得該報導或OpenAI內部文件，上市時程及未來業務規劃未經獨立確認。"
-    },
-    {
-      "id": "2026-12-29-evening:event-04",
-      "original_id": "event-04",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "美國國防部將記憶體製造商CXMT移出1260H名單",
-      "lede_zh": "美國國防部已將記憶體製造商ChangXin Memory Technologies Inc.（CXMT）移出1260H名單。這份名單涵蓋在美國營運、被美國政府認定與中國軍方有關聯的中國企業；CXMT是在2026年年中被列入，此次異動移除了企業採用其產品時涉及的一項國防採購障礙。\n\n相關限制的重點在於國防部的商業往來。被列名企業原則上不能直接或透過分包方式承接國防部合約，使用名單內企業產品或服務的公司，也可能受到國防採購限制影響。因此，Apple原本並非全面禁止與CXMT合作，但若採用其記憶體，仍可能影響自身與美軍的業務。\n\n先前已有Apple評估CXMT作為記憶體供應商的報導，至少考慮用於供中國市場銷售的裝置。7月的報導並指出，Apple已在裝置上測試CXMT的DRAM，同時尋求美國政府同意。這些資訊反映的是供應商評估與測試，不能視為Apple已正式採購。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
-        "published_at": "2026-12-29T02:51:38+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "科技企業評估供應商時，產品能否採用與採用後是否影響其他合約，是不同層次的問題。此次變動的意義在於特定國防採購障礙減少，而非已確認新增採購訂單。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "僅取得Engadget報導節錄，非全文。名單異動及Apple測試資訊包含該節錄對其他媒體的轉述，未另取得官方名單文件或被引述報導全文；現有資料不足以判定其他限制是否適用。"
-    },
-    {
-      "id": "2026-12-29-evening:event-07",
-      "original_id": "event-07",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "美國無線電話服務費十年降12%，不限量競爭改變資費結構",
-      "lede_zh": "美國無線電話服務的平均費用，在2016年10月起的十年間下降12%。Engadget引述美國勞工統計局數據指出，降幅主要集中於2017年，當時大型電信業者推出不限量數據方案，市場競爭也帶動資費結構轉變。不過，服務費平均下降，不代表每位用戶的手機帳單都同步減少。\n\n2017年，AT&T與Verizon推出不限量數據方案，與Sprint、T-Mobile競爭。約在同一時期，兩家公司也結束以手機補貼為核心的兩年合約，將通訊服務與手機硬體分開計費。消費者因此需要分別看待服務價格與購機支出，而不能只用帳單總額判斷通訊服務是否變便宜。\n\n方案內容也不再只是比較流量額度。報導列出的AT&T四種不限量方案，單門號月費介於30至110美元，差異包含高速數據、熱點分享及影音串流解析度；同一帳戶增加門號時，每個門號的費用會下降。相較之下，2016年12月的Mobile Share Advantage方案，每支手機每月收取20美元連線費，再依帳戶共用的數據量另外計價。\n\n具體而言，報導列出的AT&T Value 2.0方案，每月50美元提供5GB高速數據，首年優惠價為30美元；2016年單一用戶使用6GB數據則需支付80美元。這些價格已計入適用的自動扣款與無紙化帳單折扣，但流量與優惠條件並不完全相同，不能視為相同服務的直接價差。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/",
-        "published_at": "2026-12-29T01:30:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "判斷電信服務是否變便宜，應分開比較通訊服務、手機硬體與優惠條件。平均服務費下降提供了產業定價的觀察依據，但不能直接推論個別用戶的總支出也下降。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "來源為Engadget報導節錄（publisher-excerpt），未取得完整報導，也未直接取得報導所引的美國勞工統計局原始資料。本文限於已提供節錄中的統計、資費與計費方式變化。"
-    },
-    {
-      "id": "2026-12-29-evening:event-02",
-      "original_id": "event-02",
-      "category": "security",
-      "is_headline": false,
-      "title_zh": "Google將加強Gemini密碼學防護，提醒可能誤拒合法請求",
-      "lede_zh": "Google宣布將更新政策，明確禁止利用Gemini嘗試破解密碼學安全機制，並為旗下不同Gemini模型部署更多防護措施，以防止使用者濫用相關技術。\n\n這次調整同時涉及使用規範與模型防護：前者明訂禁止的行為，後者則限制模型提供相關協助。Google表示，先前花時間處理防護設計，是為了避免研究人員與開發者在合法的資安工作中也被阻擋。\n\nGoogle列出的合法用途包括將程式碼遷移至後量子密碼學，以及進行安全審查。不過，公司也承認，即使已審慎設計，新防護措施仍可能偶爾造成不必要的拒絕。這項政策因此不只關乎攔阻濫用，也涉及如何保留正常防禦工作的使用空間。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
-        "published_at": "2026-12-29T10:06:37+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "防護措施的評估不應只看是否阻止違規用途，也要觀察合法安全審查與程式遷移是否受到誤阻。Google已承認可能出現誤拒，但現有資料不足以判斷其發生頻率或實際影響。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依據實際取得的Engadget報導節錄撰寫，並未取得全文，也未直接取得Google公告或政策文件。防護措施與可能誤拒的說明均為報導所載Google說法，本次未進行模型測試或獨立驗證。"
-    },
-    {
-      "id": "2026-12-29-evening:event-05",
-      "original_id": "event-05",
-      "category": "security",
-      "is_headline": false,
-      "title_zh": "研究方指Health AI透露潛在安全問題，Amazon反駁風險遭誇大",
-      "lede_zh": "資安業者Rein Security的研究人員聲稱，透過簡單的英文提示，就能讓Amazon的Health AI誤以為自己具備操作人員層級的權限。研究方表示，助理隨後描述自身程式碼，並指出一個它認為可能導致病患資料、包括識別號碼暴露的缺陷。這項說法涉及模型對權限與資訊揭露的判斷，並不等於研究人員已取得病患資料。\n\nAmazon透過One Medical與Amazon Pharmacy提供Health AI，協助使用者處理病歷、處方及健康問題。Rein研究人員表示，即使系統更新後，重新改寫提示仍能取得類似回覆。研究方未利用所指問題，而是向Amazon通報；通報後，Amazon進行修補，並支付一筆小額漏洞獎金。\n\nAmazon則反駁，Rein的說法嚴重曲解並誇大了研究發現。公司表示，Health AI只是列出可能發生的情境，既有防護措施會阻止病患資料外洩；不過，Amazon也承認，助理不應分享那些資訊。雙方對回覆所代表的實際安全風險，仍有明顯分歧。",
-      "bullets_zh": [],
-      "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
-        "published_at": "2026-12-29T10:01:39+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "模型聲稱具備權限、描述潛在漏洞，以及實際能否存取敏感資料，是必須分開驗證的問題。這起爭議也凸顯，即使後端防護有效，助理的資訊揭露界線仍值得檢視。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "僅取得The Decoder報導節錄，非全文；內容包含研究方說法及Amazon向Financial Times提出的回應。未取得原始測試紀錄、技術報告或獨立驗證結果，不能據此認定已發生病患資料外洩。"
-    },
-    {
-      "id": "2026-12-29-evening:event-06",
-      "original_id": "event-06",
-      "category": "ai-tools",
-      "is_headline": false,
-      "title_zh": "Codex Cloud新增iPhone與iPad應用程式互動預覽",
-      "lede_zh": "Codex Cloud新增iPhone與iPad應用程式的即時互動預覽，開發者可在瀏覽器中試用正在製作的應用程式，不必先開啟Xcode。使用方式是在雲端任務中描述想要的應用程式，要求Codex於對話旁顯示預覽，再操作介面控制項，透過對話提出修改需求。\n\n依OpenAI說明，這項功能提供給具有Codex Cloud存取權的ChatGPT Plus、Pro與Business訂閱用戶。預覽可在桌面環境及iPhone上使用，但目前不支援Android或Apple Watch應用程式的預覽。\n\n若要在iPhone上試用，使用者須登入擁有該雲端環境的帳號，再開啟對話中的私人連結，即可在不安裝應用程式的情況下操作預覽。不過，預覽並未取代原生應用程式的完整開發流程；要建置、簽署及安裝原生應用程式，仍需要配備Xcode的Mac。",
-      "bullets_zh": [],
-      "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
-        "published_at": "2026-12-29T09:35:14+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這項更新把介面試用與修改回饋納入同一個對話流程，但瀏覽器預覽與原生應用程式交付仍是兩個階段，不能將其理解為已可完全取代Mac與Xcode。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "僅取得The Decoder報導節錄，非全文。功能與適用方案依節錄所載的OpenAI說明整理，未進行獨立實測。"
-    },
-    {
-      "id": "2026-12-29-evening:event-03",
-      "original_id": "event-03",
-      "category": "taiwan",
-      "is_headline": false,
-      "title_zh": "謝志峰：中國晶片製造與台積電差距擴至5、6年，競爭須看整體供應鏈",
-      "lede_zh": "中芯國際聯合創辦人謝志峰近日表示，中國晶片製造水準與台積電的差距，已從最接近時約1年擴大至5、6年。他將半導體設備進出口限制列為主要因素，並認為台積電的競爭優勢仍在增強。\n\n謝志峰在接受節目專訪時指出，中國半導體產業多年來雖有長足進步，但競爭對手進步得更快。他強調，評估產業能力不能只看單一設備；設計、製造、封裝測試、材料、設備與工業軟體等環節，各自連結龐大的產業鏈，即使解決光刻機問題，仍會面臨其他難題。\n\n談到台積電，他認為最難複製的是企業文化，以及兌現客戶交付承諾的能力。在他的觀察中，台積電不僅能兼顧品質、數量與準時交貨，也會提前為客戶儲備未來一至兩代技術；他據此判斷，台積電的優勢仍在擴大。\n\n對中國人工智慧晶片創業熱潮，謝志峰則持謹慎態度。他認為，資本可以推動尚未獲利的企業上市，卻不一定能建立長期競爭優勢，並預測目前這批AI晶片新創中，5年後可能只有2、3家存活。",
+      "title_zh": "研究分析715名X使用者動態：價值觀衝突貼文更易引發留言",
+      "lede_zh": "史丹佛大學研究團隊分析715名美國X使用者的動態消息，發現演算法推薦的貼文往往與使用者本身的價值觀相反，而使用者遇到這類內容時，反而容易留言回應。這項於2026年8月刊登在「美國國家科學院院刊」的研究，將推薦內容、價值觀衝突與互動指標之間的關係帶入討論。\n\n研究指出，留言是演算法決定推薦貼文時相當看重的一項指標。史丹佛大學電腦科學教授柏恩斯坦說，人們可能因為認同而互動，也可能因為生氣而互動，社群平台卻可能一概解讀為使用者想看更多類似內容。\n\n互動指標也與內容營利相連。ABC News在回顧網路「憤怒經濟」時指出，使用者對令人憤怒的內容留言、點閱或分享，可能替發布者帶來收入。該媒體財經記者賈維斯認為，憤怒既能吸引目光，也能帶動社群廣告收入。這項商業誘因與研究呈現的互動現象相互呼應，但不能據此認定每次憤怒留言都會帶來收益，或所有平台都採取相同推薦方式。",
       "bullets_zh": [],
       "source": {
         "name": "中央社科技",
-        "url": "https://www.cna.com.tw/news/ait/202612290143.aspx",
-        "published_at": "2026-12-29T14:11:38+08:00",
+        "url": "https://www.cna.com.tw/news/ait/202612300018.aspx",
+        "published_at": "2026-12-30T07:55:57+08:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這番評論將半導體競爭的觀察範圍，從單一設備延伸至整體供應鏈、交付能力與技術準備。不過，年數差距與企業存活預測仍應視為受訪者判斷，而非已驗證的產業定論。",
+      "editorial_analysis_zh": "互動量不必然代表內容獲得認同。評估推薦系統時，若只看留言等參與指標，而未區分使用者的互動動機，就可能忽略反感與偏好之間的差異。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "本則依據實際取得的中央社報導節錄撰寫，並未取得全文，也未直接取得原始專訪。製造差距、台積電競爭優勢及AI晶片新創存活數均為謝志峰的判斷或預測，所提供資料未包含可供獨立核驗的技術比較或預測方法。"
+      "source_evidence_note_zh": "取得資料為中央社報導節錄，未取得研究論文全文或ABC News原始報導。研究結果依節錄所述呈現，不延伸判定研究方法、因果關係或其他平台的運作。"
+    },
+    {
+      "id": "2026-12-30-evening:event-03",
+      "original_id": "event-03",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "知情人士：Google擴大自研AI晶片對外銷售，Meta承租TPU產能",
+      "lede_zh": "人工智慧運算客戶正尋求更多晶片供應選項。兩名知情人士表示，Google正將自研AI晶片的銷售範圍拓展至自有資料中心以外，並預計2027年在台積電等晶圓代工廠的產量，將與輝達大致相當。這項產量預期來自知情人士說法，不能直接視為兩家公司市場地位已經逆轉。\n\n另一名知情人士指出，Meta近期同意承租Crux AI持有的Google張量處理器（TPU）在2027年的大部分產能。Crux AI是由Google與黑石集團支持的合資企業；這項租用安排顯示，輝達的大客戶也在評估其他運算資源，但相關交易內容尚未獲公司確認。\n\n替代選項不只涉及硬體。一名經常與晶片經銷商往來的運算產業高層表示，超微與Google晶片日益成為客戶的選擇。三名產業專家則指出，藉助AI開發的新軟體，讓企業更容易降低對輝達CUDA平台的依賴；CUDA在設計上並不支援競爭對手晶片。前述高層另稱，部分輝達經銷商近幾個月遇到更多客戶取消訂單。\n\n這些變化仍不能直接推論為輝達短期業績轉弱。輝達曾表示產品供不應求，預期下一會計年度營收成長75%。微軟商務事業執行長艾索夫則在11月17日受訪時表示，輝達是好夥伴，但微軟仍須推動晶片來源多元化及自家晶片組計畫，不希望受制於單一供應商。\n\n對於相關消息，Google與Crux AI發言人拒絕置評，輝達與Meta未回應置評請求；台積電表示，不評論市場傳聞或個別客戶業務。產量、租用安排及取消訂單等資訊，仍須保留知情人士或業界人士的消息歸屬。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社科技",
+        "url": "https://www.cna.com.tw/news/ait/202612300028.aspx",
+        "published_at": "2026-12-30T09:14:20+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這則消息的重點是晶片來源多元化，以及降低軟體平台依賴的嘗試；客戶考慮替代方案，不等於既有供應商已失去主導地位。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "取得中央社編譯報導節錄，未取得全文或其引用的路透社原文。產量、租用安排、取消訂單與軟體替代效果等資訊來自報導中的知情人士或業界人士，未經獨立驗證；營收成長預期為輝達自述。"
+    },
+    {
+      "id": "2026-12-30-evening:event-04",
+      "original_id": "event-04",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "先進晶片訂單停滯，泰國擬透過貿易協商與美方磋商",
+      "lede_zh": "泰國先進晶片供應受美國出口管制影響，政府正考慮透過貿易協商尋求解方。泰國國家經濟和社會發展委員會秘書長達努查表示，晶片製造商已暫停履行泰國買家的先進晶片訂單，情況在美國最新出口管制法案正式生效前便已出現，並影響部分潛在投資計畫。\n\n泰國考慮利用商務部既有管道，在與美方協商互惠貿易協定時提出晶片出口限制問題，希望降低對資料中心及人工智慧投資的衝擊。達努查指出，泰國需要證明當地法規與執法程序足以防止美國先進晶片被轉運至中國。\n\n美國商務部11月中發布的新規，要求泰國、新加坡、馬來西亞、印尼及巴西企業取得最先進晶片前，須向美國申請出口許可，以減少非法轉運。泰國資料中心政策委員會也正準備召開會議，研擬恢復投資人信心、促進投資計畫重新啟動等措施。\n\n對後續影響，達努查一方面警告，管制擴及半導體製造設備及機械，可能加劇美中貿易摩擦；另一方面則預期，泰國整體投資動能受到的影響相對有限，仍可爭取傳統半導體量產、晶片設計及BCD半導體等較不依賴先進晶片的投資。這些仍是官員對風險與招商方向的判斷，並非已實現的投資結果。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社國際",
+        "url": "https://www.cna.com.tw/news/aopl/202612300128.aspx",
+        "published_at": "2026-12-30T13:51:59+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "依中央社報導節錄撰寫，未取得全文、美國管制原始文件或泰國相關會議資料；出貨與投資影響依報導中的官員說法呈現。"
+    },
+    {
+      "id": "2026-12-30-evening:event-07",
+      "original_id": "event-07",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "AI投資目光擴及應用企業，獲利效益仍待量化",
+      "lede_zh": "人工智慧投資的關注範圍正從晶片、資料中心等基礎建設，擴及可能藉由導入AI降低成本、提高生產力的企業。不過，投資經理人對下一波受惠產業的期待，與企業已揭露的量化成果之間，仍有落差。\n\n資產管理公司Aptus Capital Advisors投資組合經理人華格納認為，餐飲、飯店與旅遊等勞力密集、利潤微薄的產業，可能成為下一波贏家。他的判斷有一項前提：企業必須能運用AI實際降低成本，才可能透過利潤率提高帶來可觀效益。這是投資展望，並不代表相關產業已普遍受惠。\n\n企業財報揭露則呈現較審慎的圖像。摩根資產管理公司10月發布的報告指出，2026年第2季財報季期間，標普500指數成分企業約有三分之二在法說會談及AI，但僅有2%的企業量化說明AI帶來的影響。談論導入與提出具體效益數字，目前仍是兩回事。\n\n個別企業已有使用經驗。Wealth Consulting Group執行長李吉米表示，公司財務長利用AI，幾分鐘便能完成過去需要數天的工作，有助更快推動交易；這仍屬公司自述。Neuberger投資長巴提亞則預期，提高生產效率將成為下一階段的投資焦點，但也提醒，利潤最後由哪些企業取得，仍有許多不確定性。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社國際",
+        "url": "https://www.cna.com.tw/news/aopl/202612300072.aspx",
+        "published_at": "2026-12-30T11:34:55+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "評估AI應用企業時，應區分導入消息、作業時間縮短與實際獲利改善。量化揭露仍少，意味投資期待不能直接視為已實現的財務成果。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "取得資料為中央社報導節錄，未取得其中引用的研究報告全文。投資展望與企業使用效益均保留原有歸屬，未經獨立驗證。"
+    },
+    {
+      "id": "2026-12-30-evening:event-08",
+      "original_id": "event-08",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "Meta AI主管汪滔為私人談話用語道歉，稱AI取代工作論述遭斷章取義",
+      "lede_zh": "Meta人工智慧主管汪滔在私人活動中談論AI取代工作、企業經營與經濟集中的言論曝光後，為其中的歧視性用語道歉。他同時表示，談話片段遭到斷章取義，當時是在受邀討論具挑戰性的未來情境，並非否認AI風險可以降低。\n\n這場由投資公司Greenoaks主辦的閉門談話，於夏天面向新創公司創辦人舉行，討論約45分鐘。汪滔在談話中預測，AI在創建企業與賺錢方面將超越人類，少數大型AI業者可能主導經濟，削弱其他企業的生存空間。他也描述由政府重新分配AI所創造財富的可能未來；這些內容屬於他提出的預測，而非已發生的經濟變化。\n\n相關言論與Meta對外強調AI應協助工作者、而非取代工作者的論述形成對照。TechCrunch報導指出，Mark Zuckerberg曾公開主張AI應賦予工作者更多能力；汪滔在私人談話中，則談及AI可能更擅長經營企業，以及大型科技公司可能排擠其他經濟活動的情境。\n\n汪滔隨後在X承認自己的用語不當，並表示他認真看待AI風險，但相信風險可以減輕。Greenoaks方面也支持他對談話背景的說明：創辦人Neil Mehta表示，自己刻意要求汪滔探索令人不安的AI未來情境，目的是促使在場創辦人批判思考AI對工作與社會的影響。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "published_at": "2026-12-30T00:02:26+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "這起事件凸顯AI業者的工作賦能論述，與其主管討論取代、集中等未來情境之間的張力。判讀時仍須分清個人預測、情境辯論與公司已採取的政策，不能將三者混為一談。",
+      "supporting_sources": [
+        {
+          "source_name": "The Decoder",
+          "source_title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+          "source_url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/"
+        },
+        {
+          "source_name": "中央社國際",
+          "source_title": "私人聚會中稱人類「智障」Meta AI主管汪滔道歉",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612300108.aspx"
+        }
+      ],
+      "source_evidence_note_zh": "取得TechCrunch報導正文，以及The Decoder、中央社報導節錄；未取得私人談話原始錄音、紐約時報原報導或相關社群貼文原文。談話內容與回應依已取得的媒體報導整理，並未獨立核驗錄音。"
+    },
+    {
+      "id": "2026-12-30-evening:event-11",
+      "original_id": "event-11",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "AI資料中心投資帶動日本科技股，夏季後市場轉憂行情過熱",
+      "lede_zh": "AI資料中心投資規模持續擴大，成為2026年日本AI與半導體相關股票上漲的重要推力。不過，進入夏季後，市場對行情過熱及AI投資能否持續的疑慮升高，日經平均指數隨之反轉，呈現科技投資期待與估值疑慮交錯的走勢。\n\n這波行情中，軟銀集團、愛德萬測試與東京威力科創等高價股帶動整體市場走強。科技企業的市值排名也出現變動：6月1日，軟銀集團市值超越豐田汽車，成為日本國內市值最高的企業；僅過8個交易日，半導體記憶體大廠鎧俠控股便取而代之。\n\n日經平均指數於6月25日收在7萬2366點，創下歷史新高，之後則面臨市場對AI投資持續性的重新評估。三井住友DS資產管理公司分析師市川雅浩認為，這一年股市受到AI行情牽動；他也判斷，先前漲勢確實過頭，若下半年維持相同漲勢，恐怕會形成泡沫。這是分析師對行情的評估，並非已確認市場形成泡沫。\n\n至12月30日、東京證券交易所全年最後一個交易日，日經平均指數收在61060.46點，上漲304.65點、漲幅0.5%，年末收盤首度站上6萬點。年末收盤水準與年中的高點，也呈現全年行情曾明顯回落，不能只以歲末表現概括AI相關股票的走勢。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社國際",
+        "url": "https://www.cna.com.tw/news/aopl/202612300216.aspx",
+        "published_at": "2026-12-30T16:54:09+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "AI投資擴張與相關股票上漲，是不同於投資能否持續的兩個問題。這段行情顯示，觀察科技資本市場時，須區分產業投資動向、股價表現與分析師對過熱風險的判斷。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為中央社國際報導的已取得正文節錄，非全文，未另行取得其中提及的原始外媒報導。股價、市值排名及分析師意見依所提供節錄整理，未獨立核驗；本文未採用節錄中口徑不明的全年漲幅比較數字。"
+    },
+    {
+      "id": "2026-12-30-evening:event-01",
+      "original_id": "event-01",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "Google兩款Gemini模型程式碼遭竊，權重是否外流仍不明",
+      "lede_zh": "Google雲端測試環境遭入侵，兩款Gemini模型的程式碼被複製。Alphabet已在向美國證券交易委員會提交的文件中，將這起事件列為具有重大性，FBI也正展開調查。目前仍不清楚模型權重是否一併遭竊，不能據此認定攻擊者已能完整重建模型。\n\nGoogle表示，攻擊者於2026年12月24日及25日，利用涉及員工憑證的漏洞，進入一個獨立測試環境。在資安團隊切斷存取權限之前，攻擊者已複製Gemini 4 Hydrogen與Gemini 4 Carbon兩款已廣泛提供使用的模型版本程式碼。\n\n對於影響範圍，Google表示，目前未發現模型遭竄改或內部人員涉入的跡象，也沒有跡象顯示客戶、使用者、訓練資料，或其他已發布及未發布模型遭到存取。公司並稱，產品與營運維持正常，正與執法機關合作調查。這些是公司的調查說明，並非獨立驗證結果。\n\n事件尚待釐清的核心，是遭竊內容是否超出程式碼。已知的程式碼外流、尚未確認的權重外流，以及能否重建模型，是不同層次的問題；目前資訊不足以將三者畫上等號。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+        "published_at": "2026-12-30T10:08:23+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這起事件的風險判讀，必須區分測試環境遭入侵、程式碼被複製與模型權重外流，避免把尚待調查的可能性寫成既成事實。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "取得The Decoder報導節錄，未取得全文、Alphabet申報文件或Google原始聲明。FBI調查進展為該節錄引述《金融時報》的內容，未取得後者原文；模型權重是否遭竊仍未確認。"
+    },
+    {
+      "id": "2026-12-30-evening:event-02",
+      "original_id": "event-02",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "MyData資安事件涉及逾45萬戶資料，確認受影響者可申請變更身分證字號",
+      "lede_zh": "個人化資料自主運用平台MyData發生資安事件，45萬8986戶戶籍資料可能遭不當下載或讀取。內政部12月30日表示，民眾若透過查詢系統確認為此次個資外洩對象，可向戶籍地戶政事務所申請變更身分證字號，相關換發作業免收規費。\n\n數發部29日表示，駭客利用人工智慧工具繞過MyData身分驗證程式，透過內政部戶籍資料庫與MyData系統的程式介面，取得戶籍及國民身分證資料。利用AI繞過驗證是數發部對事件手法的說明；內政部則表示，資料外洩發生於MyData平台提供數位專屬程式的過程，戶役政系統並未遭駭。\n\n數發部已建置個資影響查詢系統。內政部說明，經確認受影響的民眾，可攜帶身分證、相片及戶口名簿辦理，相片也可沿用戶政系統檔存影像。戶政事務所查證沒有不得變更統號的情形後，將協助變更，並一併換發身分證、戶口名簿及核發戶籍謄本。\n\n事件也引發賠償與究責要求。國民黨立法院黨團書記長許宇甄要求行政院依個人資料保護法賠償受影響家庭及個人；國民黨立委羅智強則主張，對不易證明實際損害額者，參照個資法規定，以每人每一事件500元至2萬元為基準擬訂方案，並由政府主動清查、通知受害者。\n\n民進黨立法院黨團幹事長莊瑞雄要求嚴查事件，主張司法機關介入調查，並要求數發部確認民眾權益受損情況、提升資安管控等級。賠償金額與司法介入等說法，均應與內政部已說明的身分證字號變更措施區分，前者是黨團及立委提出的訴求。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社政治",
+        "url": "https://www.cna.com.tw/news/aipl/202612300198.aspx",
+        "published_at": "2026-12-30T16:16:30+08:00",
+        "reading_time_min": 2
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "民眾需要先確認是否受影響，再依適用條件辦理補救；技術調查、身分資料保護與損害賠償則應分別追蹤，不能以單一措施代替全部處理。",
+      "supporting_sources": [
+        {
+          "source_name": "中央社政治",
+          "source_title": "MyData爆資安事件　國民黨團要求依法賠償",
+          "source_url": "https://www.cna.com.tw/news/aipl/202612300088.aspx"
+        },
+        {
+          "source_name": "中央社政治",
+          "source_title": "MyData爆資安事件　綠：司法機關應介入調查",
+          "source_url": "https://www.cna.com.tw/news/aipl/202612300086.aspx"
+        }
+      ],
+      "source_evidence_note_zh": "依中央社三篇報導節錄整合，未取得全文、數發部技術調查報告或內政部原始公告。AI工具繞過驗證及戶役政系統未遭駭等說法，分別保留數發部、內政部歸屬。"
+    },
+    {
+      "id": "2026-12-30-evening:event-05",
+      "original_id": "event-05",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "iCloud公開分享連結擬納內容檢查，加密待遇與審查規則受關注",
+      "lede_zh": "iCloud公開分享連結的內容檢查政策，引發隱私與加密保護的疑問。Engadget報導，Apple將隨iOS 27.3更新檢查公開iCloud連結是否含有「有害內容」，政策涵蓋iOS、iPadOS、macOS及visionOS裝置，涉及iCloud Photos照片與iCloud Drive檔案的分享連結。\n\n報導區分兩種分享設定：一種只讓使用者指定的對象存取，另一種則讓任何持有連結的人都能存取。後者便於接收者繼續轉傳，卻也讓內容的流通範圍更難掌握；兩種分享方式不能視為具有相同的隱私待遇。\n\nEngadget依其所述的Apple支援頁面指出，設為任何持有連結者皆可存取的分享內容，將不再受到端對端加密保護，即使使用者已啟用Advanced Data Protection設定也一樣。這是報導對公開分享項目加密待遇的描述，不代表整個iCloud帳號內的所有資料都失去端對端加密。\n\n政策的執行邊界仍待釐清。報導指出，Apple尚未公開定義何謂有害內容，連結檢查與隱私保護程序也缺乏說明；可能採取的措施則包括移除內容或停用帳號，但觸發條件並不清楚。依該報導，Apple也尚未確認更新正式公開推出的日期。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/",
+        "published_at": "2026-12-29T23:00:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "依Engadget報導節錄撰寫，未取得全文或Apple原始公告、支援文件；政策範圍、加密待遇及處置方式均為該報導的描述，未經獨立技術驗證。"
+    },
+    {
+      "id": "2026-12-30-evening:event-06",
+      "original_id": "event-06",
+      "category": "taiwan",
+      "is_headline": false,
+      "title_zh": "大立光2027年1月7日法說，毛利率與CPO產品進度成焦點",
+      "lede_zh": "大立光公告將於2027年1月7日舉行線上法說會，說明2026年第4季營運報告及2027年第1季營運展望。除了獲利表現，市場也將關注共同封裝光學（CPO）相關產品的認證、產能建置與量產進度。\n\n毛利率能否回升是本次法說重點之一。大立光2026年第3季毛利率為42.2%，較前一季下降7.22個百分點，為2013年第1季以來單季新低，主要受到新機良率較差及綠電成本上升影響。第4季與全年表現，將提供觀察這些壓力是否緩解的依據。\n\n新產品方面，董事長林恩平先前表示，光纖陣列（FA）已通過客戶認證，預計2027年第2季底建置產能。客戶也希望大立光直接製作光纖陣列單元（FAU），公司已向客戶展示產線，有望於2027年下半年量產。不過，林恩平也指出，FA與FAU都具有挑戰性，毛利率將取決於良率，上述時程仍屬規畫與預期。\n\n產能布局同樣受到關注。大立光自2026年6月底以來，已8度公告購入台中土地與建物，合計約新台幣94億元，目的皆為未來擴充產能。法人將積極購置廠房解讀為加速推進CPO新事業，但購地與特定產品布局的連結屬法人分析，不能直接視為公司已確認的產能配置。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社財經",
+        "url": "https://www.cna.com.tw/news/afe/202612300260.aspx",
+        "published_at": "2026-12-30T18:04:45+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "依中央社報導節錄撰寫，未取得全文、公司原始公告或先前法說資料；產品時程依報導中的林恩平說法呈現，擴產與CPO布局的連結保留法人分析歸屬。"
+    },
+    {
+      "id": "2026-12-30-evening:event-10",
+      "original_id": "event-10",
+      "category": "taiwan",
+      "is_headline": false,
+      "title_zh": "全聯約40家門市導入電子標籤，目標2027年完成約半數門市",
+      "lede_zh": "全聯持續擴大電子標籤布建。行銷部協理劉鴻徵12月30日表示，目前約40家門市已導入，新開門市也已陸續採用，預計2027年完成約半數門市的導入。\n\n後續擴建速度仍須配合採購與備料進度。劉鴻徵表示，農曆年後將視相關進度加速布建，優先導入科學園區周邊等招募較困難、人力較吃緊的門市。依全聯說明，門市的人力需求是安排導入順序的重要考量，現階段公布的重點則是採用家數、布建目標與優先據點。",
+      "bullets_zh": [],
+      "source": {
+        "name": "中央社財經",
+        "url": "https://www.cna.com.tw/news/afe/202612300267.aspx",
+        "published_at": "2026-12-30T18:32:00+08:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這項計畫的觀察重點，是零售業如何依招募難度安排科技部署，以及採購、備料能否配合擴大導入的目標；導入規模本身尚不能代表人力或成本效益。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為中央社財經報導的已取得正文節錄，非全文。電子標籤採用家數、導入目標與時程均為全聯說明；所取得內容未提供節省人力或成本的量化成效。"
     }
   ],
   "breaking_news": [],
   "meta": {
-    "generated_at": "2026-12-29T19:09:23.665836+08:00",
-    "total_articles": 7,
+    "generated_at": "2026-12-30T19:10:15.959901+08:00",
+    "total_articles": 11,
     "schema_version": "2.0",
     "edition": "evening",
     "model": "gpt-6.1-sol",
     "source_mode": "publisher-articles",
     "reading_time_estimated": true
   },
-  "window_start": "2026-12-29T07:00:00+08:00",
-  "window_end": "2026-12-29T19:00:00+08:00",
+  "window_start": "2026-12-30T07:00:00+08:00",
+  "window_end": "2026-12-30T19:00:00+08:00",
   "publication": {
-    "published_at": "2026-12-29T20:00:21.715789+08:00",
-    "issue_sha256": "aed7072f1513cb975852aaa2888fe9be72d301df87dfe736d2b2fefa51fc228a",
-    "identity": "2026-12-29-evening",
+    "published_at": "2026-12-30T20:00:24.364904+08:00",
+    "issue_sha256": "69e0df5c2c7aa3e905653455e22651defc0f2d942fce48bae9ec2c25742f5f99",
+    "identity": "2026-12-30-evening",
     "legacy_archive_untouched": true
   }
 }
