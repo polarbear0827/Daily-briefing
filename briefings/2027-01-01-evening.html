@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <base href="/Daily-briefing/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="依可核對來源整理的繁體中文科技與時事新聞。">
+  <title>人工智慧資料外洩、太空運算與航空投資動態 · 科技早晚報與時事焦點</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/styles.css?v=october-original">
+</head>
+<body>
+  <div id="app"></div>
+  <noscript><main><h1>人工智慧資料外洩、太空運算與航空投資動態</h1><p>2027-01-01 科技晚報</p><article><h2>ChatGPT與Codex桌面程式隱私設定失效，OpenAI停用程式碼變更上傳功能</h2><p>ChatGPT與Codex桌面應用程式出現資料收集設定失效問題：即使用戶關閉模型訓練及本機分析功能，仍可能將Git專案中尚未提交的程式碼變更與新檔案內容傳送至OpenAI分析端點。OpenAI已確認錯誤，並表示已停用相關功能、在伺服器端丟棄這類事件資料。
+
+The Decoder報導的兩項獨立測試顯示，上傳內容包括既有檔案的未提交差異，以及未被.gitignore排除的新檔案。程式會隨每輪對話，將內容包入名為codex_turn_diff_event的事件，未依檔名過濾，也未遮蔽可能的憑證。報導指出，ChatGPT應用程式須在既有Git專案中開啟才會觸發；專案外的一般聊天並未出現相同行為，不能據此推論所有對話都會上傳本機檔案。
+
+測試者Clark Holton在隔離的macOS虛擬機使用合成檔案，只輸入簡單問候、未附加檔案，程式便傳送了專案內的測試檔。另一名開發者JimmyKane在隔離的Linux容器中，要求Codex只修改單一檔案的一個值，並明確禁止讀取其他檔案，仍記錄到其他專案資料被傳送。測試中的憑證為模擬或無效資料，並非已證實有真實金鑰遭竊用。
+
+OpenAI產品經理Tibo Sottiaux表示，錯誤於6月引入，處理Git差異的程式走了不同路徑，漏掉相關設定檢查。他宣稱，關閉訓練的限制仍在伺服器端生效，收到的差異資料也未被使用。公司另表示，正重整設定處理方式，並計畫稽核類似疏漏、公布啟用分析時預計收集的資料清單。</p><aside>編輯觀察：關閉模型訓練與阻止資料上傳是不同的控制目標。這起事件的關鍵，在於分析功能未遵守用戶設定；即使公司宣稱資料未用於訓練，也不能取代對收集行為本身的檢驗。</aside><p><a href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/">The Decoder</a></p><ul></ul></article><article><h2>Anthropic揭露Claude標題與網址誤傳Sift，正協調刪除資料</h2><p>Anthropic揭露，Claude的頁面網址，以及聊天、專案與產出內容的標題，曾意外分享給防詐服務供應商Sift。公司表示，正在修正問題、與Sift合作刪除資料，並稽核向其他供應商分享的資訊。
+
+這些標題多由Claude自動摘要產生，但也可能逐字包含用戶的提示內容；部分網址則可能帶有預先填入的提示或搜尋詞。因此，分享範圍雖以網址與標題為主，仍可能包含用戶輸入的文字。Anthropic另表示，少數情況下，若用戶曾授權Claude應用程式存取行動裝置位置，Sift也可能收集到位置資料。
+
+依Anthropic說法，Claude網頁版與Claude Desktop的受影響期間為2024年6月至2026年12月，Claude Code及Claude Duet的網頁版與桌面版也受到影響；API與Bedrock、Vertex AI等雲端服務則不在受影響範圍。公司宣稱，未分享完整對話、API請求或API回應，並稱Sift已確認不會利用這些標題訓練模型。
+
+這是Anthropic繼Umber Finch事件後，再度揭露涉及Claude的資料分享問題。另有兩名Claude訂閱者就Umber Finch事件在加州聯邦法院提告，指控公司未充分告知或取得同意便檢查用戶裝置。該訴訟針對的是另一事件，相關說法屬原告指控，不能視為本次Sift事件的司法認定。</p><aside>編輯觀察：隱私檢視不能只看是否傳送完整對話。當標題與網址可能包含提示文字或搜尋詞，供應商資料分享的審查也需要涵蓋這些欄位。</aside><p><a href="https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/">The Decoder</a></p><ul></ul></article><article><h2>Starcloud獲准部署最多8.8萬顆衛星，規劃低軌道AI資料中心</h2><p>美國聯邦通訊委員會（FCC）核准Starcloud部署最多8萬8,000顆衛星，用於在低地球軌道建置人工智慧資料中心。這是FCC第二次批准軌道AI資料中心衛星部署計畫；本次進展是取得監管許可，並不代表衛星已部署或資料中心已投入運作。
+
+依許可所列時程，Starcloud可於2033年12月30日前開始部署，並須在2040年12月30日前完成獲准衛星的部署。FCC表示，這個衛星群將協助滿足快速成長的AI運算需求。先前獲准的計畫是SpaceX的Starmind，FCC於11月底批准其發射100萬顆衛星，規模高於此次Starcloud的許可。
+
+軌道資料中心業者將太陽能與減少地面冷卻資源需求列為潛在優勢。SpaceX在申請文件中主張，軌道資料中心能以較低營運及維護成本供應AI算力；這是業者對效益的說法，不能當成已經驗證的成本結論。
+
+這類計畫也面臨散熱與軌道環境疑慮。Engadget報導指出，批評者質疑太空真空環境並不會讓硬體更容易冷卻，衛星可能需要大型輻射散熱板；龐大衛星群也可能提高碰撞、太空碎片與光害風險。監管核准讓部署計畫得以推進，但仍不能據此判定其實際運作效益。</p><aside>編輯觀察：軌道AI資料中心已出現第二項部署許可，但判讀產業進度仍須區分獲准規模、實際部署與營運成果，不能把衛星數量上限直接視為可用算力。</aside><p><a href="https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/">Engadget</a></p><ul></ul></article><article><h2>美國聯邦航空總署取得航空AI公司ASI認股權，無須預付或承諾行使</h2><p>美國聯邦航空總署（FAA）取得航空人工智慧軟體公司ASI的認股權，無須預先支付費用，也沒有行使義務。TechCrunch報導，這項認股權涵蓋最高10%股權，但取得認股權不等於已完成入股。FAA署長Bryan Bedford表示，協議讓納稅人有機會分享這項技術未來創造的價值。
+
+FAA原本就是ASI的重要客戶，6月曾授予該公司一份為期12年、價值約8億7500萬美元的合約，涵蓋兩套系統。其中，SMART的設計用途是預先掌握問題、減少航班延誤；Flow Management Data and Services則將取代FAA既有的航班與交通管理軟體。
+
+ASI原名Air Space Intelligence，成立於2018年，業務是以人工智慧軟體協助管理空中交通。公司已獲創投支持，Andreessen Horowitz於2023年領投B輪募資；10月再由Spark Capital領投3億2500萬美元的C輪募資，估值達30億美元。
+
+政府同時扮演客戶與潛在股東，也引發創投業者對角色界線的討論。Future Ventures的Maryanna Saenko向TechCrunch表示，她更希望政府購買產品，而非股票；在她看來，採購訂單對新創的幫助，大於讓同時身為監管者的政府成為股東。</p><aside>編輯觀察：本案的觀察重點，是政府採購與潛在持股如何並存。認股權提供參與未來公司價值的機會，但不能把取得權利直接視為完成投資，更不能據此判定納稅人已獲利。投資人對政府角色的評論，也應與本案實際投資報酬分開看待。</aside><p><a href="https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/">TechCrunch</a></p><ul></ul></article></main></noscript>
+  <div id="reader-overlay" class="reader-overlay"></div>
+  <script>window.EDITORIAL_REQUESTED_DATE="2027-01-01";window.EDITORIAL_REQUESTED_EDITION="evening";</script>
+  <script src="assets/app.js?v=92f7bd2f98e0"></script>
+  <script defer src="assets/software-updates.js?v=f6f40640924b"></script>
+
+  <!-- Analytics：GoatCounter（免費、隱私友善、無 cookie）
+       後台流量：https://daily-briefing.goatcounter.com
+       文章點開會另送事件（path = article/<id>）→ 看得到「哪幾則最多人讀」。 -->
+  <script data-goatcounter="https://daily-briefing.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
