@@ -1,0 +1,199 @@
+{
+  "schema_version": 2,
+  "issue_number": "2027-01-02-morning",
+  "issue_label_zh": "2027-01-02 科技早報",
+  "date": "2027-01-02",
+  "edition": "morning",
+  "edition_label_zh": "科技早報",
+  "date_display_zh": "2027年1月2日·星期六·科技早報",
+  "weather_locations": [],
+  "tagline_zh": "由 AI 為你策展，掌握科技與時事",
+  "categories": [
+    {
+      "id": "ai-ml",
+      "name_zh": "一手模型消息"
+    },
+    {
+      "id": "robotics",
+      "name_zh": "機器人／具身智慧"
+    },
+    {
+      "id": "tech-product",
+      "name_zh": "產品發布／平台戰爭"
+    },
+    {
+      "id": "vc-business",
+      "name_zh": "產業深度／商業應用"
+    },
+    {
+      "id": "security",
+      "name_zh": "技術風險"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2027-01-02-morning:event-01",
+      "original_id": "event-01",
+      "category": "ai-ml",
+      "is_headline": true,
+      "title_zh": "Grok 5開放申請測試，程式設計評測進步、知識工作評測居首",
+      "lede_zh": "SpaceXSI開始推出旗艦模型Grok 5，主打程式設計、工程與知識工作，願意提供回饋的使用者可申請測試資格，企業客戶則須直接聯繫客戶團隊。Artificial Analysis的評測顯示，新模型相較Grok 4.7明顯進步，但不同任務的成績仍有落差，不能以單項排名概括整體能力。\n\n在Artificial Analysis的智慧指數中，Grok 5取得60分，比Grok 4.7增加25分，低於GPT-6.3 Astra的61分及Claude Opus 5.6的65分。程式設計是進步最大的項目：在檢驗命令列實務操作能力的Terminal-Bench 4.1中，任務通過率由前代的25%升至68%，高於GPT-6.3 Astra的66.2%，但仍低於Claude Opus 5.6的73.7%。\n\n知識工作與進階推理呈現不同結果。依Artificial Analysis測試，Grok 5在要求代理完成試算表、簡報與分析等多步驟辦公任務的AA-Briefcase，以1,822的Elo評分居首；但在涵蓋高階學術知識與多步驟推理的HLE-Diamond，得分為60.2%，落後Claude Opus 5.6的75.9%。\n\n價格方面，標準API費率為每百萬輸入詞元2美元、輸出詞元6美元；測試期間提供半價使用與較高用量上限。Artificial Analysis目前列出的上下文長度為50萬詞元，SpaceXSI則表示，測試結束後將擴增至100萬詞元，屆時採標準費率的三倍計價。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+        "published_at": "2027-01-01T16:01:51+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "辦公任務、程式操作與進階推理的排名並不一致。評估導入時，應以實際工作類型對照測試結果，而非只看綜合分數或單項第一名。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "依已取得的The Decoder報導節錄撰寫，非報導全文；未取得Artificial Analysis原始測試資料或自行實測，分數與排名均為該機構的評測結果。"
+    },
+    {
+      "id": "2027-01-02-morning:event-02",
+      "original_id": "event-02",
+      "category": "ai-ml",
+      "is_headline": false,
+      "title_zh": "River AI發布開放權重模型River-1-Base，支援百萬詞元上下文",
+      "lede_zh": "River AI發布開放權重語言模型River-1-Base，具備100萬詞元的上下文長度，總參數量為2.66兆，其中啟用參數為528億。模型權重已放上Hugging Face，公司也正進行後訓練，並以更多運算資源啟動下一輪訓練。\n\n效能方面，River AI宣稱，River-1-Base勝過公司測試的其他開放模型，在先前未見過的程式碼資料上，取得最低的每位元組位元數損失值。這項指標數值愈低，代表模型預測愈接近實際文字；上述比較仍是公司自行公布的結果，不能據此推定所有使用情境都領先。\n\nRiver AI表示，模型由四人團隊從頭訓練，團隊以Rust重寫訓練軟體，使用2,304顆Nvidia GB300晶片。執行長Igor Babuschkin另稱，專案約在公布前60天啟動，模型在數週內完成訓練，所用硬體價格低於800萬美元，且仍有最佳化空間。\n\n這次發布提供了模型規模、權重取得管道與訓練方式等具體資訊，但硬體價格並不等於完整訓練成本。模型仍在後訓練階段，已公布的程式碼預測指標，也應與後續實際應用表現分開判讀。",
+      "bullets_zh": [],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+        "published_at": "2027-01-01T14:58:32+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "依已取得的The Decoder報導節錄撰寫，非報導全文；未取得公司原始評測、成本明細或模型授權條款。效能、團隊人數、訓練時程及硬體價格均為公司或執行長說法，未經獨立驗證；本文不將開放權重等同於已確認符合開源授權。"
+    },
+    {
+      "id": "2027-01-02-morning:event-07",
+      "original_id": "event-07",
+      "category": "robotics",
+      "is_headline": false,
+      "title_zh": "實體人工智慧擴大部署，複雜環境下仍仰賴人類監督",
+      "lede_zh": "機器人與無人機在2026年擴大部署，實體人工智慧的應用涵蓋倉儲分揀、包裹配送、自駕計程車與卡車。不過，部署增加不代表系統已能完全自主運作：面對真實環境的不確定性，這些設備能在沒有人類監督下處理多複雜的任務，仍有明顯限制。\n\n倉儲與配送已呈現不同形式的落地。Amazon有超過100萬台機器人在倉庫運作，協助人員處理逾75%的訂單，並持續增加可搬運包裹的機械手臂。配送端，Zipline與Wing也擴大為Walmart等商業夥伴提供服務；Amazon則於2026年12月在德州奧斯汀展開可爬樓梯配送機器人的小規模實地測試。\n\n自主能力的瓶頸不只在模型。訓練資料不足、無法連接雲端時的機載運算限制、電池續航，以及訓練與部署成本，都會影響實體人工智慧的運作；涉及與人互動時，安全與法規也是重要條件。目前，多數工業機械手臂與其他工廠機器人，仍在相對隔離的工作區內依預先編寫的規則運作，不能與能夠適應多變環境的通用機器人畫上等號。\n\n人形機器人尤其凸顯規模與能力之間的差距。美國、中國、南韓、日本等地企業計畫在2027年擴大商用部署，目標從每個工作場所數十台增加至數百台以上，但其能力仍多限於特定任務。部分創辦人與研究人員看好人形設計能適應既有的人類工作與生活空間；至於機器人應走向通用或專用，研究社群仍有爭論。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+        "published_at": "2027-01-01T12:00:59+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "觀察實體人工智慧的進展，應分開衡量部署數量、任務範圍與人類介入需求。能在特定流程大量運作，並不等於已具備跨情境的通用自主能力。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依據已取得的 Ars Technica 報導節錄整理，未取得全文，亦未獨立實測文中系統的自主能力。"
+    },
+    {
+      "id": "2027-01-02-morning:event-05",
+      "original_id": "event-05",
+      "category": "tech-product",
+      "is_headline": false,
+      "title_zh": "社群推薦開放更多調整選項，從主題偏好到自選動態演算法",
+      "lede_zh": "社群平台調整推薦內容的方式，正從按讚、隱藏貼文與「不感興趣」，延伸到直接設定主題偏好，甚至選用不同演算法。Threads、Instagram、TikTok與Bluesky已各自提供相關工具，但控制方式並不相同：有的平台讓使用者調整既有推薦，有的則允許選擇不同來源的動態消息。\n\nThreads於2026年6月推出「Your Algo」，延續同年2月上線的「Dear Algo」工具。後者透過公開貼文表達想多看或少看哪些內容，新功能則可私下設定，不必公開發文；使用者也能選擇讓偏好維持一天、三天或七天。Instagram的「Your Algorithm」則讓使用者查看影響推薦的主題並加以調整，功能從2025年12月的Reels，於2026年6月擴展至動態消息、探索與Reels。\n\nTikTok自2024年提供「Manage Topics」，讓使用者以滑桿調整「For You」動態消息中不同主題的比重。2025年新增的人工智慧智慧關鍵字篩選功能，則可連帶限制含有相關詞彙、例如同義詞的內容，將篩選方式從單一字詞延伸到語意相關表達。\n\nBluesky採取另一條路徑：使用者可透過自訂動態消息功能，挑選獨立開發者建立的不同演算法與內容流，也能在設定中的「Interests」頁籤選擇想多看的主題。這些功能分別在不同時間推出，並非一波同步發布；共同之處是讓使用者能更直接表達內容偏好，而不只是靠日常互動間接影響推薦。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+        "published_at": "2027-01-01T18:00:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-article",
+      "evidence_note_zh": "依來源文章整理。",
+      "editorial_analysis_zh": "評估推薦控制工具時，應區分「調整主題權重」與「改選演算法」。兩者提供的選擇層次不同，不能僅因平台增加設定選項，就視為使用者已全面掌握推薦機制。",
+      "supporting_sources": []
+    },
+    {
+      "id": "2027-01-02-morning:event-06",
+      "original_id": "event-06",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "機器人業者轉向公開市場籌資，2026年六家相關新創透過SPAC上市",
+      "lede_zh": "機器人與自主技術業者正透過公開市場，尋找支撐硬體投入與商業化的資金。2026年，近12家機器人相關企業透過傳統首次公開發行、反向合併或與特殊目的收購公司（SPAC）合併，在美國證券交易所上市；另有多筆已宣布的SPAC交易，預計於2027年完成。\n\nTechCrunch引用PitchBook資料指出，2026年有六家涉及國防、太空與運輸的機器人相關新創，透過SPAC合併上市，為2021年18家以來最高。SPAC本身是沒有營運業務的空殼公司，透過與私人企業合併，提供上市途徑；不過，這並非相關業者唯一的選擇，開發自主導航空中與地面機器人的Exyn Technologies，以及開發無人機自主運作軟體的Swarmer，採取的是傳統首次公開發行。\n\n人形機器人公司Agility於2026年11月與Churchill Capital Corp XI合併後，在Nasdaq掛牌。執行長Peggy Johnson向TechCrunch表示，上市決定部分是為履行公司最大的一筆3億美元合約。FORT Robotics執行長Samuel Reeves則表示，機器人安全系統需求成長，促使公司規劃在2027年初進行SPAC交易。\n\n籌資結構也是關鍵。與合併同步進行的上市公司私募股權投資（PIPE），由特定投資人承諾投入資金；相較之下，SPAC公開市場股東可在交易完成前要求贖回。Agility透過PIPE取得2.01億美元，另從SPAC公開市場投資人取得1.64億美元，顯示兩種資金來源在同一筆交易中扮演不同角色。\n\n取得上市資格仍不代表商業化已完成。TechCrunch指出，這批企業多數仍在虧損，也需要在更大的市場證明產品。尚待完成的交易與已完成上市的案例，應分開看待；公開市場提供籌資管道，卻不能單憑上市就判定產品需求或長期投資成果。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+        "published_at": "2027-01-01T17:00:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "觀察機器人公司的商業化進度，除了上市與募資金額，也應區分資金承諾、交易完成及產品落地。SPAC提供另一條融資路徑，但不宜將個別公司的籌資選擇推論為整個產業的資金狀況。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為已取得的TechCrunch報導節錄，並非完整報導；PitchBook統計及企業主管說法均依該節錄呈現，未直接取得原始統計資料或交易文件。"
+    },
+    {
+      "id": "2027-01-02-morning:event-03",
+      "original_id": "event-03",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "Anthropic揭露Claude資料誤傳防詐商Sift，涉及標題與部分位置資訊",
+      "lede_zh": "Anthropic揭露，Claude的對話、專案及成品標題曾被無意間傳送至防詐供應商Sift，有限情況下也涉及行動裝置位置資料。公司另指出，含預填提示詞連結的頁面網址也曾遭誤傳。\n\n公司列出的受影響範圍包括所有方案的Claude網頁版與Claude Desktop，期間為2024年6月至2026年12月；網頁版Claude Code為2026年1月至5月，Claude Desktop中的Claude Code為2026年1月至12月。網頁及Claude Desktop上的Claude Duet，則涉及2026年9月至12月。\n\n位置資料另有不同條件與期間。Anthropic表示，若使用者曾授予Claude行動應用程式位置存取權，Sift可能在2025年9月至2026年7月間取得裝置位置。公司也表示，對話標題未分享至Claude API及終端機版Claude Code等服務。\n\nAnthropic承認Sift不需要這些資料，公司不應傳送，並表示正修正所有使用者的相關問題，Sift也正配合刪除資料。關於訓練用途，Anthropic表示已獲Sift保證，對話標題未用於訓練Sift自己的模型。\n\n公司建議iOS與Android使用者將Claude更新至1.260709或更新版本；在網頁或Claude Desktop使用Claude、Claude Duet者，應重新整理所有開啟的分頁並重新啟動桌面程式。Anthropic也表示，正稽核與其他供應商分享的資料，後續將提供更新。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+        "published_at": "2027-01-01T22:36:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "這起事件顯示，隱私檢查不能只關注完整對話內容，也須涵蓋標題、網址及位置等資料，以及它們流向第三方供應商的方式。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "依已取得的Engadget報導節錄撰寫，非報導全文；未直接取得Anthropic支援文件或Sift聲明。受影響範圍、修正與刪除進度，以及未用於訓練的保證，均依報導中的Anthropic說法呈現，不能據此認定刪除作業已全部完成。所附節錄未交代受影響人數或是否會個別通知使用者。"
+    },
+    {
+      "id": "2027-01-02-morning:event-04",
+      "original_id": "event-04",
+      "category": "security",
+      "is_headline": false,
+      "title_zh": "Plaud揭露未授權存取事件，部分客戶錄音與人工智慧摘要受影響",
+      "lede_zh": "人工智慧筆記服務公司Plaud揭露，未經授權者存取了部分客戶的錄音、逐字稿及人工智慧摘要。公司表示，事件於12月15日發現，涉及其AWS雲端儲存空間中的有限部分，已完成針對這次未授權存取的補救措施，並正與執法機關及獨立資安專家合作處理。\n\nPlaud表示，已透過電子郵件通知受影響使用者，但每個人涉及的資料不盡相同。目前公司尚未向客戶提供遭存取的具體檔案資訊，仍在確認哪些檔案層級的資訊能安全提供。因此，收到通知的使用者仍無法僅憑現有說明，確認哪些錄音或衍生文字內容受到影響。\n\n公司稱，截至目前沒有證據顯示相關資料遭到濫用；這是Plaud對目前調查狀態的說明，並不等同於已證實沒有濫用。針對受影響的個人與團隊工作空間，公司將提供90天免費會員作為善意補償，並表示會隨調查進展更新事件說明頁面。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+        "published_at": "2027-01-01T16:50:29+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "人工智慧筆記服務的資料保護不能只看原始錄音，也須涵蓋逐字稿與摘要。對使用者而言，釐清實際受影響檔案，比會員補償更有助於評估後續風險。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為已取得的Engadget報導節錄，並非完整報導；未直接取得Plaud安全公告，文中公司說法依該節錄呈現。"
+    }
+  ],
+  "breaking_news": [],
+  "meta": {
+    "generated_at": "2027-01-02T07:08:53.850568+08:00",
+    "total_articles": 7,
+    "schema_version": "2.0",
+    "edition": "morning",
+    "model": "gpt-6.1-sol",
+    "source_mode": "publisher-articles",
+    "reading_time_estimated": true
+  },
+  "window_start": "2027-01-01T19:00:00+08:00",
+  "window_end": "2027-01-02T07:00:00+08:00",
+  "publication": {
+    "published_at": "2027-01-02T08:00:31.034384+08:00",
+    "issue_sha256": "0b6490a6ef3835bb19db2c0be43a046959f31ba437dff9c294a8a9489e9a874e",
+    "identity": "2027-01-02-morning",
+    "legacy_archive_untouched": true
+  }
+}

@@ -1,17 +1,21 @@
 {
   "schema_version": 2,
-  "issue_number": "2027-01-01-morning",
-  "issue_label_zh": "2027-01-01 科技早報",
-  "date": "2027-01-01",
+  "issue_number": "2027-01-02-morning",
+  "issue_label_zh": "2027-01-02 科技早報",
+  "date": "2027-01-02",
   "edition": "morning",
   "edition_label_zh": "科技早報",
-  "date_display_zh": "2027年1月1日·星期五·科技早報",
+  "date_display_zh": "2027年1月2日·星期六·科技早報",
   "weather_locations": [],
   "tagline_zh": "由 AI 為你策展，掌握科技與時事",
   "categories": [
     {
-      "id": "research-papers",
-      "name_zh": "論文／評測"
+      "id": "ai-ml",
+      "name_zh": "一手模型消息"
+    },
+    {
+      "id": "robotics",
+      "name_zh": "機器人／具身智慧"
     },
     {
       "id": "tech-product",
@@ -24,46 +28,42 @@
     {
       "id": "security",
       "name_zh": "技術風險"
-    },
-    {
-      "id": "taiwan",
-      "name_zh": "中文科技"
     }
   ],
   "articles": [
     {
-      "id": "2027-01-01-morning:event-03",
-      "original_id": "event-03",
-      "category": "research-papers",
+      "id": "2027-01-02-morning:event-01",
+      "original_id": "event-01",
+      "category": "ai-ml",
       "is_headline": true,
-      "title_zh": "第三方測試：替換同一詞兩處，Pangram文字判定從全AI翻為全人類",
-      "lede_zh": "人工智慧文字偵測工具Pangram在一項第三方測試中，對僅有少量差異的同一篇貼文給出相反判定。X帳號「alice」測試發現，原文被標示為100%人工智慧生成，將文中兩處「Claude」換成「Chrome」後，結果卻變成100%人類撰寫；若改成「ChatGPT」，又被判為人工智慧生成。\n\n測試所呈現的差異不只涉及產品名稱。報導中的其他案例還包括替換個別詞語，以及刪除一個逗號，都曾讓判定翻轉。這些案例顯示該工具的輸出可能對細微文字變動敏感，但不能據此推算整體準確率，也不能反過來證明原文究竟由誰撰寫。\n\n這次測試源於Anthropic員工Addy Osmani的一篇道歉貼文。有網友貼出Pangram將文章判為100%人工智慧生成的畫面，質疑其寫作方式。Osmani則表示，自己發布前就已檢查過Pangram分數，仍決定照原樣刊出，並稱文章由人類撰寫與審閱；這是作者的自述，並非經獨立驗證的結論。\n\nPangram執行長Max Spero表示正在改進，並提出可在人類撰寫資料集中增加較新的人工智慧相關用語。這是業者提出的改善方向，尚不能視為問題已獲解決，也沒有足夠資料證明這項調整能處理標點變動造成的判定差異。",
+      "title_zh": "Grok 5開放申請測試，程式設計評測進步、知識工作評測居首",
+      "lede_zh": "SpaceXSI開始推出旗艦模型Grok 5，主打程式設計、工程與知識工作，願意提供回饋的使用者可申請測試資格，企業客戶則須直接聯繫客戶團隊。Artificial Analysis的評測顯示，新模型相較Grok 4.7明顯進步，但不同任務的成績仍有落差，不能以單項排名概括整體能力。\n\n在Artificial Analysis的智慧指數中，Grok 5取得60分，比Grok 4.7增加25分，低於GPT-6.3 Astra的61分及Claude Opus 5.6的65分。程式設計是進步最大的項目：在檢驗命令列實務操作能力的Terminal-Bench 4.1中，任務通過率由前代的25%升至68%，高於GPT-6.3 Astra的66.2%，但仍低於Claude Opus 5.6的73.7%。\n\n知識工作與進階推理呈現不同結果。依Artificial Analysis測試，Grok 5在要求代理完成試算表、簡報與分析等多步驟辦公任務的AA-Briefcase，以1,822的Elo評分居首；但在涵蓋高階學術知識與多步驟推理的HLE-Diamond，得分為60.2%，落後Claude Opus 5.6的75.9%。\n\n價格方面，標準API費率為每百萬輸入詞元2美元、輸出詞元6美元；測試期間提供半價使用與較高用量上限。Artificial Analysis目前列出的上下文長度為50萬詞元，SpaceXSI則表示，測試結束後將擴增至100萬詞元，屆時採標準費率的三倍計價。",
       "bullets_zh": [],
       "source": {
         "name": "The Decoder",
-        "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-        "published_at": "2026-12-31T12:33:29+00:00",
+        "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+        "published_at": "2027-01-01T16:01:51+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "當微小修改就可能改變分類結果，百分比標示不宜被直接當成作者身分的定論；涉及學術或法律判斷時，更需要其他可查核證據。",
+      "editorial_analysis_zh": "辦公任務、程式操作與進階推理的排名並不一致。評估導入時，應以實際工作類型對照測試結果，而非只看綜合分數或單項第一名。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "來源為The Decoder已取得的報導節錄，並非全文；測試結果依報導所述呈現，未取得完整測試資料或進行獨立重測，也未驗證原貼文的實際寫作過程。"
+      "source_evidence_note_zh": "依已取得的The Decoder報導節錄撰寫，非報導全文；未取得Artificial Analysis原始測試資料或自行實測，分數與排名均為該機構的評測結果。"
     },
     {
-      "id": "2027-01-01-morning:event-04",
-      "original_id": "event-04",
-      "category": "tech-product",
+      "id": "2027-01-02-morning:event-02",
+      "original_id": "event-02",
+      "category": "ai-ml",
       "is_headline": false,
-      "title_zh": "AWS介紹EBS按實際用量計費方案，整合遷移評估與儲存選型",
-      "lede_zh": "AWS介紹Amazon EBS Adaptive Volumes的gp3a與io2a儲存方案，將儲存容量的計費基礎由預先配置空間改為實際存放資料量。AWS表示，企業遷移時可保留原有磁碟容量，不必先逐一縮減配置；AWS Transform則會在評估階段比較各磁碟區成本，將建議延續至遷移執行。\n\n不過，按用量計費不代表所有工作負載都較便宜。依AWS說明，gp3的儲存價格內含基本效能，gp3a則另計效能費用，最低配置為1,000 IOPS及125 MBps。AWS舉例，配置2,000 GiB、實際存放800 GiB資料的磁碟區，使用gp3每月約160美元，改用gp3a約78美元；但容量較小、配置已接近實際需求的磁碟區，仍可能適合gp3。\n\nAWS Transform的儲存評估會讀取配置容量、使用量、IOPS、吞吐量、延遲與活動情況，提出逐一磁碟區的類型建議及預估月費。對適用gp3或io2的磁碟區，系統會與gp3a或io2a比較價格，再推薦較低成本選項；AWS Transform MGN可依建議直接執行遷移。\n\n刪除資料後能否降低帳單，也取決於空間是否真正釋出。AWS指出，作業系統發出TRIM指令後，gp3a與io2a的計費用量才會隨回收空間下降；若資料庫預先配置檔案，刪除資料列未必會釋放空間。因此，評估節費幅度仍須一併考慮效能配置與應用程式的儲存行為。",
+      "title_zh": "River AI發布開放權重模型River-1-Base，支援百萬詞元上下文",
+      "lede_zh": "River AI發布開放權重語言模型River-1-Base，具備100萬詞元的上下文長度，總參數量為2.66兆，其中啟用參數為528億。模型權重已放上Hugging Face，公司也正進行後訓練，並以更多運算資源啟動下一輪訓練。\n\n效能方面，River AI宣稱，River-1-Base勝過公司測試的其他開放模型，在先前未見過的程式碼資料上，取得最低的每位元組位元數損失值。這項指標數值愈低，代表模型預測愈接近實際文字；上述比較仍是公司自行公布的結果，不能據此推定所有使用情境都領先。\n\nRiver AI表示，模型由四人團隊從頭訓練，團隊以Rust重寫訓練軟體，使用2,304顆Nvidia GB300晶片。執行長Igor Babuschkin另稱，專案約在公布前60天啟動，模型在數週內完成訓練，所用硬體價格低於800萬美元，且仍有最佳化空間。\n\n這次發布提供了模型規模、權重取得管道與訓練方式等具體資訊，但硬體價格並不等於完整訓練成本。模型仍在後訓練階段，已公布的程式碼預測指標，也應與後續實際應用表現分開判讀。",
       "bullets_zh": [],
       "source": {
-        "name": "AWS Machine Learning",
-        "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
-        "published_at": "2026-12-31T17:56:15+00:00",
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+        "published_at": "2027-01-01T14:58:32+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
@@ -71,178 +71,129 @@
       "evidence_note_zh": "依來源可讀節錄整理。",
       "editorial_analysis_zh": "",
       "supporting_sources": [],
-      "source_evidence_note_zh": "本則依AWS官方文章節錄撰寫，未取得全文。計價方式、成本試算與功能說明均來自AWS，未經獨立實測；案例金額不代表所有工作負載的實際帳單。"
+      "source_evidence_note_zh": "依已取得的The Decoder報導節錄撰寫，非報導全文；未取得公司原始評測、成本明細或模型授權條款。效能、團隊人數、訓練時程及硬體價格均為公司或執行長說法，未經獨立驗證；本文不將開放權重等同於已確認符合開源授權。"
     },
     {
-      "id": "2027-01-01-morning:event-05",
+      "id": "2027-01-02-morning:event-07",
+      "original_id": "event-07",
+      "category": "robotics",
+      "is_headline": false,
+      "title_zh": "實體人工智慧擴大部署，複雜環境下仍仰賴人類監督",
+      "lede_zh": "機器人與無人機在2026年擴大部署，實體人工智慧的應用涵蓋倉儲分揀、包裹配送、自駕計程車與卡車。不過，部署增加不代表系統已能完全自主運作：面對真實環境的不確定性，這些設備能在沒有人類監督下處理多複雜的任務，仍有明顯限制。\n\n倉儲與配送已呈現不同形式的落地。Amazon有超過100萬台機器人在倉庫運作，協助人員處理逾75%的訂單，並持續增加可搬運包裹的機械手臂。配送端，Zipline與Wing也擴大為Walmart等商業夥伴提供服務；Amazon則於2026年12月在德州奧斯汀展開可爬樓梯配送機器人的小規模實地測試。\n\n自主能力的瓶頸不只在模型。訓練資料不足、無法連接雲端時的機載運算限制、電池續航，以及訓練與部署成本，都會影響實體人工智慧的運作；涉及與人互動時，安全與法規也是重要條件。目前，多數工業機械手臂與其他工廠機器人，仍在相對隔離的工作區內依預先編寫的規則運作，不能與能夠適應多變環境的通用機器人畫上等號。\n\n人形機器人尤其凸顯規模與能力之間的差距。美國、中國、南韓、日本等地企業計畫在2027年擴大商用部署，目標從每個工作場所數十台增加至數百台以上，但其能力仍多限於特定任務。部分創辦人與研究人員看好人形設計能適應既有的人類工作與生活空間；至於機器人應走向通用或專用，研究社群仍有爭論。",
+      "bullets_zh": [],
+      "source": {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+        "published_at": "2027-01-01T12:00:59+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "觀察實體人工智慧的進展，應分開衡量部署數量、任務範圍與人類介入需求。能在特定流程大量運作，並不等於已具備跨情境的通用自主能力。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "本則依據已取得的 Ars Technica 報導節錄整理，未取得全文，亦未獨立實測文中系統的自主能力。"
+    },
+    {
+      "id": "2027-01-02-morning:event-05",
       "original_id": "event-05",
       "category": "tech-product",
       "is_headline": false,
-      "title_zh": "Googlebook更新修正初期問題，應用支援與定價仍受檢視",
-      "lede_zh": "Googlebook在12月推出系統更新，新增功能並修正數十項初期問題。Engadget的兩篇年末評析仍關注這個Android筆電平台的應用支援與跨裝置體驗，但購買建議並不相同：評估能否取代日常筆電的文章給予有條件推薦，另一篇檢視高階筆電定價與平台成熟度的評論，則認為連最熱衷的Google支持者也最好先等待。\n\n應用程式的功能落差是兩篇文章共同關注的問題。其中，評估日常使用需求的文章指出，Android版Microsoft Word缺少部分排版與修訂功能，使用者可能需要改用網頁版Word或Google Docs；照片與影片編輯、音樂製作及3D建模也存在應用支援落差。該文認為，不需要專業創作工具、願意暫時接受平台不足的Android愛好者可以考慮，但需要成熟平台與穩定專業工作環境的人，仍宜等待改善。\n\n手機整合功能的實用性，在該文整理的評測者之間也有不同評價。有人較為肯定，有人則遇到重複通知，並認為應用程式鏡像功能幫助有限。另一篇評論的作者也記錄，Googlebook上的Android版Chrome未能同步其他裝置建立的分頁群組。\n\n價格方面，檢視高階筆電定位的評論列出，首批產品中Acer Googlebook 14售價為900美元，其他機種至少1,000美元；HP Googlebook 14上市定價1,299美元，假期期間曾在Best Buy降至899美元。該文作者肯定硬體設計，但認為這個價位讓軟體與操作上的限制更難接受，因此建議即使是Google支持者，也先觀望後續發展，而非現在投入高額購機費用。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/",
-        "published_at": "2026-12-31T13:00:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "編輯分析：兩篇評析的差異，在於對平台現有缺口的容忍程度，而非共同推薦特定族群購買。判斷Googlebook是否適合日常工作，應分別檢視必要應用程式、跨裝置流程與價格，不能只憑硬體規格或更新已推出就認定足以取代既有筆電。",
-      "supporting_sources": [
-        {
-          "source_name": "Engadget",
-          "source_title": "Are Googlebooks powerful enough to replace your daily laptop?",
-          "source_url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/"
-        }
-      ],
-      "source_evidence_note_zh": "本則整合兩篇Engadget報導與評論的正文節錄，取得類型均為publisher-excerpt，未取得全文，也未自行實測產品或核實即時售價。兩稿對首批產品上市月份的敘述不一致，因此未採用該時序；兩篇均出自同一媒體，不構成跨媒體獨立驗證。產品體驗與購買建議均為來源作者或評測者的評價。"
-    },
-    {
-      "id": "2027-01-01-morning:event-06",
-      "original_id": "event-06",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "加州2027年瀏覽器隱私新規：須提供退出設定，仍由使用者啟用",
-      "lede_zh": "加州將於2027年實施瀏覽器退出偏好設定新規，要求開發或維護瀏覽器、且符合CCPA門檻的業者，提供向網站自動傳送偏好的選項，表達使用者不願個人資料被出售或分享。這是加州的法規要求，並非全球瀏覽器一律適用的法律義務。\n\n新規的重點在於必須提供功能，而不是強制替所有人啟用。使用者仍須自行開啟相關設定。相較於逐站提出退出要求，或另外尋找工具與擴充功能，瀏覽器內建選項讓這類偏好有更直接的設定入口，但不能將「提供開關」與「預設開啟」混為一談。\n\n依Engadget整理，Chrome、Safari、Firefox與Edge已加入相關選項，Brave與DuckDuckGo則預設啟用。不過，各產品的可用條件仍有差異：報導撰寫時，桌面版Chrome僅在瀏覽器個人資料與加州相關聯時可使用；Safari於27.3版加入設定，預設關閉；Firefox的一般設定可自行開啟，隱私視窗則預設啟用。\n\n這類退出訊號也不等同匿名瀏覽。其用途是向網站表達對個人資料出售或分享的偏好，不能據此認定其他資訊都已隱藏。報導提醒，即使開啟隱私視窗，也不會完全隱藏IP位址或位置，網站、網路服務供應商等仍可能看見部分資訊與活動。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
-        "published_at": "2026-12-31T13:15:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "本則依Engadget報導節錄整理，未取得法規原文或各瀏覽器官方說明，亦未獨立驗證設定。版本、地區與預設狀態均依來源所述，不代表所有裝置皆已提供相同功能。"
-    },
-    {
-      "id": "2027-01-01-morning:event-07",
-      "original_id": "event-07",
-      "category": "tech-product",
-      "is_headline": false,
-      "title_zh": "Google、Meta與TikTok阻擋加州社群法失敗，未滿16歲推薦與自動播放將受限",
-      "lede_zh": "Google、Meta與TikTok未能阻止加州一項限制未成年人使用社群平台功能的法律生效。美國加州北區聯邦地方法院法官Edward J. Davila駁回業者提出的請求，法律將於週五生效。這次裁定處理的是阻止法律生效的請求，並非整起訴訟的終局判決。\n\n這項法律由加州州長Gavin Newsom於9月簽署，禁止社群平台向未滿16歲使用者提供可能導致強迫性使用、在心理上具有剝削性的功能，包括影片自動播放與個人化推薦。受影響業者旗下平台包括Google的YouTube，以及Meta的Instagram與Facebook。\n\n業者於11月初提告，主張法律侵犯言論自由，也牴觸保障科技公司免於承擔使用者自製內容責任的《通訊端正法》第230條。Davila認為這些論點缺乏說服力，並在裁定中指出，個人化動態消息演算法不屬於受保障的表達活動，也不接受未滿16歲使用者享有接收個人化動態消息之憲法權利的主張。\n\n非營利組織Electronic Frontier Foundation也反對這項法律，認為它會造成隱私與言論自由問題。Google則表示計畫上訴，並主張過於廣泛的法律會削弱平台提供給家長、用來選擇適合兒童使用體驗的控制工具。",
-      "bullets_zh": [],
-      "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
-        "published_at": "2026-12-31T11:38:47+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "爭議直接涉及個人化推薦與自動播放等產品設計，而不只是內容移除。法律生效與後續上訴應分開觀察，不能把這次程序裁定視為所有法律爭點都已確定。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得Engadget報導節錄，非完整報導；未另取得法院裁定原文或法律全文。法院理由與業者回應依本次提供的報導文字整理。"
-    },
-    {
-      "id": "2027-01-01-morning:event-08",
-      "original_id": "event-08",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "TechCrunch盤點2026年美國183家新獨角獸，人工智慧相關企業占多數",
-      "lede_zh": "TechCrunch依Crunchbase與PitchBook的估計估值及募資資料整理，列出183家於2026年達到獨角獸估值門檻的美國創投支持企業。該媒體指出，其中多數與人工智慧有關，涵蓋模型、晶片與資料中心，也包括將人工智慧用於不同產業的新創。\n\n這份整理呈現的人工智慧投資題材，不只集中在模型開發。相關應用橫跨藥物研發、國防、製造、保險與法律；整體名單還納入火箭、衛星、核能與量子電腦等領域，因此不能把183家企業全部視為人工智慧公司。\n\n個別案例也反映基礎技術與產業應用兩條路線。依TechCrunch整理，為模型訓練整理資料的DatologyAI，最近一輪B輪募資為1億美元，估值達10億美元；以人工智慧自動化投資銀行作業的Model ML，最近一輪B輪募資為2.5億美元，估值為15億美元。兩者分別對應模型開發所需的資料工作，以及金融業的工作流程應用。\n\n上述數字是該媒體根據資料庫彙整的估值與募資紀錄，可作為觀察創投資金關注領域的線索，但不能直接等同企業營收、獲利或技術落地成效。",
+      "title_zh": "社群推薦開放更多調整選項，從主題偏好到自選動態演算法",
+      "lede_zh": "社群平台調整推薦內容的方式，正從按讚、隱藏貼文與「不感興趣」，延伸到直接設定主題偏好，甚至選用不同演算法。Threads、Instagram、TikTok與Bluesky已各自提供相關工具，但控制方式並不相同：有的平台讓使用者調整既有推薦，有的則允許選擇不同來源的動態消息。\n\nThreads於2026年6月推出「Your Algo」，延續同年2月上線的「Dear Algo」工具。後者透過公開貼文表達想多看或少看哪些內容，新功能則可私下設定，不必公開發文；使用者也能選擇讓偏好維持一天、三天或七天。Instagram的「Your Algorithm」則讓使用者查看影響推薦的主題並加以調整，功能從2025年12月的Reels，於2026年6月擴展至動態消息、探索與Reels。\n\nTikTok自2024年提供「Manage Topics」，讓使用者以滑桿調整「For You」動態消息中不同主題的比重。2025年新增的人工智慧智慧關鍵字篩選功能，則可連帶限制含有相關詞彙、例如同義詞的內容，將篩選方式從單一字詞延伸到語意相關表達。\n\nBluesky採取另一條路徑：使用者可透過自訂動態消息功能，挑選獨立開發者建立的不同演算法與內容流，也能在設定中的「Interests」頁籤選擇想多看的主題。這些功能分別在不同時間推出，並非一波同步發布；共同之處是讓使用者能更直接表達內容偏好，而不只是靠日常互動間接影響推薦。",
       "bullets_zh": [],
       "source": {
         "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
-        "published_at": "2026-12-31T16:00:00+00:00",
-        "reading_time_min": 1
-      },
-      "fetched_via": "publisher",
-      "evidence_kind": "publisher-excerpt",
-      "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這份盤點的觀察價值，在於區分人工智慧基礎建設與產業應用各自吸引資金的情況；獨角獸估值本身則不足以證明商業模式已成熟。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "已取得TechCrunch報導節錄，送入文字於名單中途截斷，並非完整183家公司名單。統計、估值與募資數字均歸屬該媒體及其使用的Crunchbase、PitchBook資料，未逐筆獨立核實。"
-    },
-    {
-      "id": "2027-01-01-morning:event-09",
-      "original_id": "event-09",
-      "category": "vc-business",
-      "is_headline": false,
-      "title_zh": "核融合新創Starforge從製造與維護著手，規畫首座反應爐兼作產品",
-      "lede_zh": "核融合新創Starforge試圖把製造與維護需求提前納入反應爐設計，以此降低成本。公司規畫讓首座反應爐同時扮演技術展示機、首部機組與首項產品的角色，希望縮短從驗證技術走向商業產品的開發路徑；這仍是公司提出的路線，而非已完成的商業化成果。\n\nStarforge共同創辦人Ana Koller曾任Commonwealth Fusion Systems（CFS）診斷系統主管。公司在宣言中批評，核融合領域持續採用現場建造、每座各自設計的方式，因此主張從設計第一天就考慮反應爐能否製造、如何維護，而不是等到技術展示後才處理產品化問題。\n\n依公司規畫，Starforge打算建造發電能力達250 MW的球形托卡馬克反應爐。這種設計與CFS採用的環狀托卡馬克相近，但更緊湊，理論上也較容易建造與維護；兩者都以磁場約束高溫電漿。發電規模與工程優勢目前仍應視為目標及設計構想。\n\nTechCrunch指出，CFS與許多核融合新創先建造昂貴的展示裝置，以驗證物理原理，但這些裝置並非首座商用電廠。Starforge想省去其中一個開發階段，把展示與產品目標集中到同一部機器上，將製造、維護與商業用途一併納入首座反應爐的設計。",
-      "bullets_zh": [],
-      "source": {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-        "published_at": "2026-12-31T16:10:00+00:00",
+        "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+        "published_at": "2027-01-01T18:00:00+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-article",
       "evidence_note_zh": "依來源文章整理。",
-      "editorial_analysis_zh": "Starforge提出的是開發與產品化流程的改變。評估這條商業路線時，應把製造與維護構想，和發電能力、成本能否實現分開看待。",
-      "supporting_sources": [],
-      "source_evidence_note_zh": "來源標示為TechCrunch報導正文，本文依本次提供的文字整理Starforge相關內容；未另取得公司宣言原文或技術驗證資料。發電規模、降低成本與縮短開發路徑均為公司規畫，並非獨立實測結果。"
+      "editorial_analysis_zh": "評估推薦控制工具時，應區分「調整主題權重」與「改選演算法」。兩者提供的選擇層次不同，不能僅因平台增加設定選項，就視為使用者已全面掌握推薦機制。",
+      "supporting_sources": []
     },
     {
-      "id": "2027-01-01-morning:event-01",
-      "original_id": "event-01",
+      "id": "2027-01-02-morning:event-06",
+      "original_id": "event-06",
+      "category": "vc-business",
+      "is_headline": false,
+      "title_zh": "機器人業者轉向公開市場籌資，2026年六家相關新創透過SPAC上市",
+      "lede_zh": "機器人與自主技術業者正透過公開市場，尋找支撐硬體投入與商業化的資金。2026年，近12家機器人相關企業透過傳統首次公開發行、反向合併或與特殊目的收購公司（SPAC）合併，在美國證券交易所上市；另有多筆已宣布的SPAC交易，預計於2027年完成。\n\nTechCrunch引用PitchBook資料指出，2026年有六家涉及國防、太空與運輸的機器人相關新創，透過SPAC合併上市，為2021年18家以來最高。SPAC本身是沒有營運業務的空殼公司，透過與私人企業合併，提供上市途徑；不過，這並非相關業者唯一的選擇，開發自主導航空中與地面機器人的Exyn Technologies，以及開發無人機自主運作軟體的Swarmer，採取的是傳統首次公開發行。\n\n人形機器人公司Agility於2026年11月與Churchill Capital Corp XI合併後，在Nasdaq掛牌。執行長Peggy Johnson向TechCrunch表示，上市決定部分是為履行公司最大的一筆3億美元合約。FORT Robotics執行長Samuel Reeves則表示，機器人安全系統需求成長，促使公司規劃在2027年初進行SPAC交易。\n\n籌資結構也是關鍵。與合併同步進行的上市公司私募股權投資（PIPE），由特定投資人承諾投入資金；相較之下，SPAC公開市場股東可在交易完成前要求贖回。Agility透過PIPE取得2.01億美元，另從SPAC公開市場投資人取得1.64億美元，顯示兩種資金來源在同一筆交易中扮演不同角色。\n\n取得上市資格仍不代表商業化已完成。TechCrunch指出，這批企業多數仍在虧損，也需要在更大的市場證明產品。尚待完成的交易與已完成上市的案例，應分開看待；公開市場提供籌資管道，卻不能單憑上市就判定產品需求或長期投資成果。",
+      "bullets_zh": [],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+        "published_at": "2027-01-01T17:00:00+00:00",
+        "reading_time_min": 1
+      },
+      "fetched_via": "publisher",
+      "evidence_kind": "publisher-excerpt",
+      "evidence_note_zh": "依來源可讀節錄整理。",
+      "editorial_analysis_zh": "觀察機器人公司的商業化進度，除了上市與募資金額，也應區分資金承諾、交易完成及產品落地。SPAC提供另一條融資路徑，但不宜將個別公司的籌資選擇推論為整個產業的資金狀況。",
+      "supporting_sources": [],
+      "source_evidence_note_zh": "來源為已取得的TechCrunch報導節錄，並非完整報導；PitchBook統計及企業主管說法均依該節錄呈現，未直接取得原始統計資料或交易文件。"
+    },
+    {
+      "id": "2027-01-02-morning:event-03",
+      "original_id": "event-03",
       "category": "security",
       "is_headline": false,
-      "title_zh": "Anthropic稱擋下入侵，執行長承諾一月加強資安投入",
-      "lede_zh": "Anthropic執行長Dario Amodei表示，公司本週擋下一次入侵企圖，但他並未將結果視為安全防護已經足夠的證明。他在X上表示，能否抵擋攻擊可能涉及不少運氣，Anthropic仍需要大幅強化資安。\n\n依Amodei的說法，公司過去幾個月已將部分頂尖開發人員轉調至資安職務，並將在一月加強相關工作，把安全列為新年度的首要任務。這項調整涉及開發人力的配置，而不只是對外宣示重視安全；目前取得的資料未交代新增預算、團隊規模或具體防護措施。\n\n這番表態也回應了外界對前沿模型保護能力的質疑：若競爭者能竊取模型與智慧財產，投入開發所建立的領先優勢就可能受到侵蝕。Amodei主張，整個產業都應投入更多資源保護模型，即使因此放慢開發速度。擋下攻擊的結果、人力調整與後續投入計畫，均為公司方面的說法。",
+      "title_zh": "Anthropic揭露Claude資料誤傳防詐商Sift，涉及標題與部分位置資訊",
+      "lede_zh": "Anthropic揭露，Claude的對話、專案及成品標題曾被無意間傳送至防詐供應商Sift，有限情況下也涉及行動裝置位置資料。公司另指出，含預填提示詞連結的頁面網址也曾遭誤傳。\n\n公司列出的受影響範圍包括所有方案的Claude網頁版與Claude Desktop，期間為2024年6月至2026年12月；網頁版Claude Code為2026年1月至5月，Claude Desktop中的Claude Code為2026年1月至12月。網頁及Claude Desktop上的Claude Duet，則涉及2026年9月至12月。\n\n位置資料另有不同條件與期間。Anthropic表示，若使用者曾授予Claude行動應用程式位置存取權，Sift可能在2025年9月至2026年7月間取得裝置位置。公司也表示，對話標題未分享至Claude API及終端機版Claude Code等服務。\n\nAnthropic承認Sift不需要這些資料，公司不應傳送，並表示正修正所有使用者的相關問題，Sift也正配合刪除資料。關於訓練用途，Anthropic表示已獲Sift保證，對話標題未用於訓練Sift自己的模型。\n\n公司建議iOS與Android使用者將Claude更新至1.260709或更新版本；在網頁或Claude Desktop使用Claude、Claude Duet者，應重新整理所有開啟的分頁並重新啟動桌面程式。Anthropic也表示，正稽核與其他供應商分享的資料，後續將提供更新。",
       "bullets_zh": [],
       "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
-        "published_at": "2026-12-31T11:07:55+00:00",
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+        "published_at": "2027-01-01T22:36:00+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "這項表態把模型開發速度與資安資源配置的取捨帶到檯面上；是否真正改善防護，仍不能僅憑一次擋下攻擊的說法判定。",
+      "editorial_analysis_zh": "這起事件顯示，隱私檢查不能只關注完整對話內容，也須涵蓋標題、網址及位置等資料，以及它們流向第三方供應商的方式。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "來源為The Decoder已取得的報導節錄，並非全文；未取得獨立鑑識資料，無法另行驗證入侵結果與公司防護成效。"
+      "source_evidence_note_zh": "依已取得的Engadget報導節錄撰寫，非報導全文；未直接取得Anthropic支援文件或Sift聲明。受影響範圍、修正與刪除進度，以及未用於訓練的保證，均依報導中的Anthropic說法呈現，不能據此認定刪除作業已全部完成。所附節錄未交代受影響人數或是否會個別通知使用者。"
     },
     {
-      "id": "2027-01-01-morning:event-02",
-      "original_id": "event-02",
-      "category": "taiwan",
+      "id": "2027-01-02-morning:event-04",
+      "original_id": "event-04",
+      "category": "security",
       "is_headline": false,
-      "title_zh": "MyData事件後強化金融身分查核，聯徵中心擬增個資外洩註記",
-      "lede_zh": "MyData系統發生資安事件後，金管會表示，將請聯徵中心研議新增個資外洩相關註記，讓受影響民眾要求金融機構加強身分確認。這項新增選項仍在研議，不能視為已開放申請；聯徵中心目前已有身分偽冒被害者等免費註記服務。\n\n數發部12月29日表示，這次事件有45萬8986戶的戶籍資料可能遭不當下載或讀取。金管會資訊服務處處長林裕泰依數發部說明指出，事件涉及戶籍資料，不涉及金融帳戶等資訊，並要求金融業持續落實身分驗證與異常交易監控，留意異常申辦。\n\n金融機構的處置也涵蓋資料介接。金管會證期局副局長黃仲豪表示，共有3家券商介接MyData，主要用於免附財力證明，因應措施包括關閉MyData連線、強化API連線監控及其他身分驗證。銀行局副局長張嘉魁則表示，銀行在平台上是資料接收者，須經客戶授權才能取得資料，目前沒有銀行系統遭入侵，因此未收到重大偶發通報。\n\n對於考慮更換身分證字號的民眾，金管會提醒，仍須逐一向往來金融機構辦理資料變更。張嘉魁說，聯徵中心有新舊資料介接機制，可向戶政機關確認，不會影響個人授信狀況。若民眾申請聯徵註記，會員機構在受理貸款、開戶時可看見註記，據此加強身分驗證。",
+      "title_zh": "Plaud揭露未授權存取事件，部分客戶錄音與人工智慧摘要受影響",
+      "lede_zh": "人工智慧筆記服務公司Plaud揭露，未經授權者存取了部分客戶的錄音、逐字稿及人工智慧摘要。公司表示，事件於12月15日發現，涉及其AWS雲端儲存空間中的有限部分，已完成針對這次未授權存取的補救措施，並正與執法機關及獨立資安專家合作處理。\n\nPlaud表示，已透過電子郵件通知受影響使用者，但每個人涉及的資料不盡相同。目前公司尚未向客戶提供遭存取的具體檔案資訊，仍在確認哪些檔案層級的資訊能安全提供。因此，收到通知的使用者仍無法僅憑現有說明，確認哪些錄音或衍生文字內容受到影響。\n\n公司稱，截至目前沒有證據顯示相關資料遭到濫用；這是Plaud對目前調查狀態的說明，並不等同於已證實沒有濫用。針對受影響的個人與團隊工作空間，公司將提供90天免費會員作為善意補償，並表示會隨調查進展更新事件說明頁面。",
       "bullets_zh": [],
       "source": {
-        "name": "中央社財經",
-        "url": "https://www.cna.com.tw/news/afe/202612310278.aspx",
-        "published_at": "2026-12-31T19:11:26+08:00",
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+        "published_at": "2027-01-01T16:50:29+00:00",
         "reading_time_min": 1
       },
       "fetched_via": "publisher",
       "evidence_kind": "publisher-excerpt",
       "evidence_note_zh": "依來源可讀節錄整理。",
-      "editorial_analysis_zh": "事件後續不只涉及資料介接安全，也涉及金融機構如何辨識申請者本人；新增註記是否上路，應與現有服務及已採取的防護措施分開看待。",
+      "editorial_analysis_zh": "人工智慧筆記服務的資料保護不能只看原始錄音，也須涵蓋逐字稿與摘要。對使用者而言，釐清實際受影響檔案，比會員補償更有助於評估後續風險。",
       "supporting_sources": [],
-      "source_evidence_note_zh": "來源為中央社財經已取得的報導節錄，並非全文；可能受影響資料規模、金融系統狀況及處置措施，均依報導中的主管機關說明呈現。"
+      "source_evidence_note_zh": "來源為已取得的Engadget報導節錄，並非完整報導；未直接取得Plaud安全公告，文中公司說法依該節錄呈現。"
     }
   ],
   "breaking_news": [],
   "meta": {
-    "generated_at": "2027-01-01T07:09:40.446061+08:00",
-    "total_articles": 9,
+    "generated_at": "2027-01-02T07:08:53.850568+08:00",
+    "total_articles": 7,
     "schema_version": "2.0",
     "edition": "morning",
     "model": "gpt-6.1-sol",
     "source_mode": "publisher-articles",
     "reading_time_estimated": true
   },
-  "window_start": "2026-12-31T19:00:00+08:00",
-  "window_end": "2027-01-01T07:00:00+08:00",
+  "window_start": "2027-01-01T19:00:00+08:00",
+  "window_end": "2027-01-02T07:00:00+08:00",
   "publication": {
-    "published_at": "2027-01-01T08:00:28.490321+08:00",
-    "issue_sha256": "e1a134c5f3ed53cbfa16754e92167b5c9a5c2880356ab84b8a3353f2f132e5f3",
-    "identity": "2027-01-01-morning",
+    "published_at": "2027-01-02T08:00:31.034384+08:00",
+    "issue_sha256": "0b6490a6ef3835bb19db2c0be43a046959f31ba437dff9c294a8a9489e9a874e",
+    "identity": "2027-01-02-morning",
     "legacy_archive_untouched": true
   }
 }
